@@ -1,0 +1,34 @@
+{
+  "release": 31,
+  "preset": "مسیرا برای نیما",
+  "preview": "http://127.0.0.1:5195/?demo=1&catalog=cambridge&paper=cambridge-1-academic-test-1&skill=listening&question=2",
+  "catalog": {
+    "papers": 99,
+    "academic": 84,
+    "general_training": 15
+  },
+  "automated_tests": {
+    "total": 234,
+    "passed": 234,
+    "failed": 0
+  },
+  "build": "passed",
+  "typecheck": "passed",
+  "shared_player": "Cambridge IELTS 21 Academic Test 3",
+  "picture_repair": {
+    "verified_image_crops": 49,
+    "keys_preserved": true,
+    "direct_example": "Cambridge 1 Academic Test 1 Listening Question 2"
+  },
+  "native_questions": {
+    "verified_table_groups": 10,
+    "writing_tables": 12,
+    "new_writing_figures": 72,
+    "new_listening_diagrams": 21
+  },
+  "limits": [
+    "Not every question in the bank has been manually compared to the original PDF.",
+    "Scoring is withheld for revised-source key/control conflicts.",
+    "A real OpenAI request was not run."
+  ]
+}

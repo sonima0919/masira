@@ -1,0 +1,1910 @@
+[
+  {
+    "examId": "cambridge-1-academic-test-1",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c1-academic-t1-listening-q1",
+        "text": "Circle the appropriate letter.\n\nExample\nWhat has the woman lost?\nA  a briefcase (example answer)\nB  a suitcase\nC  a handbag\nD  a wallet"
+      },
+      {
+        "questionId": "c1-academic-t1-listening-q6",
+        "text": "Complete the form. Write NO MORE THAN THREE WORDS for each answer.\n\nPERSONAL DETAILS FORM\n\nName: Mary (6)\n\nAddress: Flat 2\n(7) (8) Road\nCanterbury\n\nTelephone: (9)\n\nEstimated value of lost item: £ (10)",
+        "answerSlots": [
+          {
+            "number": 6,
+            "start": 102,
+            "end": 105
+          },
+          {
+            "number": 7,
+            "start": 123,
+            "end": 126
+          },
+          {
+            "number": 8,
+            "start": 127,
+            "end": 130
+          },
+          {
+            "number": 9,
+            "start": 159,
+            "end": 162
+          },
+          {
+            "number": 10,
+            "start": 196,
+            "end": 200
+          }
+        ]
+      },
+      {
+        "questionId": "c1-academic-t1-listening-q11",
+        "text": "Tick the THREE other items which are mentioned in the news headlines.\n\nNEWS HEADLINES\nExample: B  Money promised for drought victims"
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t1-listening-q1",
+        "text": "What does her briefcase look like?",
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q1-option-a.png",
+            "imageAlt": "Upright briefcase with two buckles"
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q1-option-b.png",
+            "imageAlt": "Flat briefcase with two latches"
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q1-option-c.png",
+            "imageAlt": "Upright briefcase with one buckle"
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q1-option-d.png",
+            "imageAlt": "Flat briefcase with one central latch"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-18.jpg",
+        "sourceRects": [
+          [
+            106,
+            553,
+            237,
+            704
+          ],
+          [
+            253,
+            553,
+            412,
+            704
+          ],
+          [
+            428,
+            553,
+            565,
+            704
+          ],
+          [
+            576,
+            553,
+            746,
+            704
+          ]
+        ]
+      },
+      {
+        "id": "c1-academic-t1-listening-q2",
+        "text": "Which picture shows the distinguishing features?",
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q2-option-a.png",
+            "imageAlt": "SAGI label on the left and scratch on the right"
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q2-option-b.png",
+            "imageAlt": "SAGI label and scratch on the right"
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q2-option-c.png",
+            "imageAlt": "SAGI label and scratch on the left"
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q2-option-d.png",
+            "imageAlt": "Scratch on the left and SAGI label on the right"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-18.jpg",
+        "sourceRects": [
+          [
+            114,
+            771,
+            269,
+            878
+          ],
+          [
+            270,
+            771,
+            428,
+            878
+          ],
+          [
+            432,
+            771,
+            592,
+            878
+          ],
+          [
+            596,
+            771,
+            754,
+            878
+          ]
+        ]
+      },
+      {
+        "id": "c1-academic-t1-listening-q3",
+        "text": "What did she have inside her briefcase?",
+        "options": [
+          {
+            "value": "A",
+            "text": "wallet, pens and novel"
+          },
+          {
+            "value": "B",
+            "text": "papers and wallet"
+          },
+          {
+            "value": "C",
+            "text": "pens and novel"
+          },
+          {
+            "value": "D",
+            "text": "papers, pens and novel"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-18.jpg"
+      },
+      {
+        "id": "c1-academic-t1-listening-q4",
+        "text": "Where was she standing when she lost her briefcase?",
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q4-option-a.png",
+            "imageAlt": "Woman with a briefcase alongside her legs in front of train doors"
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q4-option-b.png",
+            "imageAlt": "Woman farther back in the doorway, with a bag at her side"
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q4-option-c.png",
+            "imageAlt": "Woman at the train doorway with a briefcase leaning in front"
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q4-option-d.png",
+            "imageAlt": "Woman with a briefcase alongside her legs in front of a bench"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "sourceRects": [
+          [
+            110,
+            117,
+            268,
+            280
+          ],
+          [
+            272,
+            117,
+            433,
+            280
+          ],
+          [
+            436,
+            117,
+            598,
+            280
+          ],
+          [
+            601,
+            117,
+            762,
+            280
+          ]
+        ]
+      },
+      {
+        "id": "c1-academic-t1-listening-q5",
+        "text": "What time was it when she lost her briefcase?",
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q5-option-a.png",
+            "imageAlt": "Clock with hands pointing near four and five"
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q5-option-b.png",
+            "imageAlt": "Clock with its hands very close together near five"
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q5-option-c.png",
+            "imageAlt": "Clock with the long hand at six and the short hand near six"
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t1-listening-q5-option-d.png",
+            "imageAlt": "Clock with the long hand near eleven and the short hand near six"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "sourceRects": [
+          [
+            129,
+            345,
+            234,
+            451
+          ],
+          [
+            291,
+            345,
+            395,
+            451
+          ],
+          [
+            451,
+            345,
+            557,
+            451
+          ],
+          [
+            613,
+            345,
+            720,
+            451
+          ]
+        ]
+      },
+      {
+        "id": "c1-academic-t1-listening-q6",
+        "text": "",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q7",
+        "text": "",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q8",
+        "text": "",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q9",
+        "text": "",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q10",
+        "text": "",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-19.jpg",
+        "contextOnly": true,
+        "answerPrefix": "£"
+      },
+      {
+        "id": "c1-academic-t1-listening-q11",
+        "text": "Tick the THREE other items which are mentioned in the news headlines.",
+        "options": [
+          {
+            "value": "A",
+            "text": "Rivers flood in the north"
+          },
+          {
+            "value": "C",
+            "text": "Nurses on strike in Melbourne"
+          },
+          {
+            "value": "D",
+            "text": "Passengers rescued from ship"
+          },
+          {
+            "value": "E",
+            "text": "Passengers rescued from plane"
+          },
+          {
+            "value": "F",
+            "text": "Bus and train drivers national strike threat"
+          },
+          {
+            "value": "G",
+            "text": "Teachers demand more pay"
+          },
+          {
+            "value": "H",
+            "text": "New uniform for QANTAS staff"
+          },
+          {
+            "value": "I",
+            "text": "National airports under new management"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-20.jpg"
+      },
+      {
+        "id": "c1-academic-t1-listening-q12",
+        "text": "Tick the THREE other items which are mentioned in the news headlines.",
+        "options": [
+          {
+            "value": "A",
+            "text": "Rivers flood in the north"
+          },
+          {
+            "value": "C",
+            "text": "Nurses on strike in Melbourne"
+          },
+          {
+            "value": "D",
+            "text": "Passengers rescued from ship"
+          },
+          {
+            "value": "E",
+            "text": "Passengers rescued from plane"
+          },
+          {
+            "value": "F",
+            "text": "Bus and train drivers national strike threat"
+          },
+          {
+            "value": "G",
+            "text": "Teachers demand more pay"
+          },
+          {
+            "value": "H",
+            "text": "New uniform for QANTAS staff"
+          },
+          {
+            "value": "I",
+            "text": "National airports under new management"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-20.jpg"
+      },
+      {
+        "id": "c1-academic-t1-listening-q13",
+        "text": "Tick the THREE other items which are mentioned in the news headlines.",
+        "options": [
+          {
+            "value": "A",
+            "text": "Rivers flood in the north"
+          },
+          {
+            "value": "C",
+            "text": "Nurses on strike in Melbourne"
+          },
+          {
+            "value": "D",
+            "text": "Passengers rescued from ship"
+          },
+          {
+            "value": "E",
+            "text": "Passengers rescued from plane"
+          },
+          {
+            "value": "F",
+            "text": "Bus and train drivers national strike threat"
+          },
+          {
+            "value": "G",
+            "text": "Teachers demand more pay"
+          },
+          {
+            "value": "H",
+            "text": "New uniform for QANTAS staff"
+          },
+          {
+            "value": "I",
+            "text": "National airports under new management"
+          }
+        ],
+        "sourcePage": "/exam-assets/cambridge1/shared-page-20.jpg"
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-1",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c1-academic-t1-listening-q14",
+        "text": "Complete the notes below by writing NO MORE THAN THREE WORDS in the spaces provided.\n\nThe Government plans to give $14 ........ to assist the farmers. This money was to be spent on improving Sydney’s 15 ........ but has now been re-allocated.\nAustralia has experienced its worst drought in over fifty years.\nFarmers say that the money will not help them because it is 16 ........ .\n\nAn aeroplane which was carrying a group of 17 ........ was forced to land just 18 ........ minutes after take-off.\nThe passengers were rescued by 19 ........ . The operation was helped because of the good weather. The passengers thanked the 20 ........ for saving their lives but unfortunately they lost their 21 ........ ."
+      },
+      {
+        "questionId": "c1-academic-t1-listening-q26",
+        "text": "Complete the notes below using NO MORE THAN THREE WORDS.\n\nCourse requirements:\n\nTutorial paper:\n• A piece of work on a given topic. Students must:\n  • 26 ........ for 25 minutes\n  • 27 ........\n  • give to lecturer for marking\n\nEssay topic:\nUsually 28 ........\n\nType of exam:\n29 ........\n\nLibrary:\nImportant books are in 30 ........ .\n\nFocus of course:\nFocus on 31 ........ ."
+      },
+      {
+        "questionId": "c1-academic-t1-listening-q34",
+        "text": "Complete the notes in NO MORE THAN THREE WORDS.\n\nThe subjects taken in the first semester in this course are psychology, sociology, 34 ........ .\nEnter both subjects joined by “and”.\n\nStudents may have problems with 35 ........ and 36 ........ ."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t1-listening-q14",
+        "text": "",
+        "contextOnly": true,
+        "answerPrefix": "$"
+      },
+      {
+        "id": "c1-academic-t1-listening-q15",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q16",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q17",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q18",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q19",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q20",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q21",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q26",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q27",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q28",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q29",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q30",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q31",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q34",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q35",
+        "text": "",
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-listening-q36",
+        "text": "",
+        "contextOnly": true
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-1",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-academic-t1-reading-q23",
+        "text": "Choose the appropriate letters A–D and write them in boxes 23–25 on your answer sheet."
+      },
+      {
+        "questionId": "c1-academic-t1-reading-q26",
+        "text": "The writer mentions a number of factors which lead him to doubt the value of the WZCS document. Which THREE of the following factors are mentioned? Write your answers (A–F) in boxes 26–28 on your answer sheet.\n\nList of Factors."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t1-reading-q23",
+        "text": "What were the objectives of the WZCS document?",
+        "options": [
+          {
+            "value": "A",
+            "text": "to improve the calibre of zoos world-wide"
+          },
+          {
+            "value": "B",
+            "text": "to identify zoos suitable for conservation practice"
+          },
+          {
+            "value": "C",
+            "text": "to provide funds for zoos in underdeveloped countries"
+          },
+          {
+            "value": "D",
+            "text": "to list the endangered species of the world"
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t1-reading-q24",
+        "text": "Why does the writer refer to Robin Hill Adventure Park?",
+        "options": [
+          {
+            "value": "A",
+            "text": "to support the Isle of Wight local council"
+          },
+          {
+            "value": "B",
+            "text": "to criticise the 1981 Zoo Licensing Act"
+          },
+          {
+            "value": "C",
+            "text": "to illustrate a weakness in the WZCS document"
+          },
+          {
+            "value": "D",
+            "text": "to exemplify the standards in AAZPA zoos"
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t1-reading-q25",
+        "text": "What word best describes the writer’s response to Colin Tudges’ prediction on captive breeding programmes?",
+        "options": [
+          {
+            "value": "A",
+            "text": "disbelieving"
+          },
+          {
+            "value": "B",
+            "text": "impartial"
+          },
+          {
+            "value": "C",
+            "text": "prejudiced"
+          },
+          {
+            "value": "D",
+            "text": "accepting"
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t1-reading-q26",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "the number of unregistered zoos in the world"
+          },
+          {
+            "value": "B",
+            "text": "the lack of money in developing countries"
+          },
+          {
+            "value": "C",
+            "text": "the actions of the Isle of Wight local council"
+          },
+          {
+            "value": "D",
+            "text": "the failure of the WZCS to examine the standards of the “core zoos”"
+          },
+          {
+            "value": "E",
+            "text": "the unrealistic aim of the WZCS in view of the number of species “saved” to date"
+          },
+          {
+            "value": "F",
+            "text": "the policies of WZCS zoo managers"
+          }
+        ],
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-reading-q27",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "the number of unregistered zoos in the world"
+          },
+          {
+            "value": "B",
+            "text": "the lack of money in developing countries"
+          },
+          {
+            "value": "C",
+            "text": "the actions of the Isle of Wight local council"
+          },
+          {
+            "value": "D",
+            "text": "the failure of the WZCS to examine the standards of the “core zoos”"
+          },
+          {
+            "value": "E",
+            "text": "the unrealistic aim of the WZCS in view of the number of species “saved” to date"
+          },
+          {
+            "value": "F",
+            "text": "the policies of WZCS zoo managers"
+          }
+        ],
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t1-reading-q28",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "the number of unregistered zoos in the world"
+          },
+          {
+            "value": "B",
+            "text": "the lack of money in developing countries"
+          },
+          {
+            "value": "C",
+            "text": "the actions of the Isle of Wight local council"
+          },
+          {
+            "value": "D",
+            "text": "the failure of the WZCS to examine the standards of the “core zoos”"
+          },
+          {
+            "value": "E",
+            "text": "the unrealistic aim of the WZCS in view of the number of species “saved” to date"
+          },
+          {
+            "value": "F",
+            "text": "the policies of WZCS zoo managers"
+          }
+        ],
+        "contextOnly": true
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-3",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c1-academic-t3-listening-q1",
+        "text": "Circle the appropriate letter.\n\nExample: How does the woman travel every day?\nA by car\nB by bus\nC on foot (example answer)\nD by train"
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t3-listening-q4",
+        "text": "Which picture shows the correct location of the Administration office?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-61.jpg",
+        "sourceRects": {
+          "A": [
+            106,
+            137,
+            426,
+            356
+          ],
+          "B": [
+            426,
+            137,
+            759,
+            357
+          ],
+          "C": [
+            104,
+            355,
+            428,
+            569
+          ],
+          "D": [
+            427,
+            354,
+            759,
+            571
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t3-listening-q4-a.png",
+            "imageAlt": "Administration office on the upper left of the map; car park to the right of the road."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t3-listening-q4-b.png",
+            "imageAlt": "Administration office on the lower right of the map; car park on the upper right."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t3-listening-q4-c.png",
+            "imageAlt": "Administration office on the lower left of the map, across the diagonal road from the pool and car park."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t3-listening-q4-d.png",
+            "imageAlt": "Administration office on the lower right of the map; car park on the upper left."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-4",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c1-academic-t4-listening-q1",
+        "text": "Circle the appropriate letter.\n\nExample: What are the students looking for?\nA Main Hall (example answer)\nB Great Hall\nC Old Hall\nD Old Building"
+      },
+      {
+        "questionId": "c1-academic-t4-listening-q11",
+        "text": "Circle the appropriate letter."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t4-listening-q1",
+        "text": "Where is the administration building?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-81.jpg",
+        "sourceRects": {
+          "A": [
+            107,
+            508,
+            268,
+            664
+          ],
+          "B": [
+            270,
+            508,
+            430,
+            664
+          ],
+          "C": [
+            432,
+            508,
+            593,
+            664
+          ],
+          "D": [
+            595,
+            508,
+            757,
+            664
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q1-a.png",
+            "imageAlt": "Small administration building on the right, on the far side of the road."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q1-b.png",
+            "imageAlt": "Large administration building on the right, in front of the small building."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q1-c.png",
+            "imageAlt": "Small administration building on the left, on the far side of the road."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q1-d.png",
+            "imageAlt": "Large administration building on the left, in front of the small building."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q2",
+        "text": "How many people are waiting in the queue?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-81.jpg",
+        "sourceRects": {},
+        "options": [
+          {
+            "value": "A",
+            "text": "50"
+          },
+          {
+            "value": "B",
+            "text": "100"
+          },
+          {
+            "value": "C",
+            "text": "200"
+          },
+          {
+            "value": "D",
+            "text": "300"
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q3",
+        "text": "What does the woman order for lunch?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-81.jpg",
+        "sourceRects": {
+          "A": [
+            103,
+            809,
+            270,
+            977
+          ],
+          "B": [
+            272,
+            809,
+            429,
+            977
+          ],
+          "C": [
+            430,
+            809,
+            593,
+            977
+          ],
+          "D": [
+            595,
+            809,
+            759,
+            977
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q3-a.png",
+            "imageAlt": "Pizza in an open box."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q3-b.png",
+            "imageAlt": "A stacked sandwich."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q3-c.png",
+            "imageAlt": "A hot dog."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q3-d.png",
+            "imageAlt": "A bowl of noodles with chopsticks."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q4",
+        "text": "What does the woman order to drink?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-82.jpg",
+        "sourceRects": {
+          "A": [
+            140,
+            109,
+            230,
+            262
+          ],
+          "B": [
+            277,
+            109,
+            418,
+            262
+          ],
+          "C": [
+            459,
+            106,
+            562,
+            260
+          ],
+          "D": [
+            628,
+            109,
+            719,
+            262
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q4-a.png",
+            "imageAlt": "A cola can."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q4-b.png",
+            "imageAlt": "A steaming cup on a saucer."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q4-c.png",
+            "imageAlt": "A carton with a cow on it and a straw."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q4-d.png",
+            "imageAlt": "A juice bottle with a fruit label."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q5",
+        "text": "How much money does the woman give the man?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-82.jpg",
+        "sourceRects": {},
+        "options": [
+          {
+            "value": "A",
+            "text": "$2.00"
+          },
+          {
+            "value": "B",
+            "text": "$3.00"
+          },
+          {
+            "value": "C",
+            "text": "$3.50"
+          },
+          {
+            "value": "D",
+            "text": "$5.00"
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q11",
+        "text": "What did the man buy for her to eat?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-82.jpg",
+        "sourceRects": {
+          "A": [
+            110,
+            714,
+            267,
+            870
+          ],
+          "B": [
+            277,
+            714,
+            427,
+            870
+          ],
+          "C": [
+            430,
+            714,
+            590,
+            870
+          ],
+          "D": [
+            596,
+            714,
+            758,
+            870
+          ]
+        },
+        "type": "choice",
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q11-a.png",
+            "imageAlt": "An apple, a sandwich and a steaming cup."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q11-b.png",
+            "imageAlt": "An apple, a sandwich and a juice bottle."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q11-c.png",
+            "imageAlt": "An apple, a slice of pizza and a juice bottle."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c1-academic-t4-listening-q11-d.png",
+            "imageAlt": "An apple, a slice of pizza and a steaming cup."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t4-listening-q12",
+        "text": "What must the students do as part of registration at the university?",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-82.jpg",
+        "sourceRects": {},
+        "type": "choice",
+        "options": [
+          {
+            "value": "A",
+            "text": "Check the notice board in the Law Faculty."
+          },
+          {
+            "value": "B",
+            "text": "Find out about lectures."
+          },
+          {
+            "value": "C",
+            "text": "Organise tutorial groups."
+          },
+          {
+            "value": "D",
+            "text": "Pay the union fees."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-2-academic-test-4",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c2-academic-t4-listening-q31",
+        "text": "Circle the correct letters A–C.",
+        "title": "Questions 31–35"
+      }
+    ],
+    "questions": [
+      {
+        "id": "c2-academic-t4-listening-q33",
+        "text": "Which pie chart shows the proportion of men and women respondents?",
+        "sourcePage": "/exam-assets/cambridge2/shared-page-74.jpg",
+        "sourceRects": {
+          "A": [
+            211,
+            400,
+            298,
+            488
+          ],
+          "B": [
+            350,
+            400,
+            436,
+            488
+          ],
+          "C": [
+            487,
+            401,
+            574,
+            490
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c2-academic-t4-listening-q33-a.png",
+            "imageAlt": "Pie chart with the men’s share slightly smaller than half."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c2-academic-t4-listening-q33-b.png",
+            "imageAlt": "Pie chart with the men’s share larger than half."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c2-academic-t4-listening-q33-c.png",
+            "imageAlt": "Pie chart with the men’s share smaller than half, by a wider margin than in A."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-3-academic-test-1",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c3-academic-t1-listening-q31",
+        "text": "Choose the correct letters A–C."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c3-academic-t1-listening-q31",
+        "text": "Which column of the bar chart represents the figures quoted?",
+        "sourcePage": "/exam-assets/cambridge3/shared-page-16.jpg",
+        "sourceRects": {
+          "figure": [
+            106,
+            236,
+            470,
+            425
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A"
+          },
+          {
+            "value": "B",
+            "text": "B"
+          },
+          {
+            "value": "C",
+            "text": "C"
+          }
+        ],
+        "image": "/exam-assets/native-figures/c3-academic-t1-listening-q31-figure.png",
+        "imageAlt": "Bar chart: People with back pain, UK daily figures. Bars A, B and C reach 250,000, 500,000 and 1,000,000 respectively."
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-3-academic-test-4",
+    "skill": "listening",
+    "groups": [
+      {
+        "questionId": "c3-academic-t4-listening-q39",
+        "text": "Choose the correct letters A–D."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c3-academic-t4-listening-q39",
+        "text": "Which is the correct construction for acoustic double glazing?",
+        "sourcePage": "/exam-assets/cambridge3/shared-page-86.jpg",
+        "sourceRects": {
+          "A": [
+            113,
+            639,
+            352,
+            796
+          ],
+          "B": [
+            397,
+            640,
+            644,
+            799
+          ],
+          "C": [
+            109,
+            853,
+            348,
+            1010
+          ],
+          "D": [
+            398,
+            854,
+            639,
+            1012
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "A",
+            "image": "/exam-assets/native-figures/c3-academic-t4-listening-q39-a.png",
+            "imageAlt": "From outside to inside: 8 mm pane, 6 cm gap and 6 mm pane."
+          },
+          {
+            "value": "B",
+            "text": "B",
+            "image": "/exam-assets/native-figures/c3-academic-t4-listening-q39-b.png",
+            "imageAlt": "From outside to inside: 8 mm pane, 6 cm gap and 8 mm pane."
+          },
+          {
+            "value": "C",
+            "text": "C",
+            "image": "/exam-assets/native-figures/c3-academic-t4-listening-q39-c.png",
+            "imageAlt": "From outside to inside: 6 mm pane, 7 cm gap and 7 mm pane."
+          },
+          {
+            "value": "D",
+            "text": "D",
+            "image": "/exam-assets/native-figures/c3-academic-t4-listening-q39-d.png",
+            "imageAlt": "From outside to inside: 8 mm pane, 7 cm gap and 6 mm pane."
+          }
+        ]
+      },
+      {
+        "id": "c3-academic-t4-listening-q40",
+        "text": "What is the best layout for the houses?",
+        "sourcePage": "/exam-assets/cambridge3/shared-page-87.jpg",
+        "sourceRects": {
+          "figure": [
+            42,
+            119,
+            698,
+            374
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "Living rooms nearest the highway; bedrooms at the back."
+          },
+          {
+            "value": "B",
+            "text": "Bedrooms nearest the highway; kitchen at the back."
+          },
+          {
+            "value": "C",
+            "text": "Kitchen nearest the highway; living rooms at the back."
+          },
+          {
+            "value": "D",
+            "text": "Dining room nearest the highway; garage at the back."
+          }
+        ],
+        "image": "/exam-assets/native-figures/c3-academic-t4-listening-q40-figure.png",
+        "imageAlt": "Four A–D house layouts, with the highway at the top."
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-4-academic-test-1",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c4-academic-t1-reading-q30",
+        "text": "Look at the following diagrams (Questions 30–32), and the list of types of movement below.\nMatch each diagram to the type of movement A–E generally assigned to it in the experiment.\nChoose the correct letter A–E and write them in boxes 30–32 on your answer sheet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c4-academic-t1-reading-q30",
+        "text": "Diagram 30",
+        "sourcePage": "/exam-assets/cambridge4/shared-page-23.jpg",
+        "sourceRects": {
+          "figure": [
+            206,
+            741,
+            323,
+            866
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "steady spinning"
+          },
+          {
+            "value": "B",
+            "text": "jerky movement"
+          },
+          {
+            "value": "C",
+            "text": "rapid spinning"
+          },
+          {
+            "value": "D",
+            "text": "wobbling movement"
+          },
+          {
+            "value": "E",
+            "text": "use of brakes"
+          }
+        ],
+        "image": "/exam-assets/native-figures/c4-academic-t1-reading-q30-figure.png",
+        "imageAlt": "Wheel with solid straight spokes extending past the rim."
+      },
+      {
+        "id": "c4-academic-t1-reading-q31",
+        "text": "Diagram 31",
+        "sourcePage": "/exam-assets/cambridge4/shared-page-23.jpg",
+        "sourceRects": {
+          "figure": [
+            364,
+            744,
+            481,
+            861
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "steady spinning"
+          },
+          {
+            "value": "B",
+            "text": "jerky movement"
+          },
+          {
+            "value": "C",
+            "text": "rapid spinning"
+          },
+          {
+            "value": "D",
+            "text": "wobbling movement"
+          },
+          {
+            "value": "E",
+            "text": "use of brakes"
+          }
+        ],
+        "image": "/exam-assets/native-figures/c4-academic-t1-reading-q31-figure.png",
+        "imageAlt": "Wheel with dashed straight spokes."
+      },
+      {
+        "id": "c4-academic-t1-reading-q32",
+        "text": "Diagram 32",
+        "sourcePage": "/exam-assets/cambridge4/shared-page-23.jpg",
+        "sourceRects": {
+          "figure": [
+            522,
+            744,
+            641,
+            862
+          ]
+        },
+        "options": [
+          {
+            "value": "A",
+            "text": "steady spinning"
+          },
+          {
+            "value": "B",
+            "text": "jerky movement"
+          },
+          {
+            "value": "C",
+            "text": "rapid spinning"
+          },
+          {
+            "value": "D",
+            "text": "wobbling movement"
+          },
+          {
+            "value": "E",
+            "text": "use of brakes"
+          }
+        ],
+        "image": "/exam-assets/native-figures/c4-academic-t1-reading-q32-figure.png",
+        "imageAlt": "Wheel with curved spokes."
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-2",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-academic-t2-reading-q11",
+        "text": "Choose the appropriate letters A–D and write them in boxes 11 and 12 on your answer sheet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t2-reading-q11",
+        "text": "A study of monkeys has shown that",
+        "options": [
+          {
+            "value": "A",
+            "text": "monkeys are not usually right-handed."
+          },
+          {
+            "value": "B",
+            "text": "monkeys display a capacity for speech."
+          },
+          {
+            "value": "C",
+            "text": "monkey brains are smaller than human brains."
+          },
+          {
+            "value": "D",
+            "text": "monkey brains are asymmetric."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t2-reading-q12",
+        "text": "According to the writer, left-handed people",
+        "options": [
+          {
+            "value": "A",
+            "text": "will often develop a stammer."
+          },
+          {
+            "value": "B",
+            "text": "have undergone hardship for years."
+          },
+          {
+            "value": "C",
+            "text": "are untrustworthy."
+          },
+          {
+            "value": "D",
+            "text": "are good tennis players."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-3",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-academic-t3-reading-q33",
+        "text": "Choose the appropriate letters A–D and write them in boxes 33 and 34 on your answer sheet."
+      },
+      {
+        "questionId": "c1-academic-t3-reading-q35",
+        "text": "The writer mentions a number of factors that have resulted in employees working longer hours. Which FOUR of the following factors are mentioned? Write your answers (A–H) in boxes 35–38 on your answer sheet.\n\nList of Factors."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t3-reading-q33",
+        "text": "Bailyn argues that it is better for a company to employ more workers because",
+        "options": [
+          {
+            "value": "A",
+            "text": "it is easy to make excess staff redundant."
+          },
+          {
+            "value": "B",
+            "text": "crises occur if you are under-staffed."
+          },
+          {
+            "value": "C",
+            "text": "people are available to substitute for absent staff."
+          },
+          {
+            "value": "D",
+            "text": "they can project a positive image at work."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t3-reading-q34",
+        "text": "Schor thinks it will be difficult for workers in the US to reduce their working hours because",
+        "options": [
+          {
+            "value": "A",
+            "text": "they would not be able to afford cars or homes."
+          },
+          {
+            "value": "B",
+            "text": "employers are offering high incomes for long hours."
+          },
+          {
+            "value": "C",
+            "text": "the future is dependent on technological advances."
+          },
+          {
+            "value": "D",
+            "text": "they do not wish to return to the humble post-war era."
+          }
+        ]
+      },
+      {
+        "id": "c1-academic-t3-reading-q35",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "Books are available to help employees cope with stress."
+          },
+          {
+            "value": "B",
+            "text": "Extra work is offered to existing employees."
+          },
+          {
+            "value": "C",
+            "text": "Increased production has led to joblessness."
+          },
+          {
+            "value": "D",
+            "text": "Benefits and hours spent on the job are not linked."
+          },
+          {
+            "value": "E",
+            "text": "Overworked employees require longer to do their work."
+          },
+          {
+            "value": "F",
+            "text": "Longer hours indicate greater commitment to the firm."
+          },
+          {
+            "value": "G",
+            "text": "Managers estimate staff productivity in terms of hours worked."
+          },
+          {
+            "value": "H",
+            "text": "Employees value a career more than a family."
+          }
+        ],
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t3-reading-q36",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "Books are available to help employees cope with stress."
+          },
+          {
+            "value": "B",
+            "text": "Extra work is offered to existing employees."
+          },
+          {
+            "value": "C",
+            "text": "Increased production has led to joblessness."
+          },
+          {
+            "value": "D",
+            "text": "Benefits and hours spent on the job are not linked."
+          },
+          {
+            "value": "E",
+            "text": "Overworked employees require longer to do their work."
+          },
+          {
+            "value": "F",
+            "text": "Longer hours indicate greater commitment to the firm."
+          },
+          {
+            "value": "G",
+            "text": "Managers estimate staff productivity in terms of hours worked."
+          },
+          {
+            "value": "H",
+            "text": "Employees value a career more than a family."
+          }
+        ],
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t3-reading-q37",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "Books are available to help employees cope with stress."
+          },
+          {
+            "value": "B",
+            "text": "Extra work is offered to existing employees."
+          },
+          {
+            "value": "C",
+            "text": "Increased production has led to joblessness."
+          },
+          {
+            "value": "D",
+            "text": "Benefits and hours spent on the job are not linked."
+          },
+          {
+            "value": "E",
+            "text": "Overworked employees require longer to do their work."
+          },
+          {
+            "value": "F",
+            "text": "Longer hours indicate greater commitment to the firm."
+          },
+          {
+            "value": "G",
+            "text": "Managers estimate staff productivity in terms of hours worked."
+          },
+          {
+            "value": "H",
+            "text": "Employees value a career more than a family."
+          }
+        ],
+        "contextOnly": true
+      },
+      {
+        "id": "c1-academic-t3-reading-q38",
+        "text": "",
+        "options": [
+          {
+            "value": "A",
+            "text": "Books are available to help employees cope with stress."
+          },
+          {
+            "value": "B",
+            "text": "Extra work is offered to existing employees."
+          },
+          {
+            "value": "C",
+            "text": "Increased production has led to joblessness."
+          },
+          {
+            "value": "D",
+            "text": "Benefits and hours spent on the job are not linked."
+          },
+          {
+            "value": "E",
+            "text": "Overworked employees require longer to do their work."
+          },
+          {
+            "value": "F",
+            "text": "Longer hours indicate greater commitment to the firm."
+          },
+          {
+            "value": "G",
+            "text": "Managers estimate staff productivity in terms of hours worked."
+          },
+          {
+            "value": "H",
+            "text": "Employees value a career more than a family."
+          }
+        ],
+        "contextOnly": true
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-4",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-academic-t4-reading-q39",
+        "text": "Choose the appropriate letter A–D and write it in box 39 on your answer sheet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-academic-t4-reading-q39",
+        "text": "An alternative heading for the passage could be:",
+        "options": [
+          {
+            "value": "A",
+            "text": "The protection of native flora and fauna"
+          },
+          {
+            "value": "B",
+            "text": "Influential factors in assessing survival probability"
+          },
+          {
+            "value": "C",
+            "text": "An economic rationale for the logging of forests"
+          },
+          {
+            "value": "D",
+            "text": "Preventive measures for the extinction of a species"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-general-test-a",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-general-tA-reading-q9",
+        "text": "Choose the appropriate letters A–D and write them in boxes 9–14 on your answer sheet."
+      }
+    ],
+    "questions": [
+      {
+        "id": "c1-general-tA-reading-q9",
+        "text": "If you want to sit at the front of the coach",
+        "options": [
+          {
+            "value": "A",
+            "text": "ask when you get on the coach."
+          },
+          {
+            "value": "B",
+            "text": "arrive early on the departure date."
+          },
+          {
+            "value": "C",
+            "text": "book your seat well in advance."
+          },
+          {
+            "value": "D",
+            "text": "avoid travelling at peak times."
+          }
+        ]
+      },
+      {
+        "id": "c1-general-tA-reading-q10",
+        "text": "Your air tickets",
+        "options": [
+          {
+            "value": "A",
+            "text": "will be sent to your departure point."
+          },
+          {
+            "value": "B",
+            "text": "must be collected before leaving."
+          },
+          {
+            "value": "C",
+            "text": "will be enclosed with other documents."
+          },
+          {
+            "value": "D",
+            "text": "may be held by your coach driver."
+          }
+        ]
+      },
+      {
+        "id": "c1-general-tA-reading-q11",
+        "text": "If you need a special diet you should",
+        "options": [
+          {
+            "value": "A",
+            "text": "inform the hotel when you arrive."
+          },
+          {
+            "value": "B",
+            "text": "pay extra with the booking."
+          },
+          {
+            "value": "C",
+            "text": "tell the coach company."
+          },
+          {
+            "value": "D",
+            "text": "book tourist class."
+          }
+        ]
+      },
+      {
+        "id": "c1-general-tA-reading-q12",
+        "text": "It may be necessary to pay extra for",
+        "options": [
+          {
+            "value": "A",
+            "text": "a bathroom."
+          },
+          {
+            "value": "B",
+            "text": "boat tickets."
+          },
+          {
+            "value": "C",
+            "text": "additional luggage."
+          },
+          {
+            "value": "D",
+            "text": "entertainment."
+          }
+        ]
+      },
+      {
+        "id": "c1-general-tA-reading-q13",
+        "text": "Entertainment is available",
+        "options": [
+          {
+            "value": "A",
+            "text": "at all hotels."
+          },
+          {
+            "value": "B",
+            "text": "if there is the demand."
+          },
+          {
+            "value": "C",
+            "text": "upon request."
+          },
+          {
+            "value": "D",
+            "text": "for an additional cost."
+          }
+        ]
+      },
+      {
+        "id": "c1-general-tA-reading-q14",
+        "text": "With every booking Classic Tours guarantee you will be able to",
+        "options": [
+          {
+            "value": "A",
+            "text": "request high quality meals."
+          },
+          {
+            "value": "B",
+            "text": "take hand luggage on the coach."
+          },
+          {
+            "value": "C",
+            "text": "use your own personal bathroom."
+          },
+          {
+            "value": "D",
+            "text": "see a film if you want to."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "examId": "cambridge-1-academic-test-2",
+    "skill": "reading",
+    "groups": [
+      {
+        "questionId": "c1-academic-t2-reading-q20",
+        "text": "Label the diagram below. Choose ONE OR TWO WORDS from the Reading Passage for each answer. Write your answers in boxes 20–23 on your answer sheet.\n\nA BEEHIVE",
+        "image": "/exam-assets/native-figures/c1-academic-t2-reading-q20-beehive.png",
+        "imageAlt": "An exploded view of a beehive, with callouts numbered 20 to 23.",
+        "sourcePage": "/exam-assets/cambridge1/shared-page-53.jpg",
+        "sourceRect": [
+          158,
+          221,
+          722,
+          609
+        ]
+      }
+    ],
+    "questions": []
+  }
+]

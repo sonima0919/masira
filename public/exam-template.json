@@ -1,0 +1,202 @@
+{
+  "title": "Original practice · Reading and Writing",
+  "exam": "IELTS Academic",
+  "collection": "Original interface sample",
+  "sourceUrl": "https://masira-migration.kuqalageb06.chatgpt.site",
+  "permissionConfirmed": true,
+  "sections": [
+    {
+      "id": "reading",
+      "skill": "reading",
+      "title": "Reading · Interface walkthrough",
+      "seconds": 3600,
+      "instructions": "Original sample for exploring the interface. Read the passage and answer the questions. This is not a Cambridge test.",
+      "materials": [
+        {
+          "id": "garden",
+          "title": "A small experiment in urban gardening",
+          "text": "A\nIn a town with limited open land, a library offered its unused roof to a neighbourhood gardening group. The volunteers used containers rather than planting directly in the roof. Their first aim was to learn which vegetables could grow in a shallow layer of soil.\n\nB\nThe group recorded watering times in a shared notebook. They found that containers beside a pale wall dried more slowly than those in the centre of the roof. The volunteers decided to repeat the comparison before offering advice to other groups.\n\nC\nVisitors could attend a free workshop on Saturday mornings. The organisers emphasised that a successful garden required regular observation, rather than expensive equipment."
+        },
+        {
+          "id": "sound",
+          "title": "Listening to the city",
+          "text": "A\nA group of students mapped the sounds around their college. Instead of measuring traffic alone, they noted birds, conversations and the sound of water. Each observation was made at the same three locations.\n\nB\nThe students returned in the morning and the afternoon. The quietest location in the morning was not always the quietest later in the day. This made the students cautious about describing any location with a single measurement.\n\nC\nTheir final map was displayed at the college entrance. It invited other students to add observations, but asked them to record the time and weather with every entry."
+        }
+      ],
+      "questions": [
+        {
+          "id": "demo-q1",
+          "materialId": "garden",
+          "type": "text",
+          "text": "Where did the volunteers create the garden? Use no more than TWO WORDS.",
+          "maxWords": 2,
+          "acceptedAnswers": [
+            "roof",
+            "library roof"
+          ]
+        },
+        {
+          "id": "demo-q2",
+          "materialId": "garden",
+          "type": "tfng",
+          "text": "The volunteers planted directly in the roof.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "acceptedAnswers": [
+            "FALSE"
+          ]
+        },
+        {
+          "id": "demo-q3",
+          "materialId": "garden",
+          "type": "choice",
+          "text": "What did the group decide to do before offering advice?",
+          "options": [
+            "Repeat their comparison",
+            "Buy expensive equipment",
+            "Move the containers indoors"
+          ],
+          "acceptedAnswers": [
+            "Repeat their comparison"
+          ]
+        },
+        {
+          "id": "demo-q4",
+          "materialId": "sound",
+          "type": "matching",
+          "text": "Which paragraph describes the public display?",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "acceptedAnswers": [
+            "C"
+          ]
+        },
+        {
+          "id": "demo-q5",
+          "materialId": "sound",
+          "type": "multi",
+          "text": "Which TWO details did contributors need to record?",
+          "options": [
+            "Time",
+            "Weather",
+            "Ticket price",
+            "Age"
+          ],
+          "acceptedAnswers": [
+            [
+              "Time",
+              "Weather"
+            ]
+          ]
+        },
+        {
+          "id": "demo-q6",
+          "materialId": "sound",
+          "type": "ynng",
+          "text": "A single sound measurement can always describe a location.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "acceptedAnswers": [
+            "NO"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "part-1",
+          "title": "Part 1",
+          "instructions": "Read the first passage and answer questions 1–3.",
+          "materialIds": [
+            "garden"
+          ],
+          "questionIds": [
+            "demo-q1",
+            "demo-q2",
+            "demo-q3"
+          ]
+        },
+        {
+          "id": "part-2",
+          "title": "Part 2",
+          "instructions": "Read the second passage and answer questions 4–6.",
+          "materialIds": [
+            "sound"
+          ],
+          "questionIds": [
+            "demo-q4",
+            "demo-q5",
+            "demo-q6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing · Original tasks",
+      "skill": "writing",
+      "seconds": 3600,
+      "instructions": "Complete both original tasks.",
+      "materials": [
+        {
+          "id": "writing-1",
+          "title": "Task 1 · Report",
+          "text": "A local library reports 120 weekly visitors in January and 180 in June. Its online workshop attendance rose from 40 to 90. Describe and compare these figures."
+        },
+        {
+          "id": "writing-2",
+          "title": "Task 2 · Essay",
+          "text": "Some communities invest in shared gardens. Discuss the benefits and limitations of this approach, using your own reasoning and examples."
+        }
+      ],
+      "questions": [
+        {
+          "id": "writing-q1",
+          "materialId": "writing-1",
+          "type": "writing",
+          "text": "Write your report.",
+          "minimumWords": 150
+        },
+        {
+          "id": "writing-q2",
+          "materialId": "writing-2",
+          "type": "writing",
+          "text": "Write your essay.",
+          "minimumWords": 250
+        }
+      ],
+      "parts": [
+        {
+          "id": "task-1",
+          "title": "Task 1",
+          "instructions": "Spend about 20 minutes on this task.",
+          "materialIds": [
+            "writing-1"
+          ],
+          "questionIds": [
+            "writing-q1"
+          ]
+        },
+        {
+          "id": "task-2",
+          "title": "Task 2",
+          "instructions": "Spend about 40 minutes on this task.",
+          "materialIds": [
+            "writing-2"
+          ],
+          "questionIds": [
+            "writing-q2"
+          ]
+        }
+      ]
+    }
+  ]
+}

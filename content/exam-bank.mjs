@@ -1,0 +1,9 @@
+// Server-only source packs and reviewed printed answer keys.
+// The Site owner explicitly declared distribution permission for Cambridge 21.
+import cambridge21 from './cambridge21-academic.mjs';
+import suppliedCambridge from './cambridge-sources.mjs';
+import {applyCambridgePictureRepairs} from './cambridge-picture-repairs.mjs';
+import {applyCambridgeReviewedListeningKeys} from './cambridge-reviewed-listening-keys.mjs';
+import reviewRepairs from './cambridge-source-review-repairs.json' with {type:'json'};
+const withPictures=applyCambridgePictureRepairs([...cambridge21,...suppliedCambridge]);
+export const EXAM_BANK=applyCambridgeReviewedListeningKeys(applyCambridgePictureRepairs(withPictures,reviewRepairs));

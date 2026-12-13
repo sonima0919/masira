@@ -1,0 +1,48 @@
+{
+  "release": 33,
+  "preset": "مسیرا برای نیما",
+  "catalog": {
+    "papers": 99,
+    "academic": 84,
+    "general_training": 15
+  },
+  "audit": {
+    "papers": 99,
+    "volumes": 21,
+    "sections": 365,
+    "questions": 8312,
+    "objectiveSections": 182,
+    "heldSections": 141,
+    "sourcePageImages": 1993,
+    "pictureOptions": 43,
+    "figures": 128,
+    "tables": 52,
+    "inlineMarkers": 1306,
+    "printedExampleGroups": 131,
+    "storedKeyScored": 1638,
+    "printedChoiceKeyMatches": 507,
+    "protectedKeyRepairs": 19,
+    "reviewedListeningKeyCells": 160,
+    "keyCellsToReview": 0,
+    "optionIdsToReview": 267,
+    "missingGraphicRubrics": 0,
+    "unreachableKeyOptions": 0,
+    "sourceAssets": 2341,
+    "patchedGroups": 122,
+    "patchedQuestions": 497,
+    "papersWithPatches": 69
+  },
+  "automated_tests": {
+    "total": 243,
+    "passed": 243,
+    "failed": 0
+  },
+  "build": "passed",
+  "typecheck": "passed",
+  "chrome_viewports": [
+    "1440×900",
+    "768×1024",
+    "390×844"
+  ],
+  "review_scope": "Whole-catalog structural validation and targeted visually verified corrections. The remaining source text and protected key cells have not all been individually reviewed."
+}

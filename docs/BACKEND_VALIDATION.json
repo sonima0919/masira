@@ -1,0 +1,48 @@
+{
+  "version": "v27-backend",
+  "date": "2026-11-15",
+  "build": "passed (Windows checkout compatibility shim used for filesystem ancestor metadata restrictions)",
+  "typecheck": "passed",
+  "full_tests": {
+    "total": 200,
+    "passed": 198,
+    "failed": 2,
+    "reason": "Original question PDF/media files absent from supplied archive; no generated substitutes."
+  },
+  "final_checks": {
+    "ui_openai_http_tests": "49/49 passed",
+    "isolated_http_restart_test": "2/2 passed"
+  },
+  "backend": "real local Node HTTP API, persistent SQLite and private object store",
+  "e2e": [
+    "signup/login/logout",
+    "password session survives restart",
+    "cross-account isolation",
+    "request object validation",
+    "workspace updates",
+    "native reading attempt and saved answers",
+    "missing audio section blocked before start",
+    "explicit non-persisted AI trial",
+    "offline deterministic study schedule",
+    "private speaking recordings and aggregate8MiB quota",
+    "owner-only audio replay after restart",
+    "admin activation",
+    "resource upload/publication",
+    "private file paths not served"
+  ],
+  "ai": {
+    "default_provider": "openai",
+    "model": "gpt-6-luna",
+    "trial": "fixed labelled output, no external request, no report persistence, no fabricated score",
+    "paid_live_api_verified": false,
+    "audio_limit": "transcription and qualitative feedback only; no invented pronunciation or fluency score"
+  },
+  "content": {
+    "source_papers": 143,
+    "ready_sections": 414,
+    "missing_critical_media_files": 83
+  },
+  "local_url": "http://127.0.0.1:5190",
+  "published": false,
+  "superseded_by": "CAMBRIDGE_VALIDATION_V28.json"
+}

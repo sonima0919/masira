@@ -1,0 +1,168 @@
+{
+  "sourceSha256": "f69fb894c36cd0eddf32836d6f22440facdf89053c919897128defd4cb72a637",
+  "mapping": "supplied sourcepage=legacy reviewed page-1",
+  "auditedAnchors": {
+    "11": "Listening1 OysterBay",
+    "17": "Reading1 DaviesSisters",
+    "30": "Writing1 Task1",
+    "31": "Writing1 Task2",
+    "32": "Speaking1",
+    "33": "Listening2 SteynfordCollege",
+    "39": "Reading2 Doanimalsdream",
+    "54": "Speaking2",
+    "55": "Listening3 FerryShetland",
+    "61": "Reading3 Savingthesaiga",
+    "75": "Speaking3",
+    "76": "Listening4 Broadbeach",
+    "82": "Reading4 Horses",
+    "97": "Speaking4",
+    "98": "Audioscripts start (excluded)"
+  },
+  "papers": [
+    {
+      "id": "cambridge-21-academic-test-1",
+      "url": "/exam-assets/cambridge21/test-1-questions.pdf",
+      "legacyReviewedPages": [
+        12,
+        33
+      ],
+      "suppliedSourcePages": [
+        11,
+        32
+      ],
+      "pageCount": 22,
+      "sha256": "b50838aa5a551feb88b59e0f230ffbb35cc7db5a04b7958de250fe3ce2a2f57e"
+    },
+    {
+      "id": "cambridge-21-academic-test-2",
+      "url": "/exam-assets/cambridge21/test-2-questions.pdf",
+      "legacyReviewedPages": [
+        34,
+        55
+      ],
+      "suppliedSourcePages": [
+        33,
+        54
+      ],
+      "pageCount": 22,
+      "sha256": "cf997ae79823bd7398bb885e3bd3de9a70019832d72e12e1af3e499c3718fda6"
+    },
+    {
+      "id": "cambridge-21-academic-test-3",
+      "url": "/exam-assets/cambridge21/test-3-questions.pdf",
+      "legacyReviewedPages": [
+        56,
+        76
+      ],
+      "suppliedSourcePages": [
+        55,
+        75
+      ],
+      "pageCount": 21,
+      "sha256": "c8fecff4b7f8036bcea586f9dd28b025af965d3fa955c99bca220ba7c459b675"
+    },
+    {
+      "id": "cambridge-21-academic-test-4",
+      "url": "/exam-assets/cambridge21/test-4-questions.pdf",
+      "legacyReviewedPages": [
+        77,
+        98
+      ],
+      "suppliedSourcePages": [
+        76,
+        97
+      ],
+      "pageCount": 22,
+      "sha256": "53dcdcc945413cb9f2c5fb2d70075d70acc0fa670f732de8a146ef5840ad5513"
+    }
+  ],
+  "images": [
+    "/exam-assets/cambridge21/page-12.jpg",
+    "/exam-assets/cambridge21/page-13.jpg",
+    "/exam-assets/cambridge21/page-14.jpg",
+    "/exam-assets/cambridge21/page-15.jpg",
+    "/exam-assets/cambridge21/page-16.jpg",
+    "/exam-assets/cambridge21/page-17.jpg",
+    "/exam-assets/cambridge21/page-18.jpg",
+    "/exam-assets/cambridge21/page-19.jpg",
+    "/exam-assets/cambridge21/page-20.jpg",
+    "/exam-assets/cambridge21/page-21.jpg",
+    "/exam-assets/cambridge21/page-22.jpg",
+    "/exam-assets/cambridge21/page-23.jpg",
+    "/exam-assets/cambridge21/page-24.jpg",
+    "/exam-assets/cambridge21/page-25.jpg",
+    "/exam-assets/cambridge21/page-26.jpg",
+    "/exam-assets/cambridge21/page-27.jpg",
+    "/exam-assets/cambridge21/page-28.jpg",
+    "/exam-assets/cambridge21/page-29.jpg",
+    "/exam-assets/cambridge21/page-30.jpg",
+    "/exam-assets/cambridge21/page-31.jpg",
+    "/exam-assets/cambridge21/page-32.jpg",
+    "/exam-assets/cambridge21/page-33.jpg",
+    "/exam-assets/cambridge21/page-34.jpg",
+    "/exam-assets/cambridge21/page-35.jpg",
+    "/exam-assets/cambridge21/page-36.jpg",
+    "/exam-assets/cambridge21/page-37.jpg",
+    "/exam-assets/cambridge21/page-38.jpg",
+    "/exam-assets/cambridge21/page-39.jpg",
+    "/exam-assets/cambridge21/page-40.jpg",
+    "/exam-assets/cambridge21/page-41.jpg",
+    "/exam-assets/cambridge21/page-42.jpg",
+    "/exam-assets/cambridge21/page-43.jpg",
+    "/exam-assets/cambridge21/page-44.jpg",
+    "/exam-assets/cambridge21/page-45.jpg",
+    "/exam-assets/cambridge21/page-46.jpg",
+    "/exam-assets/cambridge21/page-47.jpg",
+    "/exam-assets/cambridge21/page-48.jpg",
+    "/exam-assets/cambridge21/page-49.jpg",
+    "/exam-assets/cambridge21/page-50.jpg",
+    "/exam-assets/cambridge21/page-51.jpg",
+    "/exam-assets/cambridge21/page-52.jpg",
+    "/exam-assets/cambridge21/page-53.jpg",
+    "/exam-assets/cambridge21/page-54.jpg",
+    "/exam-assets/cambridge21/page-55.jpg",
+    "/exam-assets/cambridge21/page-56.jpg",
+    "/exam-assets/cambridge21/page-57.jpg",
+    "/exam-assets/cambridge21/page-58.jpg",
+    "/exam-assets/cambridge21/page-59.jpg",
+    "/exam-assets/cambridge21/page-60.jpg",
+    "/exam-assets/cambridge21/page-61.jpg",
+    "/exam-assets/cambridge21/page-62.jpg",
+    "/exam-assets/cambridge21/page-63.jpg",
+    "/exam-assets/cambridge21/page-64.jpg",
+    "/exam-assets/cambridge21/page-65.jpg",
+    "/exam-assets/cambridge21/page-66.jpg",
+    "/exam-assets/cambridge21/page-67.jpg",
+    "/exam-assets/cambridge21/page-68.jpg",
+    "/exam-assets/cambridge21/page-69.jpg",
+    "/exam-assets/cambridge21/page-70.jpg",
+    "/exam-assets/cambridge21/page-71.jpg",
+    "/exam-assets/cambridge21/page-72.jpg",
+    "/exam-assets/cambridge21/page-73.jpg",
+    "/exam-assets/cambridge21/page-74.jpg",
+    "/exam-assets/cambridge21/page-75.jpg",
+    "/exam-assets/cambridge21/page-76.jpg",
+    "/exam-assets/cambridge21/page-77.jpg",
+    "/exam-assets/cambridge21/page-78.jpg",
+    "/exam-assets/cambridge21/page-79.jpg",
+    "/exam-assets/cambridge21/page-80.jpg",
+    "/exam-assets/cambridge21/page-81.jpg",
+    "/exam-assets/cambridge21/page-82.jpg",
+    "/exam-assets/cambridge21/page-83.jpg",
+    "/exam-assets/cambridge21/page-84.jpg",
+    "/exam-assets/cambridge21/page-85.jpg",
+    "/exam-assets/cambridge21/page-86.jpg",
+    "/exam-assets/cambridge21/page-87.jpg",
+    "/exam-assets/cambridge21/page-88.jpg",
+    "/exam-assets/cambridge21/page-89.jpg",
+    "/exam-assets/cambridge21/page-90.jpg",
+    "/exam-assets/cambridge21/page-91.jpg",
+    "/exam-assets/cambridge21/page-92.jpg",
+    "/exam-assets/cambridge21/page-93.jpg",
+    "/exam-assets/cambridge21/page-94.jpg",
+    "/exam-assets/cambridge21/page-95.jpg",
+    "/exam-assets/cambridge21/page-96.jpg",
+    "/exam-assets/cambridge21/page-97.jpg",
+    "/exam-assets/cambridge21/page-98.jpg"
+  ]
+}

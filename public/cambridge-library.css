@@ -1,0 +1,115 @@
+/* Cambridge discovery: compact paper cards, readable controls at every width. */
+.cambridge-library { max-width: 1320px; margin-inline: auto; color: #2b3442; }
+.cambridge-library *, .cambridge-library *::before, .cambridge-library *::after { box-sizing: border-box; }
+.cambridge-library .cambridge-library-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 26px; }
+.cambridge-library .cambridge-library-heading > div:first-child { min-width: 0; }
+.cambridge-library .cambridge-library-kicker { display: block; margin-bottom: 5px; color: #667987; font-size: 11px; }
+.cambridge-library .cambridge-library-heading h1 { margin: 0; color: #22313d; font-size: clamp(25px, 2.5vw, 34px); line-height: 1.65; font-weight: 700; }
+.cambridge-library .cambridge-library-heading p { max-width: 630px; margin-top: 7px; color: #66707d; font-size: 13px; line-height: 2; }
+.cambridge-library .cambridge-library-mark { display: flex; flex-shrink: 0; align-items: center; gap: 12px; color: #167c84; }
+.cambridge-library .cambridge-library-mark > svg { width: 45px; height: 45px; }
+.cambridge-library .cambridge-library-mark > span { font: 700 11px/1.6 Arial, sans-serif; letter-spacing: 1.4px; text-align: left; }
+.cambridge-library .cambridge-library-overview { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 22px; border-bottom: 1px solid #e0e7eb; }
+.cambridge-library .cambridge-type-switch { display: flex; padding: 4px; gap: 4px; max-width: 100%; border: 1px solid #dde4e8; border-radius: 12px; background: #fff; }
+.cambridge-library .cambridge-type-switch button { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 145px; min-height: 54px; padding: 7px 20px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: #64717e; font: inherit; cursor: pointer; }
+.cambridge-library .cambridge-type-switch button strong { font-size: 13px; font-weight: 600; }
+.cambridge-library .cambridge-type-switch button small { font: 11px/1.5 Arial, sans-serif; }
+.cambridge-library .cambridge-type-switch button[aria-pressed=true] { background: #e8f5f3; border-color: #c0e1dc; color: #126a70; }
+.cambridge-library .cambridge-type-switch button:hover { background: #f0f7f6; }
+.cambridge-library .cambridge-library-stats { display: flex; flex-wrap: wrap; gap: 25px; margin: 0; }
+.cambridge-library .cambridge-library-stats > div { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 1px; }
+.cambridge-library .cambridge-library-stats dt { color: #697582; font-size: 10px; line-height: 1.8; }
+.cambridge-library .cambridge-library-stats dd { margin: 0; color: #3b4857; font-size: 20px; font-weight: 600; line-height: 1.6; }
+.cambridge-library .cambridge-resume { display: flex; align-items: center; gap: 16px; margin: 24px 0 6px; padding: 17px 20px; border: 1px solid #cce3df; border-radius: 12px; background: #f1f9f7; }
+.cambridge-library .cambridge-resume-icon { display: grid; place-items: center; width: 43px; height: 43px; flex-shrink: 0; border-radius: 50%; background: #dcefeb; color: #157b76; }
+.cambridge-library .cambridge-resume-icon svg { width: 20px; height: 20px; }
+.cambridge-library .cambridge-resume-copy { flex: 1; min-width: 0; }
+.cambridge-library .cambridge-resume-copy > span { color: #477b75; font-size: 10px; }
+.cambridge-library .cambridge-resume-copy h2 { width: fit-content; max-width: 100%; margin: 1px 0; color: #2d4c4a; font: 700 16px/1.7 Arial, Estedad, sans-serif; overflow-wrap: anywhere; }
+.cambridge-library .cambridge-resume-copy p { margin: 1px 0 0; color: #617b76; font-size: 10px; line-height: 1.8; }
+.cambridge-library .cambridge-resume > .btn { flex-shrink: 0; min-height: 44px; font-size: 11px; }
+.cambridge-library .cambridge-library-error { display: flex; align-items: flex-start; gap: 9px; margin: 20px 0 0; padding: 13px 16px; border: 1px solid #e8d8b7; border-radius: 10px; background: #fffaee; color: #795a29; font-size: 12px; line-height: 1.9; }
+.cambridge-library .cambridge-library-error svg { width: 19px; height: 19px; flex-shrink: 0; margin-top: 2px; }
+.cambridge-library .exam-catalog-filters { margin-top: 22px; padding: 16px; gap: 12px; border-color: #e0e6ea; border-radius: 12px; }
+.cambridge-library .exam-catalog-filters input, .cambridge-library .exam-catalog-filters select { min-height: 44px; border-color: #dbe3e8; border-radius: 7px; background: #fff; }
+.cambridge-library .exam-catalog-summary { margin-top: 23px; }
+.cambridge-library .exam-catalog-summary > span { font-size: 10px; color: #77838d; }
+.cambridge-library .exam-book-group { margin-top: 25px; }
+.cambridge-library .exam-book-heading { padding-bottom: 12px; border-color: #e1e7eb; }
+.cambridge-library .exam-book-symbol { width: 33px; height: 33px; border-radius: 7px; background: #eaf2f3; color: #43838a; }
+.cambridge-library .exam-book-symbol svg { width: 19px; height: 19px; }
+.cambridge-library .exam-book-label { gap: 9px; }
+.cambridge-library .exam-book-eyebrow { font-size: 9px; color: #7b8790; margin-bottom: 0; }
+.cambridge-library .exam-book-heading h3 { font-size: 17px; color: #394856; }
+.cambridge-library .exam-book-group .practice-catalog { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.cambridge-library .practice-test { padding: 15px; gap: 12px; border-color: #dfe5e9; border-radius: 11px; box-shadow: none; }
+.cambridge-library .practice-test:hover { border-color: #9fc6c8; box-shadow: 0 3px 15px #2b4d5809; }
+.cambridge-library .exam-catalog-card-top > span:first-child { width: 28px; height: 28px; border-radius: 7px; background: #f1f5f7; color: #66818d; }
+.cambridge-library .exam-catalog-card-top > span:first-child svg { width: 16px; height: 16px; }
+.cambridge-library .exam-catalog-card-top .tag { font-size: 9px; padding: 4px 7px; border-radius: 5px; }
+.cambridge-library .exam-card-title { min-height: 44px; font-size: 16px; color: #32434f; }
+.cambridge-library .practice-test .exam-card-caption { margin-top: -8px; font-size: 9px; color: #75818b; }
+.cambridge-library .exam-card-skills { gap: 2px; padding: 8px 0; border-color: #edf0f3; }
+.cambridge-library .exam-skill-status { min-height: 77px; gap: 5px; padding: 8px 2px; border-radius: 6px; color: #727f89; }
+.cambridge-library .exam-skill-status:hover { background: #f0f6f6; }
+.cambridge-library .exam-skill-status > svg { width: 17px; height: 17px; }
+.cambridge-library .exam-skill-status small { font-size: 9px; }
+.cambridge-library .exam-skill-status > span:not(.exam-skill-track) { font-size: 9px; color: inherit; }
+.cambridge-library .exam-skill-status .exam-skill-track { width: 75%; height: 2px; background: #e1e7eb; }
+.cambridge-library .exam-skill-status.active { background: #fff8e8; color: #9a742c; }
+.cambridge-library .exam-skill-status.complete { background: #edf7f4; color: #298376; }
+.cambridge-library .exam-card-actions { gap: 6px; }
+.cambridge-library .exam-card-actions .btn { min-height: 44px; padding: 8px; border-radius: 7px; font-size: 10px; }
+.cambridge-library .exam-card-actions .btn svg { width: 16px; height: 16px; }
+.cambridge-library .practice-test .exam-source-notice { padding: 7px 9px; border-radius: 6px; font-size: 9px; }
+.cambridge-library .cambridge-library-empty { display: flex; flex-direction: column; align-items: center; gap: 13px; padding: 52px 22px; margin-top: 24px; border: 1px solid #e0e7eb; border-radius: 12px; background: #fff; text-align: center; }
+.cambridge-library .cambridge-empty-icon { display: grid; place-items: center; width: 55px; height: 55px; border-radius: 50%; background: #edf5f5; color: #31818a; }
+.cambridge-library .cambridge-empty-icon svg { width: 27px; height: 27px; }
+.cambridge-library .cambridge-library-empty h2 { font-size: 18px; }
+.cambridge-library .cambridge-library-empty p { max-width: 480px; font-size: 12px; line-height: 2; color: #71808a; }
+.cambridge-library .cambridge-library-empty small { max-width: 460px; font-size: 10px; line-height: 1.9; color: #7a838a; }
+.cambridge-library .cambridge-library-empty .btn { min-height: 44px; }
+.cambridge-library .cambridge-library-loading { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 250px; color: #657c86; font-size: 12px; }
+.cambridge-library .cambridge-loading-dot { width: 9px; height: 9px; border-radius: 50%; background: #278990; box-shadow: 0 0 0 5px #27899014; }
+.cambridge-library .cambridge-library-footnote { margin-top: 26px; font-size: 10px; line-height: 1.9; color: #7e8a93; }
+.cambridge-library button:focus-visible, .cambridge-library input:focus-visible, .cambridge-library select:focus-visible, .cambridge-library a:focus-visible { outline: 3px solid #16828b; outline-offset: 3px; }
+@media (max-width: 1450px) {
+  .cambridge-library .exam-book-group .practice-catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1100px) {
+  .cambridge-library .exam-book-group .practice-catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cambridge-library .exam-catalog-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cambridge-library .exam-catalog-filters > label:first-child { grid-column: 1 / -1; }
+  .cambridge-library .exam-catalog-filters > .btn { justify-self: stretch; }
+  .cambridge-library .cambridge-library-stats { gap: 20px; }
+}
+@media (max-width: 600px) {
+  .cambridge-library .cambridge-library-heading { gap: 12px; margin-bottom: 18px; }
+  .cambridge-library .cambridge-library-heading p { font-size: 11px; }
+  .cambridge-library .cambridge-library-mark > span { display: none; }
+  .cambridge-library .cambridge-library-mark > svg { width: 35px; height: 35px; }
+  .cambridge-library .cambridge-library-overview { align-items: stretch; gap: 17px; padding-bottom: 18px; }
+  .cambridge-library .cambridge-type-switch { flex: 1 1 100%; }
+  .cambridge-library .cambridge-type-switch button { flex: 1; min-width: 0; padding-inline: 10px; }
+  .cambridge-library .cambridge-library-stats { width: 100%; justify-content: space-around; gap: 12px; }
+  .cambridge-library .cambridge-library-stats > div { align-items: center; }
+  .cambridge-library .cambridge-resume { flex-wrap: wrap; padding: 15px; gap: 12px; }
+  .cambridge-library .cambridge-resume > .btn { flex-basis: 100%; }
+  .cambridge-library .exam-catalog-filters { padding: 12px; gap: 10px; }
+  .cambridge-library .exam-catalog-summary > span { display: none; }
+  .cambridge-library .exam-book-group .practice-catalog { gap: 10px; }
+  .cambridge-library .practice-test { padding: 11px; gap: 10px; }
+  .cambridge-library .exam-catalog-card-top > span:first-child { display: none; }
+  .cambridge-library .exam-card-title { font-size: 14px; }
+  .cambridge-library .exam-card-title svg { width: 16px; height: 16px; }
+  .cambridge-library .exam-card-skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .cambridge-library .exam-skill-status { min-height: 66px; gap: 4px; }
+  .cambridge-library .exam-card-actions { flex-direction: column; align-items: stretch; }
+  .cambridge-library .exam-card-actions .btn { flex: auto; width: 100%; }
+  .cambridge-library .exam-card-actions .btn svg { display: none; }
+}
+@media (max-width: 359px) {
+  .cambridge-library .exam-book-group .practice-catalog { grid-template-columns: minmax(0, 1fr); }
+  .cambridge-library .exam-card-skills { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cambridge-library .exam-catalog-filters { grid-template-columns: minmax(0, 1fr); }
+}

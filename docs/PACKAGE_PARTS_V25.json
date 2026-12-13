@@ -1,0 +1,51 @@
+{
+  "core": "masira-complete-project-v25.zip",
+  "media": [
+    {
+      "file": "masira-v25-media-01.zip",
+      "folders": [
+        "cambridge1",
+        "cambridge2",
+        "cambridge3",
+        "cambridge4",
+        "cambridge5",
+        "cambridge6"
+      ]
+    },
+    {
+      "file": "masira-v25-media-02.zip",
+      "folders": [
+        "cambridge7",
+        "cambridge8",
+        "cambridge9",
+        "cambridge10",
+        "cambridge11"
+      ]
+    },
+    {
+      "file": "masira-v25-media-03.zip",
+      "folders": [
+        "cambridge12",
+        "cambridge13",
+        "cambridge14",
+        "cambridge15"
+      ]
+    },
+    {
+      "file": "masira-v25-media-04.zip",
+      "folders": [
+        "cambridge16",
+        "cambridge17",
+        "cambridge18",
+        "cambridge19"
+      ]
+    },
+    {
+      "file": "masira-v25-media-05.zip",
+      "folders": [
+        "cambridge20",
+        "cambridge21"
+      ]
+    }
+  ]
+}

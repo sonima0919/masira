@@ -1,0 +1,50 @@
+[
+  {
+    "examId": "cambridge-9-academic-test-1",
+    "sourcePage": 144,
+    "printedPage": 152,
+    "unorderedGroups": [[19, 20]],
+    "compound": {"33": {"eitherOrder": true, "alternatives": [["plants", "animals"], ["plants", "fish"], ["plants", "fishes"]]}},
+    "answers": [
+      "answer the phone|answer phone|answering the phone|answering phone", "Hillsdunne Road", "library", "4.45|4:45", "national holidays", "after 11|after 11 o’clock", "clear voice", "think quickly", "22 October", "Manuja",
+      "branch", "west", "clothing", "10", "running", "bags", "A", "A", "A|E", "A|E",
+      "B", "C", "B", "A", "C", "B", "A", "B", "C", "B",
+      "tide|tides", "hearing|ear|ears", null, "feeding", "noise|noises", "healthy", "group", "social", "leader", "network|networks"
+    ]
+  },
+  {
+    "examId": "cambridge-9-academic-test-2",
+    "sourcePage": 146,
+    "printedPage": 154,
+    "compound": {"12": {"alternatives": [["Friday", "Sunday"]]}},
+    "answers": [
+      "Bhatt", "31 March", "nursing", "2", "meat", "bedsit", "theatre|theater", "mature|older", "town", "shared",
+      "trees", null, "farm", "C", "B", "A", "A", "I", "F", "E",
+      "C", "B", "B", "C", "reading", "CD", "workbooks", "timetable|schedule", "alarm", "email|emails",
+      "central", "conversation|conversations", "effectively", "risk|risks", "levels", "description|descriptions", "technical", "change", "responsibility", "flexible"
+    ]
+  },
+  {
+    "examId": "cambridge-9-academic-test-3",
+    "sourcePage": 148,
+    "printedPage": 156,
+    "answers": [
+      "300", "Sunshade", "balcony", "forest|forests", "319", "10,000|10000", "relative", "missed", "item", "Ludlow",
+      "C", "A", "C", "E", "H", "F", "C", "G", "120", "5 to 12|5–12|5-12",
+      "fishing industry", "statistics", "note-taking", "confidence", "ideas", "student support", "places", "general", "3 times", "25",
+      "B", "A", "glass", "insulation", "windows", "electricity", "floor|floors", "waste", "concrete", "15 years"
+    ]
+  },
+  {
+    "examId": "cambridge-9-academic-test-4",
+    "sourcePage": 150,
+    "printedPage": 158,
+    "unorderedGroups": [[5, 6]],
+    "answers": [
+      "babies", "Eshcol", "evening", "Gormley", "B|E", "B|E", "heart", "primary school", "4.30|4:30", "ages",
+      "B", "C", "E", "B", "E", "D", "A", "C", "732281", "Thursday|Thursdays",
+      "A", "C", "approach", "mature", "interest", "groups", "every 2 days", "2 weeks", "confident", "education system",
+      "C", "A", "B", "B", "A", "C", "frog|frogs", "predators", "count", "seed|seeds"
+    ]
+  }
+]

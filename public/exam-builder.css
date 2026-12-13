@@ -1,0 +1,45 @@
+.builder-start{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.builder-start section{display:grid;align-content:start;justify-items:start;gap:14px}
+.builder-start .field{width:100%}
+.builder-paper-settings{margin-bottom:16px}
+.exam-builder{--builder-border:#d5e4e1;--builder-accent:#25766a;min-width:0;padding:14px;background:#f6faf9;border:1px solid var(--builder-border);border-radius:16px}
+.builder-bar,.builder-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.builder-tools{padding:10px;background:#fff;border:1px solid var(--builder-border);border-radius:10px}
+.builder-tools label{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.builder-bar .btn,.builder-tools .btn{min-height:38px}
+.builder-bar [aria-pressed=true],.builder-tools [aria-pressed=true]{background:#def4ee;color:#17685a;border-color:#92d1c2}
+.builder-settings{padding:10px;margin-bottom:12px;background:white;border-radius:9px}
+.builder-settings summary,.builder-tip{margin-bottom:10px}
+.builder-canvas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;min-height:110px;padding:12px;background:#eef4f3;border:1px dashed #b1c8c2;border-radius:12px}
+.builder-block{background:white;border:1px solid var(--builder-border);border-radius:10px;min-width:0;grid-column:span 2;position:relative}
+.builder-block[data-builder-width=half]{grid-column:span 1}
+.builder-block[data-builder-width=half].starts-builder-row{grid-column:1 / span 1}
+.builder-block.is-boxed{border:2px solid #51887d}
+.builder-block.is-selected{outline:2px solid var(--builder-accent);outline-offset:1px;background:#effbf8}
+.builder-block-header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:48px;padding:6px 8px;border-bottom:1px solid var(--builder-border);direction:rtl}
+.builder-block-actions{margin-inline-start:auto;display:flex;flex-wrap:wrap;gap:4px}
+.builder-select{display:inline-flex;align-items:center;gap:7px}
+.builder-select strong{overflow-wrap:anywhere;font-size:.9rem}
+.builder-grip{width:34px;height:34px;border:1px solid var(--builder-border);border-radius:7px;background:#f0f8f6;color:var(--builder-accent);cursor:grab;font-size:23px;line-height:1}
+.builder-grip:active{cursor:grabbing}
+.builder-block-body{display:grid;gap:9px;padding:12px;direction:rtl;min-width:0}
+.builder-block-body textarea{resize:vertical}
+.builder-block-body textarea,.builder-block-body input:not([type=checkbox]){max-width:100%;width:100%}
+.builder-art{display:block;max-width:min(100%,380px);max-height:240px;width:auto;height:auto;object-fit:contain;margin:6px auto}
+.builder-selection-mode{touch-action:none;cursor:crosshair}
+.builder-selection-mode :is(.builder-block,.builder-block-header,.builder-block-body){cursor:crosshair}
+.builder-selection-rectangle{position:fixed;z-index:5000;border:1px solid #197563;background:#46bba234;pointer-events:none}
+.builder-block[data-drop-edge=before]{box-shadow:0 -4px 0 #329784}
+.builder-block[data-drop-edge=after]{box-shadow:0 4px 0 #329784}
+.builder-block[data-drop-edge=left]{box-shadow:-4px 0 0 #329784}
+.builder-block[data-drop-edge=right]{box-shadow:4px 0 0 #329784}
+.builder-save{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:16px}
+.builder-empty{grid-column:span 2;margin:0;padding:16px}
+.builder-preview .builder-block{padding:14px}
+.builder-preview-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.builder-preview-option{display:block;margin:8px 0}
+.builder-inline-preview{width:108px;display:inline-block}
+.builder-demo .admin-sidebar,.builder-demo .admin-top,.builder-demo .builder-paper-settings,.builder-demo .builder-file-settings,.builder-demo .page-heading [data-admin-action=library]{display:none}
+.builder-demo .admin-layout{display:block}
+.builder-demo .admin-main{max-width:1100px;margin:0 auto}
+@media(max-width:600px){.builder-start{grid-template-columns:1fr}.exam-builder{padding:8px}.builder-canvas{gap:8px;padding:8px}.builder-block[data-builder-width=half],.builder-block[data-builder-width=half].starts-builder-row{grid-column:span 2}.builder-tools .btn,.builder-block-actions .btn{min-height:44px}}

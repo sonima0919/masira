@@ -1,0 +1,31 @@
+{
+  "release": 29,
+  "preview": "http://127.0.0.1:5195/?demo=1&catalog=cambridge&paper=cambridge-21-academic-test-3&skill=reading",
+  "catalog": {
+    "papers": 99,
+    "academic": 84,
+    "general_training": 15
+  },
+  "automated_tests": {
+    "total": 228,
+    "passed": 228,
+    "failed": 0
+  },
+  "build": "passed",
+  "browser_sizes": [
+    "1366×768",
+    "768×1024",
+    "390×844"
+  ],
+  "native_questions": {
+    "verified_table_groups": 10,
+    "writing_tables": 12,
+    "new_writing_figures": 72,
+    "new_listening_diagrams": 21
+  },
+  "limits": [
+    "Not all PDF text has been manually proofread.",
+    "Scoring is withheld for revised-source key/control conflicts.",
+    "A real OpenAI request was not run."
+  ]
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "volume": 1,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-1-zandi-english.pdf",
+    "file": "cambridge-01-shared.pdf",
+    "status": "downloaded",
+    "bytes": 2782063,
+    "sha256": "cd3117c8fda27821693147e0d90326ebf67376dcdfcb8837c27050baaf5a7ba9"
+  },
+  {
+    "volume": 2,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-2-zandi-english.pdf",
+    "file": "cambridge-02-shared.pdf",
+    "status": "downloaded",
+    "bytes": 765684,
+    "sha256": "26bc5bee6d3f5d2d7b15cd08caec33f317a635084eede64cabf59f9d61c1c50b"
+  },
+  {
+    "volume": 3,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-3-zandi-english.pdf",
+    "file": "cambridge-03-shared.pdf",
+    "status": "downloaded",
+    "bytes": 24199654,
+    "sha256": "834bd6a22e29d49c61a9d91e7971fe106d898baaa0988ae042ca474a7d4c68de"
+  },
+  {
+    "volume": 4,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-4-zandi-english.pdf",
+    "file": "cambridge-04-shared.pdf",
+    "status": "downloaded",
+    "bytes": 9309071,
+    "sha256": "1dd6c722671e11f60b4d7f33a0d5f7a2d79306b41646043c036bfcf0c2413984"
+  },
+  {
+    "volume": 5,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-5-zandi-english.pdf",
+    "file": "cambridge-05-shared.pdf",
+    "status": "downloaded",
+    "bytes": 13918315,
+    "sha256": "1f969021a12d3c9c62d396b5d742ccfa178fc7d731c75f80f0ca45c1745dab83"
+  },
+  {
+    "volume": 6,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-6-zandi-english.pdf",
+    "file": "cambridge-06-shared.pdf",
+    "status": "downloaded",
+    "bytes": 7713741,
+    "sha256": "8a8ca6f53e35a72e9f901f80fec881ce31ad78e003117a17b9183e7746130b01"
+  },
+  {
+    "volume": 7,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-7-zandi-english.pdf",
+    "file": "cambridge-07-shared.pdf",
+    "status": "downloaded",
+    "bytes": 19756573,
+    "sha256": "86e8dc90ea911383896678899d388ac5cbf3c0c7f78d6b0db173bf1bb168b273"
+  },
+  {
+    "volume": 8,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-8-zandi-english.pdf",
+    "file": "cambridge-08-shared.pdf",
+    "status": "downloaded",
+    "bytes": 4405217,
+    "sha256": "a10e25a13f129fc3ae28bb34497b8160e431cf5f41d1c8a80bd4563a713f48b8"
+  },
+  {
+    "volume": 9,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-9-zandi-english.pdf",
+    "file": "cambridge-09-shared.pdf",
+    "status": "downloaded",
+    "bytes": 3558449,
+    "sha256": "f121b219d792087b847b523b4988a609771eb5b795323db13ca8593a9b573eb5"
+  },
+  {
+    "volume": 10,
+    "kind": "shared",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-10-zandi-english.pdf",
+    "file": "cambridge-10-shared.pdf",
+    "status": "downloaded",
+    "bytes": 24248966,
+    "sha256": "41f722fd64e67dd92e1625d8ad8071a5a28a54e94c938bc5a99b1d432737a92d"
+  },
+  {
+    "volume": 11,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-11-Academic-zandi-english.pdf",
+    "file": "cambridge-11-academic.pdf",
+    "status": "downloaded",
+    "bytes": 40614922,
+    "sha256": "02252b3e27d0cf3af1ee8d66e1627389ea01aa194037126c8a9339c90acc460c"
+  },
+  {
+    "volume": 11,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-11-General-zandi-english.pdf",
+    "file": "cambridge-11-general.pdf",
+    "status": "downloaded",
+    "bytes": 19166366,
+    "sha256": "868f2c908d94bceb47ed1f15c89a4906431ef7d65932860a2c9cde96bc98a57c"
+  },
+  {
+    "volume": 12,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-12-Academic-zandi-english.pdf",
+    "file": "cambridge-12-academic.pdf",
+    "status": "downloaded",
+    "bytes": 16022296,
+    "sha256": "e4ada6cd23d0b5d10416fa66fd485566fa2b3a5b9958b182f1d284c79dfab5f6"
+  },
+  {
+    "volume": 12,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-12-General-zandi-english.pdf",
+    "file": "cambridge-12-general.pdf",
+    "status": "downloaded",
+    "bytes": 15375491,
+    "sha256": "bd202f9c4bb11c2e63e1b652d1dd7575e24d1f79c59d7a6fe0ba6724a5722b95"
+  },
+  {
+    "volume": 13,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-13-Academic-zandi-english.pdf",
+    "file": "cambridge-13-academic.pdf",
+    "status": "downloaded",
+    "bytes": 17098508,
+    "sha256": "7641fb634924f38e0e2e8d012203eb8fd991666253589c2702ccef6fdc8f65a1"
+  },
+  {
+    "volume": 13,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-13-General-zandi-english.pdf",
+    "file": "cambridge-13-general.pdf",
+    "status": "downloaded",
+    "bytes": 14248362,
+    "sha256": "6cb59cd9f5c93624490213727ec162e7b4620ba6eede7f0856bc5acf278070f4"
+  },
+  {
+    "volume": 14,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-14-Academic-zandi-english.pdf",
+    "file": "cambridge-14-academic.pdf",
+    "status": "downloaded",
+    "bytes": 23658528,
+    "sha256": "d80baee8c8ac938b2f37c9df49abbab5ef422ebd89d2319d2101c0e5cd8a8d29"
+  },
+  {
+    "volume": 14,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-14-General-zandi-english.pdf",
+    "file": "cambridge-14-general.pdf",
+    "status": "downloaded",
+    "bytes": 22176211,
+    "sha256": "86f59bc281a45982c1791e6b7cee566872ed918eff89bbce759673f72b168491"
+  },
+  {
+    "volume": 15,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-15-Academic-zandi-english.pdf",
+    "file": "cambridge-15-academic.pdf",
+    "status": "downloaded",
+    "bytes": 26234453,
+    "sha256": "c69cfa6275147036e5865a80c5aca3020da4a85549118647929b18d7a2ec13cc"
+  },
+  {
+    "volume": 15,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-15-General-zandi-english.pdf",
+    "file": "cambridge-15-general.pdf",
+    "status": "downloaded",
+    "bytes": 25543807,
+    "sha256": "85310ff2c9fc16d339620efaf2843f2e8a2546c88b1f7f17b37f9de4a3d6c97d"
+  },
+  {
+    "volume": 16,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-16-Academic-Zandi-English.pdf",
+    "file": "cambridge-16-academic.pdf",
+    "status": "downloaded",
+    "bytes": 36555656,
+    "sha256": "d8585a7684bce42334679ce236c8955f7b5465c1413ba3c0bb6cf9e9ff217fa3"
+  },
+  {
+    "volume": 16,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-16-General-Zandi-English.pdf",
+    "file": "cambridge-16-general.pdf",
+    "status": "downloaded",
+    "bytes": 42619675,
+    "sha256": "0420be77ed85a8c31e689348a6e63f422edccf3b95afa6e55dd72f81001e8da7"
+  },
+  {
+    "volume": 17,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-17-Academic-Zandi-English.pdf",
+    "file": "cambridge-17-academic.pdf",
+    "status": "downloaded",
+    "bytes": 23281780,
+    "sha256": "a6dbc12f6c6b123f5f390691dece2bbceebfdc959d1fdc3482cb666a84d7fe17"
+  },
+  {
+    "volume": 17,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-17-General-Zandi-English.pdf",
+    "file": "cambridge-17-general.pdf",
+    "status": "downloaded",
+    "bytes": 24850672,
+    "sha256": "9d12cbbe7194815df174589ae8ac12d171ece06757789384e1224c0e988779b1"
+  },
+  {
+    "volume": 18,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-18-Academic-Zandi-English.pdf",
+    "file": "cambridge-18-academic.pdf",
+    "status": "downloaded",
+    "bytes": 20977094,
+    "sha256": "f0a4be3b5b97ed307c261db612ae95878bbab1ea19174da649109587e0df522a"
+  },
+  {
+    "volume": 18,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-18-General-Zandi-English.pdf",
+    "file": "cambridge-18-general.pdf",
+    "status": "downloaded",
+    "bytes": 17011085,
+    "sha256": "50a636dc839fdfb0e625a41e1862204fa0ecd67dfc5c1e74c15039d733054d6b"
+  },
+  {
+    "volume": 19,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-19-Academic-Zandi-English.pdf",
+    "file": "cambridge-19-academic.pdf",
+    "status": "downloaded",
+    "bytes": 21878600,
+    "sha256": "59ba3d796ff2c7eb38b0e45c00034afa5afc8606cac6daa61edfc58f720840c3"
+  },
+  {
+    "volume": 19,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-19-General-Zandi-English.pdf",
+    "file": "cambridge-19-general.pdf",
+    "status": "downloaded",
+    "bytes": 20495181,
+    "sha256": "4739dafe0d6ff18c923f9042ebeac0e6e221857004fd803ffb176092ff896016"
+  },
+  {
+    "volume": 20,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-20-Academic-Zandi-English.pdf",
+    "file": "cambridge-20-academic.pdf",
+    "status": "downloaded",
+    "bytes": 3586505,
+    "sha256": "fdb3f18a64d81af60e25f923dd24eeb6a52e9417754f0935b66136e2e16a5352"
+  },
+  {
+    "volume": 20,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-20-General-Zandi-English.pdf",
+    "file": "cambridge-20-general.pdf",
+    "status": "downloaded",
+    "bytes": 2675042,
+    "sha256": "cd807a58aa4cb965295dc50280c7eb907b774919a65564856513905cafce910c"
+  },
+  {
+    "volume": 21,
+    "kind": "academic",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-21-Academic-Zandi-English.pdf",
+    "file": "cambridge-21-academic.pdf",
+    "status": "downloaded",
+    "bytes": 44422070,
+    "sha256": "f69fb894c36cd0eddf32836d6f22440facdf89053c919897128defd4cb72a637"
+  },
+  {
+    "volume": 21,
+    "kind": "general",
+    "url": "https://dl.zandienglish.ir/IELTS-books/Cambridge-Ielts-1-to-16/Cambridge-IELTS-21-General-Zandi-English.pdf",
+    "file": "cambridge-21-general.pdf",
+    "status": "downloaded",
+    "bytes": 1228456,
+    "sha256": "447b360f0d1b500ef1e18c5b319be9c0a030bad9abc1e83eb98fde31d42ee741"
+  }
+]

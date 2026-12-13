@@ -1,0 +1,17 @@
+{
+  "version": 25,
+  "regressionTests": 186,
+  "regressionFailures": 0,
+  "typecheck": "passed",
+  "build": "passed",
+  "sourcePdfAudit": {
+    "papers": 139,
+    "questionPages": 2975,
+    "imageOnlyPages": 8,
+    "failures": []
+  },
+  "browserVisualQa": "not verified: browser preview unavailable",
+  "liveMicrophone": "not verified",
+  "liveAiProvider": "not called",
+  "deployment": "not performed"
+}

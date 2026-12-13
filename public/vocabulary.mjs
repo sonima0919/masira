@@ -1,0 +1,4 @@
+export function normalizeVocabulary(value=[]){const seen=new Set();return(Array.isArray(value)?value:[]).slice(0,150).flatMap(v=>{const term=typeof v?.term==='string'?v.term.trim().slice(0,120):'',key=term.toLowerCase();if(!term||seen.has(key))return [];seen.add(key);return[{id:String(v.id||key).slice(0,150),term,meaning:String(v.meaning||'').slice(0,2000),source:String(v.source||'').slice(0,300),box:Math.max(1,Math.min(5,Number(v.box)||1)),due:/^\d{4}-\d{2}-\d{2}$/.test(v.due||'')?v.due:new Date().toISOString().slice(0,10)}];});}
+export function reviewVocabulary(card,remembered,now=new Date()){
+ const value=normalizeVocabulary([card])[0];if(!value)return null;const day=new Date(now);day.setUTCDate(day.getUTCDate()+(remembered?[1,2,4,8,16][value.box-1]:1));return {...value,box:remembered?Math.min(5,value.box+1):1,due:day.toISOString().slice(0,10)};
+}

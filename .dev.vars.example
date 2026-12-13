@@ -1,0 +1,14 @@
+AI_PROVIDER="openai"
+OPENAI_API_KEY=""
+OPENAI_MODEL="gpt-6-luna"
+AI_TRIAL_ENABLED="true"
+
+# Copy to .dev.vars locally; set real values only in the private copy.
+GEMINI_API_KEY=""
+GEMINI_MODEL="gemini-3.5-flash-lite"
+# Optional Gemini override for language assessment. Leave empty to use AI_PROVIDER.
+GEMINI_ASSESSMENT_MODEL=""
+ADMIN_SETUP_TOKEN_SHA256=""
+
+# Enable only behind a trusted gateway that strips visitor identity headers.
+TRUST_CHATGPT_AUTH_HEADERS="false"

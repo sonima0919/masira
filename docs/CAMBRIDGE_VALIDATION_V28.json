@@ -1,0 +1,75 @@
+{
+  "version": 28,
+  "verifiedAtUTC": "2026-11-15T13:30:36.608541+00:00",
+  "automatedTests": {
+    "total": 211,
+    "passed": 211,
+    "failed": 0
+  },
+  "build": "passed",
+  "typecheck": "passed",
+  "catalog": {
+    "route": "#cambridge",
+    "suppliedPapers": 99,
+    "academic": 84,
+    "earlyGeneral": 15,
+    "sourceVolumes": 21,
+    "legacyBankPapers": 143,
+    "unprovidedGeneralExcluded": 44
+  },
+  "media": {
+    "questionPdfs": 99,
+    "pdfPages": 2086,
+    "questionJpgs": 2080,
+    "referencedMp3s": 83,
+    "restoredSourceTracks": 84,
+    "allSuppliedReferencesPresent": true,
+    "privateHeadingMatches": 0,
+    "imageOnlySplitPages": 117,
+    "audit": "import-evidence/cambridge-public-leakage-audit-v28.json"
+  },
+  "sourceRepairs": {
+    "anchors": 6965,
+    "replacedGenericLabels": 4474,
+    "controlsCorrected": 310,
+    "verifiedKeyRecords": 33
+  },
+  "behavior": [
+    "Cambridge-only catalog independent of profile exam",
+    "original task context and diagrams with numbered native answer controls",
+    "practice and server-timed exam modes",
+    "owner-only persistent answers, flags, notes and recordings",
+    "save and resume after restart",
+    "single-question key checks only in practice mode",
+    "exam keys withheld until completion",
+    "single-choice, true/false, matching and any-order group marking",
+    "admin resources and account isolation preserved"
+  ],
+  "limitations": [
+    "OCR source text and all printed keys have not received complete human proofreading; unavailable keys remain ungraded.",
+    "Cambridge2 Test2 Listening Section4 is absent from the supplied PDF; that incomplete skill is excluded.",
+    "Live paid OpenAI API and a physical microphone recording have not been tested.",
+    "Tablet and desktop Cambridge21 Reading preview were observed. In-app browser timeouts interrupted final visual checks after the last responsive changes."
+  ],
+  "visualQA": {
+    "reference": "Authenticated Testinno exam interface inspected without copying its question bank",
+    "observedViewports": [
+      "668x579",
+      "1440x900"
+    ],
+    "finalResponsiveCheck": "interrupted by in-app browser connection timeouts",
+    "localPreview": "http://127.0.0.1:5195/?demo=1&catalog=cambridge&paper=cambridge-21-academic-test-1&skill=reading"
+  },
+  "backend": {
+    "url": "http://127.0.0.1:5190",
+    "storage": "persistent SQLite and private object files",
+    "published": false,
+    "userDataExported": false
+  },
+  "ai": {
+    "provider": "openai",
+    "configured": false,
+    "trial": "explicit fixed non-persisted demonstration without fabricated scores",
+    "liveVerified": false
+  }
+}

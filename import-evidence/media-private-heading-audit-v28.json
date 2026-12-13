@@ -1,0 +1,701 @@
+{
+  "engine": "PyMuPDF 1.26.7",
+  "pdfCount": 99,
+  "privateHeadingMatches": [],
+  "note": "Physical crop images independently inspected; image-only pages intentionally expose no hidden source text.",
+  "files": [
+    {
+      "url": "/exam-assets/cambridge1/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 28967,
+      "privateHeadings": [],
+      "bytes": 443819
+    },
+    {
+      "url": "/exam-assets/cambridge1/academic-test-2-questions.pdf",
+      "pages": 20,
+      "extractableChars": 28875,
+      "privateHeadings": [],
+      "bytes": 502789
+    },
+    {
+      "url": "/exam-assets/cambridge1/academic-test-3-questions.pdf",
+      "pages": 21,
+      "extractableChars": 27375,
+      "privateHeadings": [],
+      "bytes": 301778
+    },
+    {
+      "url": "/exam-assets/cambridge1/academic-test-4-questions.pdf",
+      "pages": 19,
+      "extractableChars": 25356,
+      "privateHeadings": [],
+      "bytes": 773143
+    },
+    {
+      "url": "/exam-assets/cambridge1/general-test-a-questions.pdf",
+      "pages": 13,
+      "extractableChars": 21234,
+      "privateHeadings": [],
+      "bytes": 188199
+    },
+    {
+      "url": "/exam-assets/cambridge10/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2958887
+    },
+    {
+      "url": "/exam-assets/cambridge10/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2824085
+    },
+    {
+      "url": "/exam-assets/cambridge10/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2810432
+    },
+    {
+      "url": "/exam-assets/cambridge10/academic-test-4-questions.pdf",
+      "pages": 24,
+      "extractableChars": 480,
+      "privateHeadings": [],
+      "bytes": 2910778
+    },
+    {
+      "url": "/exam-assets/cambridge10/general-test-a-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 1719631
+    },
+    {
+      "url": "/exam-assets/cambridge10/general-test-b-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 1848791
+    },
+    {
+      "url": "/exam-assets/cambridge11/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 1515,
+      "privateHeadings": [],
+      "bytes": 3650465
+    },
+    {
+      "url": "/exam-assets/cambridge11/academic-test-2-questions.pdf",
+      "pages": 24,
+      "extractableChars": 480,
+      "privateHeadings": [],
+      "bytes": 3650550
+    },
+    {
+      "url": "/exam-assets/cambridge11/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 3627301
+    },
+    {
+      "url": "/exam-assets/cambridge11/academic-test-4-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 3873543
+    },
+    {
+      "url": "/exam-assets/cambridge12/academic-test-5-questions.pdf",
+      "pages": 20,
+      "extractableChars": 400,
+      "privateHeadings": [],
+      "bytes": 2076607
+    },
+    {
+      "url": "/exam-assets/cambridge12/academic-test-6-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2420824
+    },
+    {
+      "url": "/exam-assets/cambridge12/academic-test-7-questions.pdf",
+      "pages": 21,
+      "extractableChars": 420,
+      "privateHeadings": [],
+      "bytes": 2373085
+    },
+    {
+      "url": "/exam-assets/cambridge12/academic-test-8-questions.pdf",
+      "pages": 21,
+      "extractableChars": 420,
+      "privateHeadings": [],
+      "bytes": 2419264
+    },
+    {
+      "url": "/exam-assets/cambridge13/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2673131
+    },
+    {
+      "url": "/exam-assets/cambridge13/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2560675
+    },
+    {
+      "url": "/exam-assets/cambridge13/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2439772
+    },
+    {
+      "url": "/exam-assets/cambridge13/academic-test-4-questions.pdf",
+      "pages": 21,
+      "extractableChars": 420,
+      "privateHeadings": [],
+      "bytes": 2557832
+    },
+    {
+      "url": "/exam-assets/cambridge14/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3408038
+    },
+    {
+      "url": "/exam-assets/cambridge14/academic-test-2-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 3377378
+    },
+    {
+      "url": "/exam-assets/cambridge14/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3240650
+    },
+    {
+      "url": "/exam-assets/cambridge14/academic-test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3243521
+    },
+    {
+      "url": "/exam-assets/cambridge15/academic-test-1-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 3856004
+    },
+    {
+      "url": "/exam-assets/cambridge15/academic-test-2-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 3816868
+    },
+    {
+      "url": "/exam-assets/cambridge15/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3683062
+    },
+    {
+      "url": "/exam-assets/cambridge15/academic-test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3609140
+    },
+    {
+      "url": "/exam-assets/cambridge16/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 5184577
+    },
+    {
+      "url": "/exam-assets/cambridge16/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 5403683
+    },
+    {
+      "url": "/exam-assets/cambridge16/academic-test-3-questions.pdf",
+      "pages": 21,
+      "extractableChars": 420,
+      "privateHeadings": [],
+      "bytes": 5191784
+    },
+    {
+      "url": "/exam-assets/cambridge16/academic-test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 5362657
+    },
+    {
+      "url": "/exam-assets/cambridge17/academic-test-1-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 3440379
+    },
+    {
+      "url": "/exam-assets/cambridge17/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3378526
+    },
+    {
+      "url": "/exam-assets/cambridge17/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 3376733
+    },
+    {
+      "url": "/exam-assets/cambridge17/academic-test-4-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 3245064
+    },
+    {
+      "url": "/exam-assets/cambridge18/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 1034,
+      "privateHeadings": [],
+      "bytes": 2809487
+    },
+    {
+      "url": "/exam-assets/cambridge18/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 1081,
+      "privateHeadings": [],
+      "bytes": 3154370
+    },
+    {
+      "url": "/exam-assets/cambridge18/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 1081,
+      "privateHeadings": [],
+      "bytes": 3166483
+    },
+    {
+      "url": "/exam-assets/cambridge18/academic-test-4-questions.pdf",
+      "pages": 21,
+      "extractableChars": 987,
+      "privateHeadings": [],
+      "bytes": 2994713
+    },
+    {
+      "url": "/exam-assets/cambridge19/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 2277,
+      "privateHeadings": [],
+      "bytes": 2522865
+    },
+    {
+      "url": "/exam-assets/cambridge19/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 2178,
+      "privateHeadings": [],
+      "bytes": 2506716
+    },
+    {
+      "url": "/exam-assets/cambridge19/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 2277,
+      "privateHeadings": [],
+      "bytes": 2349518
+    },
+    {
+      "url": "/exam-assets/cambridge19/academic-test-4-questions.pdf",
+      "pages": 21,
+      "extractableChars": 2081,
+      "privateHeadings": [],
+      "bytes": 2389444
+    },
+    {
+      "url": "/exam-assets/cambridge2/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 2538972
+    },
+    {
+      "url": "/exam-assets/cambridge2/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 2359601
+    },
+    {
+      "url": "/exam-assets/cambridge2/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 2349705
+    },
+    {
+      "url": "/exam-assets/cambridge2/academic-test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 2653920
+    },
+    {
+      "url": "/exam-assets/cambridge2/general-test-a-questions.pdf",
+      "pages": 14,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 1750646
+    },
+    {
+      "url": "/exam-assets/cambridge2/general-test-b-questions.pdf",
+      "pages": 14,
+      "extractableChars": 0,
+      "privateHeadings": [],
+      "bytes": 1557467
+    },
+    {
+      "url": "/exam-assets/cambridge20/academic-test-1-questions.pdf",
+      "pages": 24,
+      "extractableChars": 32102,
+      "privateHeadings": [],
+      "bytes": 620730
+    },
+    {
+      "url": "/exam-assets/cambridge20/academic-test-2-questions.pdf",
+      "pages": 24,
+      "extractableChars": 30678,
+      "privateHeadings": [],
+      "bytes": 685309
+    },
+    {
+      "url": "/exam-assets/cambridge20/academic-test-3-questions.pdf",
+      "pages": 24,
+      "extractableChars": 31190,
+      "privateHeadings": [],
+      "bytes": 593691
+    },
+    {
+      "url": "/exam-assets/cambridge20/academic-test-4-questions.pdf",
+      "pages": 24,
+      "extractableChars": 31282,
+      "privateHeadings": [],
+      "bytes": 624989
+    },
+    {
+      "url": "/exam-assets/cambridge21/test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 34414,
+      "privateHeadings": [],
+      "bytes": 6117221
+    },
+    {
+      "url": "/exam-assets/cambridge21/test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 32120,
+      "privateHeadings": [],
+      "bytes": 5924769
+    },
+    {
+      "url": "/exam-assets/cambridge21/test-3-questions.pdf",
+      "pages": 21,
+      "extractableChars": 31801,
+      "privateHeadings": [],
+      "bytes": 5724575
+    },
+    {
+      "url": "/exam-assets/cambridge21/test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 34895,
+      "privateHeadings": [],
+      "bytes": 6247236
+    },
+    {
+      "url": "/exam-assets/cambridge3/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2869851
+    },
+    {
+      "url": "/exam-assets/cambridge3/academic-test-2-questions.pdf",
+      "pages": 24,
+      "extractableChars": 480,
+      "privateHeadings": [],
+      "bytes": 2937719
+    },
+    {
+      "url": "/exam-assets/cambridge3/academic-test-3-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 2921852
+    },
+    {
+      "url": "/exam-assets/cambridge3/academic-test-4-questions.pdf",
+      "pages": 24,
+      "extractableChars": 480,
+      "privateHeadings": [],
+      "bytes": 2833309
+    },
+    {
+      "url": "/exam-assets/cambridge3/general-test-a-questions.pdf",
+      "pages": 14,
+      "extractableChars": 280,
+      "privateHeadings": [],
+      "bytes": 1879838
+    },
+    {
+      "url": "/exam-assets/cambridge3/general-test-b-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 1734128
+    },
+    {
+      "url": "/exam-assets/cambridge4/academic-test-1-questions.pdf",
+      "pages": 24,
+      "extractableChars": 30006,
+      "privateHeadings": [],
+      "bytes": 434051
+    },
+    {
+      "url": "/exam-assets/cambridge4/academic-test-2-questions.pdf",
+      "pages": 25,
+      "extractableChars": 1662,
+      "privateHeadings": [],
+      "bytes": 3812704
+    },
+    {
+      "url": "/exam-assets/cambridge4/academic-test-3-questions.pdf",
+      "pages": 24,
+      "extractableChars": 482,
+      "privateHeadings": [],
+      "bytes": 1298657
+    },
+    {
+      "url": "/exam-assets/cambridge4/academic-test-4-questions.pdf",
+      "pages": 22,
+      "extractableChars": 442,
+      "privateHeadings": [],
+      "bytes": 4282205
+    },
+    {
+      "url": "/exam-assets/cambridge5/academic-test-1-questions.pdf",
+      "pages": 22,
+      "extractableChars": 440,
+      "privateHeadings": [],
+      "bytes": 1723114
+    },
+    {
+      "url": "/exam-assets/cambridge5/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 1821355
+    },
+    {
+      "url": "/exam-assets/cambridge5/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 1748470
+    },
+    {
+      "url": "/exam-assets/cambridge5/academic-test-4-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 1764239
+    },
+    {
+      "url": "/exam-assets/cambridge5/general-test-a-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 1072404
+    },
+    {
+      "url": "/exam-assets/cambridge5/general-test-b-questions.pdf",
+      "pages": 14,
+      "extractableChars": 280,
+      "privateHeadings": [],
+      "bytes": 1183800
+    },
+    {
+      "url": "/exam-assets/cambridge6/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 25069,
+      "privateHeadings": [],
+      "bytes": 2258564
+    },
+    {
+      "url": "/exam-assets/cambridge6/academic-test-2-questions.pdf",
+      "pages": 22,
+      "extractableChars": 30187,
+      "privateHeadings": [],
+      "bytes": 1759213
+    },
+    {
+      "url": "/exam-assets/cambridge6/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 30500,
+      "privateHeadings": [],
+      "bytes": 2141445
+    },
+    {
+      "url": "/exam-assets/cambridge6/academic-test-4-questions.pdf",
+      "pages": 23,
+      "extractableChars": 29739,
+      "privateHeadings": [],
+      "bytes": 1728613
+    },
+    {
+      "url": "/exam-assets/cambridge7/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2253714
+    },
+    {
+      "url": "/exam-assets/cambridge7/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2406467
+    },
+    {
+      "url": "/exam-assets/cambridge7/academic-test-3-questions.pdf",
+      "pages": 25,
+      "extractableChars": 500,
+      "privateHeadings": [],
+      "bytes": 2429013
+    },
+    {
+      "url": "/exam-assets/cambridge7/academic-test-4-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 2189828
+    },
+    {
+      "url": "/exam-assets/cambridge7/general-test-a-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 1463177
+    },
+    {
+      "url": "/exam-assets/cambridge7/general-test-b-questions.pdf",
+      "pages": 12,
+      "extractableChars": 240,
+      "privateHeadings": [],
+      "bytes": 1434233
+    },
+    {
+      "url": "/exam-assets/cambridge8/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 435599
+    },
+    {
+      "url": "/exam-assets/cambridge8/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 513272
+    },
+    {
+      "url": "/exam-assets/cambridge8/academic-test-3-questions.pdf",
+      "pages": 25,
+      "extractableChars": 500,
+      "privateHeadings": [],
+      "bytes": 483501
+    },
+    {
+      "url": "/exam-assets/cambridge8/academic-test-4-questions.pdf",
+      "pages": 23,
+      "extractableChars": 460,
+      "privateHeadings": [],
+      "bytes": 457816
+    },
+    {
+      "url": "/exam-assets/cambridge8/general-test-a-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 307208
+    },
+    {
+      "url": "/exam-assets/cambridge8/general-test-b-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 336787
+    },
+    {
+      "url": "/exam-assets/cambridge9/academic-test-1-questions.pdf",
+      "pages": 23,
+      "extractableChars": 508,
+      "privateHeadings": [],
+      "bytes": 383573
+    },
+    {
+      "url": "/exam-assets/cambridge9/academic-test-2-questions.pdf",
+      "pages": 23,
+      "extractableChars": 556,
+      "privateHeadings": [],
+      "bytes": 422701
+    },
+    {
+      "url": "/exam-assets/cambridge9/academic-test-3-questions.pdf",
+      "pages": 23,
+      "extractableChars": 508,
+      "privateHeadings": [],
+      "bytes": 359408
+    },
+    {
+      "url": "/exam-assets/cambridge9/academic-test-4-questions.pdf",
+      "pages": 25,
+      "extractableChars": 500,
+      "privateHeadings": [],
+      "bytes": 390306
+    },
+    {
+      "url": "/exam-assets/cambridge9/general-test-a-questions.pdf",
+      "pages": 14,
+      "extractableChars": 280,
+      "privateHeadings": [],
+      "bytes": 273833
+    },
+    {
+      "url": "/exam-assets/cambridge9/general-test-b-questions.pdf",
+      "pages": 13,
+      "extractableChars": 260,
+      "privateHeadings": [],
+      "bytes": 253322
+    }
+  ]
+}
