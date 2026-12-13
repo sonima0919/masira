@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {register} from 'node:module';
+import {existsSync} from 'node:fs';
 import {mkdtemp,rm,readFile,mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
@@ -10,6 +11,40 @@ const {startServer,byteRange}=await import('../scripts/local-runtime/server.mjs'
 const root=fileURLToPath(new URL('../',import.meta.url));
 
 test('byte ranges handle suffixes and reject invalid audio offsets',()=>{assert.deepEqual(byteRange('bytes=3-8',20),{start:3,end:8,length:6});assert.deepEqual(byteRange('bytes=-4',20),{start:16,end:19,length:4});assert.equal(byteRange('bytes=21-',20),false);});
+
+test('local signup, login and logout work independently of the exam bank',async t=>{
+ const scratch=path.join(root,'.sites-runtime');
+ await mkdir(scratch,{recursive:true});
+ const data=await mkdtemp(path.join(scratch,'auth-'));
+ let app;
+ t.after(async()=>{await app?.close();await rm(data,{recursive:true,force:true});});
+ app=await startServer({dataDirectory:data,port:0,quiet:true});
+ if(!existsSync(path.join(root,'content/cambridge21-academic.mjs'))){
+  for(const endpoint of ['/api/health','/api/practice']){
+   const response=await fetch(app.url+endpoint);
+   assert.equal(response.status,503);
+   assert.equal((await response.json()).code,'study_content_unavailable');
+  }
+ }
+ const credentials={username:'test.local',password:'local-test-password-123'};
+ const profile={...freshState().profile,name:'Test Learner',phone:'+12025550123',service:'language'};
+ const auth=(body,cookie='',origin=app.url)=>fetch(app.url+'/api/auth',{
+  method:'POST',headers:{'content-type':'application/json',origin,cookie},body:JSON.stringify(body)
+ });
+ const session=async cookie=>(await fetch(app.url+'/api/session?account=1',{headers:{cookie}})).json();
+ const signup={action:'signup',...credentials,profile};
+ assert.equal((await auth(signup,'','https://other.invalid')).status,403);
+ const created=await auth(signup);
+ assert.equal(created.status,201);
+ const cookie=created.headers.getSetCookie()[0].split(';')[0];
+ assert.equal((await session(cookie)).workspace.state.profile.name,profile.name);
+ assert.equal((await auth({action:'logout'},cookie)).status,200);
+ assert.equal((await session(cookie)).user,null);
+ const login=await auth({action:'login',...credentials});
+ assert.equal(login.status,200);
+ const restored=await session(login.headers.getSetCookie()[0].split(';')[0]);
+ assert.equal(restored.user.username,credentials.username);
+});
 
 test('real HTTP backend persists accounts, uploads, answers and recordings with owner isolation',async()=>{
  const scratch=path.join(root,'.sites-runtime');await mkdir(scratch,{recursive:true});const data=await mkdtemp(path.join(scratch,'e2e-'));let app;

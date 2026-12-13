@@ -1,4 +1,3 @@
-import {auditSourceAssets} from '../audit-source-assets.mjs';
 import {byteRange} from '../../lib/http-range.mjs';
 export {byteRange};
 import http from 'node:http';
@@ -25,16 +24,34 @@ export function parseEnvironment(source){
  }return entries;
 }
 async function routeFiles(directory){const files=[];for(const entry of await readdir(directory,{withFileTypes:true})){const filename=path.join(directory,entry.name);if(entry.isDirectory())files.push(...await routeFiles(filename));else if(entry.name==='route.ts'||entry.name==='route.mjs')files.push(filename);}return files;}
-async function loadRoutes(projectRoot){
+async function loadRoutes(projectRoot,quiet){
  const base=path.join(projectRoot,'app/api'),routes=[];
+ // A source-only checkout may omit the exam bank and textbook datasets.
+ // Keep independent routes usable, but never mask missing application code.
+ const missing=new Set();
+ async function load(url){
+  try{return await import(url);}
+  catch(error){
+   if(error.code!=='ERR_MODULE_NOT_FOUND'||!error.url?.startsWith('file:'))throw error;
+   const relative=path.relative(projectRoot,fileURLToPath(error.url)).split(path.sep).join('/');
+   if(!relative.startsWith('content/')&&!relative.startsWith('public/study-books/'))throw error;
+   missing.add(relative);
+   return null;
+  }
+ }
+ const audit=await load(new URL('../audit-source-assets.mjs',import.meta.url));
+ audit?.auditSourceAssets();
  for(const filename of await routeFiles(base)){
   const parts=path.relative(base,path.dirname(filename)).split(path.sep).filter(Boolean),names=[];
   const expression=parts.map(part=>{const match=part.match(/^\[([A-Za-z0-9_]+)\]$/);if(match){names.push(match[1]);return '([^/]+)';}return part.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('/');
-  routes.push({expression:new RegExp('^/api/'+expression+'/?$'),names,handlers:await import(pathToFileURL(filename).href),dynamic:names.length});
+  // An old manifest cannot establish readiness when the audit could not run.
+  const handlers=!audit&&expression==='health'?null:await load(pathToFileURL(filename));
+  routes.push({expression:new RegExp('^/api/'+expression+'/?$'),names,handlers,dynamic:names.length});
  }
+ if(!quiet&&missing.size)console.warn('Missing study content. Affected local API routes return 503:',[...missing].join(', '));
  return routes.sort((a,b)=>a.dynamic-b.dynamic);
 }
-function page(admin=false){return `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${admin?'مدیریت maseera':'maseera | زبان و مسیر مهاجرت'}</title><meta name="description" content="برنامه شخصی زبان، منابع، آزمون و مسیر تحصیلی"><link rel="icon" href="/assets/mark.svg">${['styles','theme','exam-player','ux-refresh','exam-center-refresh','cambridge-library','cambridge-player',...(admin?['admin','exam-builder']:[])].map(name=>`<link rel="stylesheet" href="/${name}.css">`).join('')}</head><body><a class="skip-link" href="#main">رفتن به محتوای اصلی</a><div id="app"><div class="boot-screen" role="status">در حال آماده‌سازی maseera…</div></div><div id="toasts" aria-live="polite"></div><div id="dialog-root"></div><script type="module" src="/${admin?'admin':'app'}.mjs"></script></body></html>`;}
+function page(admin=false){return `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${admin?'مدیریت maseera':'مسیرا | زبان و پذیرش تحصیلی'}</title><meta name="description" content="برنامه شخصی زبان، منابع، آزمون و مسیر تحصیلی"><link rel="icon" href="/assets/masira.svg">${['styles','theme','exam-player','ux-refresh','exam-center-refresh','cambridge-library','cambridge-player',...(admin?['admin','exam-builder']:[])].map(name=>`<link rel="stylesheet" href="/${name}.css">`).join('')}</head><body><a class="skip-link" href="#main">رفتن به محتوای اصلی</a><div id="app"><div class="boot-screen" role="status">در حال آماده‌سازی مسیرا…</div></div><div id="toasts" aria-live="polite"></div><div id="dialog-root"></div><script type="module" src="/${admin?'admin':'app'}.mjs"></script></body></html>`;}
 async function publicResponse(request,publicRoot){
  let pathname;try{pathname=decodeURIComponent(new URL(request.url).pathname);}catch{return json({error:'Invalid path'},400);}
  if(pathname.includes('\\')||pathname.split('/').some(part=>part==='..'||part.startsWith('.'))||pathname.includes('\0'))return json({error:'Not found'},404);
@@ -79,8 +96,7 @@ export async function startServer({projectRoot=PROJECT_ROOT,dataDirectory=proces
  try{
   const ownerActivation=await activation(dataDirectory,settings);settings.ADMIN_SETUP_TOKEN_SHA256=ownerActivation.digest;
   const bucket=new LocalBucket(path.join(dataDirectory,'objects'));configureBindings({...settings,DB:db,BUCKET:bucket});
-  auditSourceAssets();
-  const routes=await loadRoutes(projectRoot);
+  const routes=await loadRoutes(projectRoot,quiet);
   const server=http.createServer(async(incoming,outgoing)=>{
    try{
     const address=server.address(),actualPort=typeof address==='object'?address.port:port;
@@ -94,6 +110,7 @@ export async function startServer({projectRoot=PROJECT_ROOT,dataDirectory=proces
     const response=await withRequest(request,async()=>{
      if(url.pathname==='/api'||url.pathname.startsWith('/api/')){
       const route=routes.find(route=>route.expression.test(url.pathname));if(!route)return json({error:'مسیر API پیدا نشد.',code:'not_found'},404);
+      if(!route.handlers)return json({error:'فایل‌های آموزشی مورد نیاز این بخش در دسترس نیستند.',code:'study_content_unavailable'},503);
       const handler=route.handlers[method==='HEAD'?'GET':method];if(typeof handler!=='function')return new Response(null,{status:405,headers:{Allow:Object.keys(route.handlers).filter(key=>/^(GET|POST|PUT|DELETE|PATCH|OPTIONS)$/.test(key)).join(', ')}});
       const match=url.pathname.match(route.expression),params=Object.fromEntries(route.names.map((name,index)=>[name,decodeURIComponent(match[index+1])]));
       return handler(request,{params:Promise.resolve(params)});
