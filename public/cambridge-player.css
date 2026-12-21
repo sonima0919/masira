@@ -331,6 +331,13 @@
 .cambridge-player .cambridge-check-result { flex:1 0 100%; border-left:3px solid #a5682d; padding:8px 12px; background:var(--exam-fill); font-size:14px; }
 .cambridge-player .cambridge-check-result.correct { border-color:#3c8165; }
 .cambridge-player .cambridge-check-result p { margin:6px 0 0; }
+.cambridge-player .cambridge-check>span { font:600 13px Arial,sans-serif; }
+.cambridge-player .cambridge-check-result { min-width:0; max-width:100%; overflow-wrap:anywhere; }
+.cambridge-player .cambridge-evidence { margin-top:10px; font-size:var(--exam-font,17px); line-height:1.75; text-align:start; }
+.cambridge-player .cambridge-evidence header { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; font:600 14px Arial,sans-serif; }
+.cambridge-player .cambridge-evidence button { background:transparent; color:inherit; border:1px solid currentColor; padding:6px 12px; border-radius:5px; cursor:pointer; font:14px Arial,sans-serif; margin:4px 0; }
+.cambridge-player .cambridge-transcript { max-height:min(38vh,330px); padding:10px; border:1px solid #879fa2; border-radius:6px; overflow:auto; white-space:pre-line; }
+.cambridge-player mark.cambridge-clue { background:#ffe18a!important; color:#202d36!important; padding:1px 0; box-decoration-break:clone; cursor:text; }
 @media(max-width:760px) { .cambridge-player .cambridge-check>button { min-height:44px; } }
 
 @media(max-width:760px) {

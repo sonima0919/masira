@@ -8,8 +8,9 @@ import {withModelQuota} from '../../../lib/model-usage.mjs';
 import {includesLanguage} from '../../../public/onboarding.mjs';
 import {publishedExamBank,examForAttempt} from '../../../lib/practice-library.mjs';
 import {practiceAssessmentMedia,readPracticeVoices} from '../../../lib/practice-media.mjs';
-import {validateExam,examMetadata,practiceAttempt,practiceAttemptSummary,practicePublic,cleanPracticeDraft,markPractice,gradePractice,shortSpeakingSection,practicePauseState,practicePauseTransition} from '../../../lib/practice.mjs';
+import {validateExam,examMetadata,practiceAttempt,practiceAttemptSummary,practicePublic,cleanPracticeDraft,markPractice,gradePractice,gradeOnlyAtEnd,shortSpeakingSection,practicePauseState,practicePauseTransition} from '../../../lib/practice.mjs';
 import {beginSpeakingClock} from '../../../lib/speaking-clock.mjs';
+import {practiceEvidence} from '../../../lib/practice-evidence.mjs';
 import {boundedForm} from '../../../lib/language.mjs';
 import {CAMBRIDGE_EXAMS,isSuppliedCambridge,selectCambridgeExam} from '../../../content/cambridge-selection.mjs';
 import {EXAM_BANK} from '../../../content/exam-bank.mjs';
@@ -32,7 +33,7 @@ export async function GET(request:Request){try{
  if(id){const a=await practiceAttempt(db,user,id),exam=await examForAttempt(db,a);if(!exam)throw new AppError(404,'منبع این آزمون فعلاً در دسترس نیست.');return json(await publicAttempt(a,exam));}
  const catalog=params.get('catalog'),selectedExam=catalogExam(catalog,params.get('exam'),workspace.state.profile.exam),cambridge=catalog==='cambridge';
  const bank=await publishedExamBank(db) as PracticeBank;
- const rows=await db.prepare('SELECT id,exam_id,exam_snapshot,current_section,sections_json,drafts_json,results_json,reports_json,created_at,updated_at FROM practice_attempts WHERE user_id=? ORDER BY updated_at DESC LIMIT 100').bind(user.userId).all();
+ const rows=await db.prepare('SELECT id,exam_id,exam_snapshot,current_section,deadline_at,sections_json,drafts_json,results_json,reports_json,created_at,updated_at FROM practice_attempts WHERE user_id=? ORDER BY updated_at DESC LIMIT 100').bind(user.userId).all();
  return json({...cambridge?{catalog:'cambridge',exam:selectedExam}:{},exams:bank.filter(b=>visiblePaper(b,selectedExam,cambridge)).map(examMetadata).map(sourceMetadata),attempts:rows.results.flatMap(r=>{const b=r.exam_snapshot?JSON.parse(String(r.exam_snapshot)):bank.find(b=>b.id===r.exam_id);return b&&b.exam===selectedExam&&(!cambridge||isSuppliedCambridge(b))?[practiceAttemptSummary(r,b)]:[];})});
 }catch(error){return failure(error);}}
 export async function POST(request:Request){try{
@@ -51,6 +52,10 @@ export async function POST(request:Request){try{
   const id=crypto.randomUUID(),date=new Date(now).toISOString();await db.prepare("INSERT INTO practice_attempts (id,user_id,exam_id,exam_snapshot,sections_json,current_section,drafts_json,results_json,reports_json,deadline_at,revision,created_at,updated_at) VALUES (?,?,?,?,?,0,'{}','{}','{}',?,1,?,?)").bind(id,user.userId,exam.id,JSON.stringify(snapshot),JSON.stringify(sections.map(s=>s.id)),mode==='practice'?0:now+sections[0].seconds*1000,date,date).run();return json(await publicAttempt(await practiceAttempt(db,user,id),snapshot));
  }
  const attempt=await practiceAttempt(db,user,body.id),exam=await examForAttempt(db,attempt);if(!exam)throw new AppError(404,'منبع آزمون موجود نیست.');
+ const gradeAtEnd=gradeOnlyAtEnd(exam,attempt);
+ if(gradeAtEnd&&attempt.current_section<attempt.sections.length&&['grade','check'].includes(body.action)){
+  throw new AppError(403,'تصحیح و نمایش جواب‌ها بعد از پایان آزمون انجام می‌شود.','exam_in_progress');
+ }
  if(body.action==='grade'){
   const section=exam.sections.find((s:{id:string})=>s.id===body.sectionId),index=attempt.sections.indexOf(body.sectionId);if(!section||index<0||index>=attempt.current_section)throw new AppError(400,'ابتدا این بخش را تمام کن.');
   if(section.keyStatus==='unavailable')throw new AppError(400,'کلید این مهارت هنوز بازبینی نشده است؛ پاسخ‌ها محفوظ‌اند و نمره تولید نمی‌شود.','source_key_unavailable');
@@ -72,7 +77,8 @@ export async function POST(request:Request){try{
   if(!['reading','listening'].includes(section.skill))throw new AppError(400,'این مهارت پاسخ‌نامهٔ کوتاه ندارد.');
   if(section.keyStatus==='unavailable')throw new AppError(400,'کلید این مهارت هنوز بازبینی نشده است؛ پاسخی نمایش داده نمی‌شود.','source_key_unavailable');
   const checked=markPractice(section,attempt.drafts[section.id]||{answers:{}}).details.find((q:{id:string})=>q.id===body.questionId);if(!checked)throw new AppError(404,'سؤال انتخاب‌شده در این بخش نیست.');
-  return json({questionId:checked.id,sectionId:section.id,selected:checked.selected,correct:checked.correct,acceptedAnswers:checked.acceptedAnswers,explanation:checked.explanation,revision:attempt.revision});
+  const evidence=practiceEvidence(exam,section,checked.id);
+  return json({questionId:checked.id,sectionId:section.id,selected:checked.selected,correct:checked.correct,acceptedAnswers:checked.acceptedAnswers,explanation:checked.explanation,evidence,revision:attempt.revision});
  }
  if(body.action==='speaking-start'){
   const drafts=beginSpeakingClock(attempt,exam,section,body.questionId,body.step,now);const saved=await db.prepare('UPDATE practice_attempts SET drafts_json=?,revision=revision+1,updated_at=? WHERE id=? AND user_id=? AND revision=? RETURNING revision').bind(JSON.stringify(drafts),new Date(now).toISOString(),attempt.id,user.userId,attempt.revision).first();if(!saved)throw new AppError(409,'تمرین هم‌زمان تغییر کرده است.','revision_conflict');return json(await publicAttempt({...attempt,drafts,revision:saved.revision},exam));
@@ -85,7 +91,19 @@ export async function POST(request:Request){try{
  if(expired&&body.action==='save')throw new AppError(409,'زمان این بخش تمام شده است؛ آخرین پاسخ‌های ذخیره‌شده ثبت می‌شوند.','practice_expired');
  const draft=expired?attempt.drafts[section.id]||{answers:{},flags:{},notes:''}:cleanPracticeDraft(section,body.draft);
  const drafts={...attempt.drafts,__pause:{paused:false},[section.id]:draft},results={...attempt.results};let current=attempt.current_section,deadline=attempt.deadline_at;
- if(body.action==='finish'){results[section.id]={...markPractice(section,draft),expired,finishedAt:new Date(now).toISOString()};current++;const next=exam.sections.find((s:{id:string})=>s.id===attempt.sections[current]);deadline=next&&attempt.deadline_at>0?now+next.seconds*1000:0;}
+ if(body.action==='finish'){
+  results[section.id]={expired,finishedAt:new Date(now).toISOString()};
+  current++;
+  const next=exam.sections.find((s:{id:string})=>s.id===attempt.sections[current]);
+  deadline=next&&attempt.deadline_at>0?now+next.seconds*1000:0;
+  // Preserve section submission times, but wait for the last selected skill to score the saved drafts.
+  if(!gradeAtEnd||current===attempt.sections.length){
+   for(const id of gradeAtEnd?attempt.sections:[section.id]){
+    const submitted=exam.sections.find((s:{id:string})=>s.id===id);
+    results[id]={...results[id],...markPractice(submitted,drafts[id]||{answers:{}})};
+   }
+  }
+ }
  const updated=await db.prepare('UPDATE practice_attempts SET drafts_json=?,results_json=?,current_section=?,deadline_at=?,revision=revision+1,updated_at=? WHERE id=? AND user_id=? AND revision=? RETURNING revision').bind(JSON.stringify(drafts),JSON.stringify(results),current,deadline,new Date(now).toISOString(),attempt.id,user.userId,attempt.revision).first();
  if(!updated)throw new AppError(409,'تمرین هم‌زمان تغییر کرده؛ دوباره بازش کن.','revision_conflict');
  return json(await publicAttempt({...attempt,drafts,results,current_section:current,deadline_at:deadline,revision:updated.revision},exam));

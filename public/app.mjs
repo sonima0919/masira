@@ -840,7 +840,7 @@ function captureSignup(form){
 function resetAccountState(){
  bookVoiceController.reset();
  ui.dashboardOverview=null;ui.dashboardRequest=null;ui.dashboardExam='';ui.dashboardError='';ui.dashboardDate='';
- unmountCambridgePlayer();ui.practiceCatalogScope='';ui.practiceLoading=false;ui.practiceSessionOrigin='';ui.practiceChecks={};ui.practiceCheckBusy='';ui.practiceSourcePreview=false;
+ unmountCambridgePlayer();ui.practiceCatalogScope='';ui.practiceLoading=false;ui.practiceSessionOrigin='';ui.practiceChecks={};ui.practiceEvidenceId="";ui.practiceCheckBusy='';ui.practiceSourcePreview=false;
  clearPracticeVoiceClips();clearTimeout(syncTimer);clearTimeout(ui.preparationTimer);ui.preparationTimer=null;ui.preparationRun=(ui.preparationRun||0)+1;ui.autoPreparing=false;ui.autoError='';ui.preparationStatus=null;clearTimeout(ui.practiceSaveTimer);ui.practiceSession=null;ui.practiceDraft=null;ui.practiceAudio={};ui.practiceLoaded=false;ui.practiceCatalog=null;ui.practiceSelectedExam='';ui.practiceDetailTab='test';ui.practiceSkill='';ui.practicePreflight=null;ui.practiceResultSection='';ui.practiceError='';ui.practiceBusy=false;account.portalPending=false;dirtyVersion=0;savedVersion=0;account.sync='saved';account.error='';account.conflict=false;account.recovery=null;account.resume=null;account.resumeFile=null;account.resumeError='';account.resumeTextOpen=false;account.resumeBusy=false;ui.aiReports=[];ui.aiLoaded=false;ui.aiLoading=false;ui.aiSelected=null;cleanupLanguageAudio();ui.languageSession=null;ui.languageAttempts=[];ui.languageLoaded=false;ui.languageError='';ui.languageBusy=false;
 }
 function demoEntry(){return `<div class="demo-entry"><span>می‌خواهی اول محیط را ببینی؟</span>${btn('تجربه آزمایشی بدون ثبت‌نام','start-demo','compass','')}<small>فرم‌ها را خالی بگذار و مرحله‌به‌مرحله جلو برو.</small></div>`;}
@@ -1093,7 +1093,8 @@ function practiceAnswerTable(session,section,forPrint=false){
  }).join('')||'<tr><td colspan="6">No questions match this filter.</td></tr>'}</tbody></table></div>`;
 }
 function practiceResultSource(review){
- return `<details class="mt"><summary>متن سؤال‌ها، پاسخ‌ها و یادداشت‌های من</summary><div class="exam-result-source en">${review.section.materials.filter(m=>m.text||m.figure).map(m=>`<h4>${esc(m.title)}</h4>${m.figure?renderNativeFigure(m.figure):''}<div class="exam-source-text">${practiceHighlightedText(m,review.draft)}</div>${practiceSourceReferences(m.referenceImages,m.referenceOpen)}`).join('')}<fieldset disabled>${practiceQuestions(review.section.questions,review.section,review.draft)}</fieldset></div>${review.draft.notes?`<p class="exam-review-note" dir="auto">${esc(review.draft.notes)}</p>`:''}${(review.draft.highlights||[]).filter(h=>h.note).map(h=>`<p class="exam-review-note" dir="auto">${esc(h.note)}</p>`).join('')}</details>${review.section.materials.filter(m=>m.audio).map(m=>`<div data-review-audio class="exam-review-audio"><audio controls preload="none" src="${esc(m.audio)}"></audio><label>Playback speed<select data-review-speed="1">${[.4,.6,.8,1,1.2,1.4,1.6,1.8,2].map(v=>`<option value="${v}" ${v===1?'selected':''}>${v}×</option>`).join('')}</select></label></div>`).join('')}${(review.transcripts||[]).map(t=>`<details><summary>${esc(t.title)} · Transcript</summary><p class="en exam-source-text">${esc(t.text)}</p></details>`).join('')}`;
+ const notes=(review.reviewNotes||[]).map(n=>`<details class="mt"><summary>${esc(n.title)}</summary><div dir="ltr" class="en exam-source-text">${esc(n.text)}</div></details>`).join('');
+ return `<details class="mt"><summary>متن سؤال‌ها، پاسخ‌ها و یادداشت‌های من</summary><div class="exam-result-source en">${review.section.materials.filter(m=>m.text||m.figure||m.image).map(m=>`<h4>${esc(m.title)}</h4>${m.figure?renderNativeFigure(m.figure):m.image?`<img class="exam-task-figure" src="${esc(m.image)}" alt="Task diagram">`:''}<div class="exam-source-text">${practiceHighlightedText(m,review.draft)}</div>${practiceSourceReferences(m.referenceImages,m.referenceOpen)}`).join('')}<fieldset disabled>${practiceQuestions(review.section.questions,review.section,review.draft)}</fieldset></div>${review.draft.notes?`<p class="exam-review-note" dir="auto">${esc(review.draft.notes)}</p>`:''}${(review.draft.highlights||[]).filter(h=>h.note).map(h=>`<p class="exam-review-note" dir="auto">${esc(h.note)}</p>`).join('')}</details>${review.section.materials.filter(m=>m.audio).map(m=>`<div data-review-audio class="exam-review-audio"><audio controls preload="none" src="${esc(m.audio)}"></audio><label>Playback speed<select data-review-speed="1">${[.4,.6,.8,1,1.2,1.4,1.6,1.8,2].map(v=>`<option value="${v}" ${v===1?'selected':''}>${v}×</option>`).join('')}</select></label></div>`).join('')}${notes}${(review.transcripts||[]).map(t=>`<details><summary>${esc(t.title)} · Transcript</summary><p class="en exam-source-text">${esc(t.text)}</p></details>`).join('')}`;
 }
 function practiceResults(session,forPrint=false){
  const selected=session.sections.some(s=>s.id===ui.practiceResultSection)?ui.practiceResultSection:session.sections[0]?.id;
@@ -1154,15 +1155,57 @@ function practiceQuestion(q,index,draft){
  else field=`${q.type==='order'?`<p class="small">${q.options.map((v,i)=>`${i+1}. ${esc(practiceOptionText(v))}`).join(' / ')}</p><small>Enter the phrases in order, separated by commas.</small>`:''}<input name="${q.id}" value="${esc(Array.isArray(answer)?answer.join(', '):answer)}" maxlength="500" autocomplete="off" spellcheck="false" aria-label="Answer ${index+1}">${q.maxWords?`<small>Maximum ${q.maxWords} words.</small>`:''}`;
  return practiceTaskContext(q.promptGroup,ui.practiceSession?.section||{questions:[]},draft)+`<fieldset class="exam-question" id="practice-q-${q.id}" ${q.maxSelections?`data-max-selections="${q.maxSelections}"`:''}><legend><b>${index+1}.</b> ${gap?'':q.sourceAnchor?.kind==='context-only'||/^Enter the answer for this numbered item/.test(q.text)?'':text('question-'+q.id,q.text)}</legend>${q.image?`<img class="exam-question-figure" src="${esc(q.image)}" alt="${esc(q.imageAlt||'Source figure for question '+(index+1))}">`:''}${gap?`<span class="exam-authored-gap">${esc(gap[0])}${field}${esc(gap[1])}</span>`:field}${practiceCheckControls(q)}<label class="exam-flag"><input type="checkbox" data-practice-flag="${q.id}" ${draft.flags?.[q.id]?'checked':''}>Flag for review</label></fieldset>`;
 }
+function activePracticeEvidence(){
+ const session=ui.practiceSession;
+ if(session?.mode!=='practice'||session.complete||session.gradeAtEnd||account.demo)return;
+ const check=ui.practiceChecks?.[ui.practiceEvidenceId];
+ return check?.sectionId===session.section?.id?check?.evidence:undefined;
+}
+function evidenceText(text,ranges,lo=0,hi=text.length){
+ let at=lo,out='';
+ for(const range of ranges){
+  const from=Math.max(lo,range.start),to=Math.min(hi,range.end);
+  if(to<=from)continue;
+  out+=esc(text.slice(at,from))+'<mark class="cambridge-clue">'+esc(text.slice(from,to))+'</mark>';
+  at=to;
+ }
+ return out+esc(text.slice(at,hi));
+}
+function practiceCluePanel(q){
+ const e=activePracticeEvidence();
+ if(!e||ui.practiceEvidenceId!==q.id)return '';
+ const close='<button type="button" data-action="practice-hide-clue">Hide</button>';
+ if(e.kind==='listening'){
+  return `<section class="cambridge-evidence"><header>Listening transcript ${close}</header><div class="cambridge-transcript" tabindex="0" dir="ltr">${evidenceText(e.text,e.ranges)}</div></section>`;
+ }
+ const m=ui.practiceSession.section.materials.find(m=>m.id===e.materialId);
+ if(!m)return '';
+ const excerpt=e.ranges.map(r=>evidenceText(m.text,[r],r.start,r.end)).join(' … ');
+ return `<section class="cambridge-evidence"><header>${e.contextOnly?'Related text':'Passage evidence'} ${close}</header>${e.contextOnly?'<p dir="rtl">این بخش به موضوع سؤال مرتبط است. متن دربارهٔ خودِ ادعا اطلاعات کافی نمی‌دهد.</p>':''}<div dir="ltr">${excerpt}</div><button type="button" data-action="practice-show-clue">Show in passage</button></section>`;
+}
+function focusPracticeClue(){
+ const e=activePracticeEvidence();
+ if(!e)return;
+ const source=document.querySelector(e.kind==='reading'?'.exam-source':'.cambridge-transcript');
+ const mark=source?.querySelector('.cambridge-clue');
+ if(mark&&source.clientHeight){
+  source.scrollTop+=mark.getBoundingClientRect().top-source.getBoundingClientRect().top-Math.min(95,source.clientHeight/4);
+ }
+ const panel=document.querySelector('.cambridge-evidence');
+ panel?.scrollIntoView?.({block:'nearest'});
+}
 function practiceCheckControls(q){
- const session=ui.practiceSession;if(account.demo||practiceRoute()!=='cambridge'||session?.mode!=='practice'||!['choice','tfng','ynng','text','matching','multi','order'].includes(q.type)||session.section?.keyStatus==='unavailable')return '';
- const check=ui.practiceChecks?.[q.id];return `<div class="cambridge-check" data-check-question="${esc(q.id)}"><button type="button" data-action="practice-check-answer" data-question="${esc(q.id)}" ${ui.practiceCheckBusy===q.id?'disabled':''}>${ui.practiceCheckBusy===q.id?'Checking…':'Answer'}</button><button type="button" data-action="practice-check-analysis" data-question="${esc(q.id)}">Analysis</button>${check?`<div class="cambridge-check-result ${check.correct?'correct':'incorrect'}" role="status"><strong>${check.correct?'Correct':'Answer: '+esc((check.acceptedAnswers||[]).join(' / '))}</strong>${check.analysis?`<p>${esc(check.explanation||'The answer is from the original answer key. Read the numbered question in its source task and compare your answer.')}</p>`:''}</div>`:''}</div>`;
+ const session=ui.practiceSession;if(account.demo||practiceRoute()!=='cambridge'||session?.mode!=='practice'||session.gradeAtEnd||session.complete||!['choice','tfng','ynng','text','matching','multi','order'].includes(q.type)||session.section?.keyStatus==='unavailable')return '';
+ const check=ui.practiceChecks?.[q.id],number=practiceQuestionIndex(session.section,q)+1;
+ const answers=(check?.acceptedAnswers||[]).map(v=>Array.isArray(v)?v.join(' + '):v).join(' / ');
+ const label=number>0?'Q'+number:'';
+ return `<div class="cambridge-check" data-check-question="${esc(q.id)}"><span>${label}</span><button type="button" data-action="practice-check-answer" data-question="${esc(q.id)}" ${ui.practiceCheckBusy===q.id?'disabled':''}>${ui.practiceCheckBusy===q.id?'Checking…':'Answer'}</button><button type="button" data-action="practice-check-analysis" data-question="${esc(q.id)}">Analysis</button>${check?`<div class="cambridge-check-result ${check.correct?'correct':'incorrect'}"><strong role="status">${check.correct?'Correct · ':''}Answer: ${esc(answers)}</strong>${check.analysis&&(check.explanation||!check.evidence)?`<p>${esc(check.explanation||'Compare your response with the answer key for this question.')}</p>`:''}${practiceCluePanel(q)}</div>`:''}</div>`;
 }
 async function checkPracticeQuestion(questionId,analysis=false){
- const session=ui.practiceSession;if(!session?.section||session.mode!=='practice'||account.demo||ui.practiceCheckBusy)return;
+ const session=ui.practiceSession;if(!session?.section||session.mode!=='practice'||session.gradeAtEnd||account.demo||ui.practiceCheckBusy)return;
  capturePractice(document.querySelector('#practice-form'));ui.practiceCheckBusy=questionId;
- try{await flushPracticeDraft();const sectionId=session.section.id,result=await api('/api/practice',{method:'POST',body:JSON.stringify({action:'check',id:session.id,sectionId,questionId,revision:ui.practiceSession.revision})});if(ui.practiceSession?.id!==session.id||ui.practiceSession?.section?.id!==sectionId)return;ui.practiceChecks??={};ui.practiceChecks[questionId]={...result,analysis};ui.practiceError='';}
- catch(error){ui.practiceError=error.message;}finally{ui.practiceCheckBusy='';renderPracticeKeepingPosition();}
+ try{await flushPracticeDraft();const sectionId=session.section.id,result=await api('/api/practice',{method:'POST',body:JSON.stringify({action:'check',id:session.id,sectionId,questionId,revision:ui.practiceSession.revision})});if(ui.practiceSession?.id!==session.id||ui.practiceSession?.section?.id!==sectionId)return;ui.practiceChecks??={};ui.practiceChecks[questionId]={...result,analysis};ui.practiceEvidenceId=questionId;ui.practiceError='';}
+ catch(error){ui.practiceError=error.message;}finally{ui.practiceCheckBusy='';renderPracticeKeepingPosition();if(ui.practiceEvidenceId===questionId)focusPracticeClue();}
 }
 function practiceRecordingControls(questionId){
  const s=ui.practiceSession?.section,clipUrl=ui.practiceVoiceUrls?.[questionId],short=s?.questions.length===1,clock=currentSpeakingClock(questionId),preparing=clock?.phase==='preparation'&&!clock.ready;
@@ -1177,7 +1220,9 @@ function readPracticeSpeaking(){
  utterance.lang='en-GB';utterance.rate=.94;const voice=window.speechSynthesis.getVoices().find(v=>v.lang.startsWith('en'));if(voice)utterance.voice=voice;window.speechSynthesis.cancel();window.speechSynthesis.speak(utterance);
 }
 function practiceHighlightedText(material,draft){
- const ranges=cleanHighlights({materials:[material]},draft.highlights);let at=0,html='';for(const range of ranges){html+=esc(material.text.slice(at,range.start))+`<mark data-practice-mark="${esc(material.id)}" data-start="${range.start}" tabindex="0" role="button" title="${range.note?'Edit note':'Click to remove highlight'}" class="${range.note?'has-note':''}">${esc(material.text.slice(range.start,range.end))}</mark>`;at=range.end;}return html+esc((material.text||'').slice(at));
+ const e=activePracticeEvidence(),ranges=cleanHighlights({materials:[material]},draft.highlights),source=material.text||'';
+ const render=(start,end)=>e?.kind==='reading'&&e.materialId===material.id?evidenceText(source,e.ranges,start,end):esc(source.slice(start,end));
+ let at=0,html='';for(const range of ranges){html+=render(at,range.start)+`<mark data-practice-mark="${esc(material.id)}" data-start="${range.start}" tabindex="0" role="button" title="${range.note?'Edit note':'Click to remove highlight'}" class="${range.note?'has-note':''}">${render(range.start,range.end)}</mark>`;at=range.end;}return html+render(at,source.length);
 }
 function practiceMaterial(m,section,draft){
  return `<section class="exam-material"><h2>${esc(m.title)}</h2><div class="exam-source-text" data-highlight-material="${m.id}">${practiceHighlightedText(m,draft)}</div>${m.figure?renderNativeFigure(m.figure):''}${m.image?`<img class="exam-task-figure" src="${esc(m.image)}" alt="Task diagram">`:''}${(m.tables||[]).map((table,i)=>practiceTaskContext({id:m.id+'-table-'+i,title:'',text:'',table},section,draft)).join('')}</section>`;
@@ -1209,7 +1254,7 @@ function applyPractice(session){
  const newAttempt=ui.practiceSession?.id!==session.id;
  if(newAttempt){ui.practiceAudio={};ui.practiceResultSection='';ui.practiceResultFilter='all';ui.practiceAllKeys=false;ui.practiceVisibleKeys={};cleanupLanguageAudio();}
  const changed=newAttempt||ui.practiceSession?.section?.id!==session.section?.id;
- if(changed){ui.practiceChecks={};stopPracticeAudio();clearPracticeVoiceClips();ui.practicePart='';ui.practiceQuestion='';ui.practiceMobilePane='source';ui.practiceNotesOpen=false;ui.practiceOptionsOpen=false;}
+ if(changed){ui.practiceChecks={};ui.practiceEvidenceId="";stopPracticeAudio();clearPracticeVoiceClips();ui.practicePart='';ui.practiceQuestion='';ui.practiceMobilePane='source';ui.practiceNotesOpen=false;ui.practiceOptionsOpen=false;}
  if(session.complete){const id=session.examId||ui.practiceCatalog?.attempts.find(a=>a.id===session.id)?.examId||ui.practiceCatalog?.exams.find(p=>p.title===session.title)?.id;if(id){ui.practiceSelectedExam=id;ui.practiceDetailTab='result';history.replaceState(null,'','#'+practiceRoute()+'?exam='+encodeURIComponent(id)+'&tab=result');}}
  ui.practiceSession=session;ui.practiceDraft=session.draft;
  if(changed&&session.section?.skill==='speaking'){ui.practiceRecordingErrors={};for(const r of session.recordings||[])if(r.sectionId===session.section.id)ui.practiceVoiceUrls[r.questionId]=r.url;}
@@ -1281,6 +1326,13 @@ async function practiceAction(el){
  if(action==='practice-reload'){ui.practiceError='';ui.practiceLoaded=false;render();return;}
  if(action==='practice-cambridge-exam'){const exam=el.dataset.exam;if(!CAMBRIDGE_EXAMS.includes(exam)||cambridgeExam()===exam)return;await flushPracticeDraft();ui.cambridgeExam=exam;ui.practiceSession=null;ui.practiceQuery='';ui.practiceSkillFilter='all';ui.practiceStatusFilter='all';history.replaceState(null,'','#cambridge');render();return;}
  if(action==='practice-cambridge-book'){ui.practiceCollectionFilter=el.dataset.collection||'all';render();document.querySelector('#practice-catalog-cards')?.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ if(action==='practice-show-clue'||action==='practice-hide-clue'){
+  if(!activePracticeEvidence())return;
+  capturePractice(document.querySelector('#practice-form'));
+  if(action==='practice-hide-clue'){delete ui.practiceChecks[ui.practiceEvidenceId];ui.practiceEvidenceId='';}
+  else ui.practiceMobilePane='source';
+  renderPracticeKeepingPosition();focusPracticeClue();return;
+ }
  if(action==='practice-check-answer'||action==='practice-check-analysis'){await checkPracticeQuestion(el.dataset.question,action==='practice-check-analysis');return;}
  if(ui.practiceSession?.paused&&!['practice-resume','practice-library','practice-options'].includes(action))return;
  if(action==='practice-preview'&&account.demo){ui.practiceSessionOrigin=practiceRoute();applyPractice(demoPracticeSession(practiceRoute()==='cambridge'?cambridgeExam():state.profile.exam));ui.practiceError='';render();return;}
@@ -1570,7 +1622,7 @@ function practiceRichText(id,value,section,draft,questions=[],answerSlots=[]){
 }
 
 function practiceInlineGroup(prompt,group,section){
- if(!prompt||prompt.image&&!prompt.table)return [];
+ if(!prompt||prompt.image&&!prompt.table&&!prompt.answerSlots?.length)return [];
  const body=practiceTextSegments('context-'+prompt.id,prompt.text,prompt.answerSlots);
  const cells=prompt.table?[prompt.table.caption,...prompt.table.headers,...prompt.table.rows.flat()]:[];
  const fragments=body.concat(cells.flatMap(cell=>practiceTextSegments('cell',cell)),(prompt.flow||[]).flatMap(step=>practiceTextSegments('step',step)),practiceTextSegments('after',prompt.after));
@@ -1616,7 +1668,7 @@ function practiceTaskContext(g,section,draft,questions=[]){
 function practicePairedGroup(group,prompt){
  const source=prompt?.text||'';
  if(prompt?.flow||/\b(?:answers?\s+from\s+the\s+(?:box|list)|next\s+to\s+Questions|complete\s+the\s+flow[ -]?chart)\b/i.test(source))return false;
- const printed=/\b(?:Choose|Circle|Select|Tick)\s+(?:the\s+)?(TWO|THREE|FOUR|FIVE|[2-5])\s+(?:other\s+)?(?:letters|answers|boxes|items)/i.exec(source),listing=/\bWhich\s+(TWO|THREE|FOUR|FIVE|[2-5])\s+of the following\b/i.exec(source),selection=printed||listing,count=selection&&({TWO:2,THREE:3,FOUR:4,FIVE:5}[selection[1].toUpperCase()]||Number(selection[1]));
+ const printed=/\b(?:Choose|Circle|Select|Tick)\s+(?:the\s+)?(TWO|THREE|FOUR|FIVE|[2-5])\s+(?:(?:other|correct)\s+)?(?:letters|answers|boxes|items)/i.exec(source),listing=/\bWhich\s+(TWO|THREE|FOUR|FIVE|[2-5])\s+of the following\b/i.exec(source),selection=printed||listing,count=selection&&({TWO:2,THREE:3,FOUR:4,FIVE:5}[selection[1].toUpperCase()]||Number(selection[1]));
  return group.length===count&&group.every(q=>['matching','choice'].includes(q.type)&&!q.options?.some(o=>typeof o!=='string'&&o.image)&&JSON.stringify(q.options)===JSON.stringify(group[0].options));
 }
 

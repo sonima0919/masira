@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {statSync,readFileSync} from 'node:fs';
-import {EXAM_BANK} from '../content/exam-bank.mjs';
+import {EXAM_BANK,LEGACY_CAMBRIDGE_TWO} from '../content/exam-bank.mjs';
 import {isSuppliedCambridge} from '../content/cambridge-selection.mjs';
 import {validateExam,publicSection,practicePublic,markPractice,examMetadata,gradePractice} from '../lib/practice.mjs';
 
@@ -20,7 +20,8 @@ test('historic question counts and an actually missing source skill are preserve
  assert.equal(historic.sections.find(s=>s.skill==='listening').questions.length,42);
  assert.equal(historic.sections.find(s=>s.skill==='reading').questions.length,38);
  assert.equal(historic.sections.find(s=>s.skill==='speaking').parts[0].title,'Historic role-play');
- const partial=EXAM_BANK.find(p=>p.id==='cambridge-2-academic-test-2');
+ const partial=LEGACY_CAMBRIDGE_TWO.find(p=>p.id==='cambridge-2-academic-test-2');
+ assert.deepEqual(EXAM_BANK.find(p=>p.id===partial.id).sections.map(s=>s.skill),['listening','reading','writing','speaking']);
  assert.deepEqual(partial.sections.map(s=>s.skill),['reading','writing','speaking']);
  assert.deepEqual(partial.provenance.missingSourceSkills,['listening']);
 });

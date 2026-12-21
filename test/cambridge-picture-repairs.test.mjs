@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {statSync} from 'node:fs';
-import {EXAM_BANK} from '../content/exam-bank.mjs';
+import {EXAM_BANK,LEGACY_CAMBRIDGE_ONE,LEGACY_CAMBRIDGE_TWO} from '../content/exam-bank.mjs';
 import repairs from '../content/cambridge-picture-repairs.json' with {type:'json'};
 import originalBank from '../content/cambridge-sources.mjs';
 import sources from '../content/source-asset-manifest.mjs';
@@ -21,7 +21,7 @@ test('reviewed picture options retain source order and real public figure files 
   seen.add(path);
  };
  for(const patch of repairs){
-  const paper=result(patch.examId),section=skill(paper,patch.skill),original=skill(before(patch.examId),patch.skill),visible=publicSection(section);
+  const paper=[...LEGACY_CAMBRIDGE_ONE,...LEGACY_CAMBRIDGE_TWO].find(p=>p.id===patch.examId)??result(patch.examId),section=skill(paper,patch.skill),original=skill(before(patch.examId),patch.skill),visible=publicSection(section);
   assert.equal(validateExam(paper),paper);
   assert.deepEqual(section.questions.map(q=>[q.id,q.acceptedAnswers,q.answerGroup]),original.questions.map(q=>[q.id,q.acceptedAnswers,q.answerGroup]));
   for(const record of patch.questions){
@@ -29,6 +29,10 @@ test('reviewed picture options retain source order and real public figure files 
    if(record.image)checkImage(q.image);
    if(!record.options)continue;
    assert.deepEqual(q.options.map(o=>o.value),record.options.map(o=>o.value),q.id);
+   if(paper.id.startsWith('cambridge-2-')){
+    const updated=skill(result(paper.id),patch.skill).questions.find(item=>item.id===record.id);
+    assert.deepEqual(updated.options.map(o=>[o.value,o.image]),q.options.map(o=>[o.value,o.image]));
+   }
    for(const option of q.options)if(option.image)checkImage(option.image);
   }
   for(const group of patch.groups||[])if(group.image)checkImage(visible.questions.find(q=>q.id===group.questionId).promptGroup.image);

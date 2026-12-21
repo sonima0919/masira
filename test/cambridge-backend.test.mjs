@@ -97,5 +97,52 @@ test('Cambridge catalog and practice answer checks use real HTTP ownership, scop
   const snapshot=structuredClone(EXAM_BANK.find(p=>p.id===create.examId));const quarantined=snapshot.sections.find(s=>s.id===attempt.section.id);quarantined.keyStatus='unavailable';for(const q of quarantined.questions){delete q.acceptedAnswers;delete q.answerGroup;}
   await app.db.prepare('UPDATE practice_attempts SET exam_snapshot=? WHERE id=?').bind(JSON.stringify(snapshot),attempt.id).run();
   assert.equal((await call('/api/practice',{body:{...check,revision:attempt.revision}})).data.code,'source_key_unavailable');
+  // The same reviewed paper must act differently in untimed practice and an exam.
+  const c1={...create,examId:'cambridge-1-academic-test-1',skill:''};
+  for(const skill of ['listening','reading']){
+   const res=await call('/api/practice',{body:{...c1,skill}});
+   assert.equal(res.status,200);
+   const {id,section,revision}=res.data;
+   const checked=await call('/api/practice',{body:{action:'check',id,revision,sectionId:section.id,questionId:section.questions[0].id}});
+   assert.equal(checked.status,200);
+   const e=checked.data.evidence;
+   const text=e.text||section.materials.find(m=>m.id===e.materialId).text;
+   assert.match(text.slice(e.ranges[0].start,e.ranges[0].end),skill==='listening'?/buckles/:/stored fire/);
+  }
+  const timedPaper=await call('/api/practice',{body:{...c1,mode:'exam'}});
+  assert.equal(timedPaper.status,200);
+  let live=timedPaper.data;
+  const firstSection=live.section.id,firstQ=live.section.questions[0].id;
+  assert.equal(live.sections.length,4);
+  for(let i=0;i<4;i++){
+   assert.equal(live.mode,'exam');
+   assert.equal(live.gradeAtEnd,true);
+   const request={id:live.id,revision:live.revision,sectionId:live.section.id,questionId:live.section.questions[0].id};
+   assert.equal((await call('/api/practice',{body:{...request,action:'check'}})).status,403);
+   if(i===1){
+    assert.equal((await call('/api/practice',{body:{...request,sectionId:firstSection,action:'grade'}})).status,403);
+    const stored=await app.db.prepare('SELECT results_json FROM practice_attempts WHERE id=?').bind(live.id).first();
+    assert.doesNotMatch(stored.results_json,/acceptedAnswers|correct|details/);
+    const history=(await call('/api/practice?catalog=cambridge')).data.attempts.find(a=>a.id===live.id);
+    assert.equal(history.skills[0].correct,undefined);
+   }
+   const next=await call('/api/practice',{body:{...request,action:'finish',draft:{answers:i===0?{[firstQ]:'A'}:{}}}});
+   assert.equal(next.status,200);
+   live=next.data;
+   if(i<3){
+    for(const state of [live,(await call('/api/practice?id='+live.id)).data]){
+     assert.deepEqual(state.results,{});assert.deepEqual(state.reports,{});
+     assert.equal(state.review,undefined);
+     assert.doesNotMatch(JSON.stringify(state),/acceptedAnswers|transcripts|reviewNotes/);
+    }
+   }
+  }
+  assert.equal(live.complete,true);
+  assert.equal(live.results[firstSection].correct,1);
+  assert.deepEqual(live.results[firstSection].details[0].acceptedAnswers,['A']);
+  assert.equal(live.review.length,4);
+  const single=(await call('/api/practice',{body:{...c1,mode:'exam',skill:'reading'}})).data;
+  const done=await call('/api/practice',{body:{action:'finish',id:single.id,revision:single.revision,draft:{answers:{[single.section.questions[0].id]:'preserve'}}}});
+  assert.equal(done.data.complete,true);assert.equal(done.data.results[single.section.id].correct,1);
  }finally{if(app)await app.close();if(!path.resolve(directory).startsWith(path.resolve(scratch)+path.sep))throw new Error('Unsafe fixture path');await rm(directory,{recursive:true,force:true});}
 });

@@ -28,6 +28,7 @@ import EXAM_BANK from '../content/cambridge21-academic.mjs';
 import {EXAM_BANK as FULL_EXAM_BANK} from '../content/exam-bank.mjs';
 import {isSuppliedCambridge} from '../content/cambridge-selection.mjs';
 import {publicSection,examMetadata,practicePublic,markPractice} from '../lib/practice.mjs';
+import {practiceEvidence} from '../lib/practice-evidence.mjs';
 
 // Render functions in isolation. No real browser identity or API is simulated.
 function renderer(onDraft=()=>{},stored=new Map()){
@@ -515,6 +516,30 @@ test('Cambridge 1 Test 1 pictures select their own letter in printed order',()=>
  assert.doesNotMatch(html,/<iframe|shared-page-\d+\.jpg/);
  assert.match(html,/wallet, pens and novel/);
 });
+test('Cambridge 1 renders each printed number once across all nine objective skills',()=>{
+ const run=renderer();
+ let count=0;
+ for(const paper of FULL_EXAM_BANK.filter(p=>p.id.startsWith('cambridge-1-'))){
+  for(const s of paper.sections.filter(s=>['reading','listening'].includes(s.skill))){
+   const section=publicSection(s);
+   for(const part of practiceCore.sectionParts(section)){
+    const html=run('practiceQuestions('+JSON.stringify(part.questions)+','+JSON.stringify(section)+',{answers:{},flags:{}})');
+    assert.doesNotMatch(html,/\[\[\d+\.2\]\]|\[\[blank\]\]|shared-page-\d+\.jpg|undefined|NaN|cliagiam|whenthey|weelchair/);
+    for(const q of part.questions){
+     assert.equal(html.split('id="practice-q-'+q.id+'"').length,2,q.id);
+     assert.ok(html.includes('name="'+q.id+'"'),q.id);
+     if(q.answerFieldCount===2)assert.equal(html.split('name="'+q.id+'-part2"').length,2);
+     if(q.promptGroup?.image)assert.ok(html.includes(q.promptGroup.image));
+     if(q.image)assert.ok(html.includes(q.image));
+     if(q.options)for(const o of q.options)if(o.image)assert.ok(html.includes(o.image));
+     count++;
+    }
+    if(html.includes('c1-academic-t2-listening-q31"'))assert.match(html,/data-practice-pair="c1-academic-t2-listening-q31,c1-academic-t2-listening-q32"/);
+   }
+  }
+ }
+ assert.equal(count,365);
+});
 test('Cambridge 1 printed headlines use one tick-three checklist and leave the example out of responses',()=>{
  const run=renderer(),paper=FULL_EXAM_BANK.find(p=>p.id==='cambridge-1-academic-test-1');
  const section=publicSection(paper.sections.find(s=>s.skill==='listening')),part=practiceCore.sectionParts(section)[1];
@@ -612,6 +637,25 @@ test('the Masira for Nima catalog keeps its reference paper and opens other pape
  assert.match(run('location.hash'),/exam=cambridge-18-academic-test-1&tab=statistics/);
  assert.match(run("document.querySelector('#app').innerHTML"),/آمار تمرین‌های خودت/);
  assert.equal(run('state.profile.exam'),'TOEFL iBT');
+});
+test('Cambridge 1 highlights a requested clue only in practice and preserves the student’s own highlights',()=>{
+ const run=renderer(),paper=FULL_EXAM_BANK.find(p=>p.id==='cambridge-1-academic-test-1');
+ for(const section of paper.sections.slice(0,2)){
+  const q=section.questions[0],evidence=practiceEvidence(paper,section,q.id);
+  const check={sectionId:section.id,acceptedAnswers:q.acceptedAnswers,correct:true,evidence};
+  run(`account.demo=false;location.hash='#cambridge';ui.practiceSession={mode:'practice',section:${JSON.stringify(publicSection(section))}};ui.practiceEvidenceId='${q.id}';ui.practiceChecks={'${q.id}':${JSON.stringify(check)}}`);
+  const render="practiceCheckControls(ui.practiceSession.section.questions[0])";
+  const html=run(render);
+  assert.match(html,/class="cambridge-clue"/);
+  assert.match(html,section.skill==='listening'?/buckles/:/stored fire/);
+  if(section.skill==='reading'){
+   const m=section.materials[0],start=evidence.ranges[0].start+3;
+   const source=run(`practiceHighlightedText(ui.practiceSession.section.materials[0],{highlights:[{materialId:'${m.id}',start:${start},end:${start+6},note:'my note'}]})`);
+   assert.match(source,/cambridge-clue/);assert.match(source,/data-practice-mark/);
+  }
+  run("ui.practiceSession.mode='exam'");
+  assert.equal(run(render),'');assert.equal(run('activePracticeEvidence()'),undefined);
+ }
 });
 test('Cambridge answer hints are absent in exam mode and context-only questions use source instructions',()=>{
  const run=renderer(),section=publicSection(EXAM_BANK[0].sections.find(s=>s.skill==='reading'));
