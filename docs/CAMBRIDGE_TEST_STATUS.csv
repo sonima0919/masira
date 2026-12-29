@@ -372,11 +372,11 @@ cambridge-16-academic-test-2,IELTS Academic,Cambridge IELTS 16 Academic,listenin
 cambridge-16-academic-test-2,IELTS Academic,Cambridge IELTS 16 Academic,reading,40,available,0
 cambridge-16-academic-test-2,IELTS Academic,Cambridge IELTS 16 Academic,writing,2,AI requires real answer/provider,0
 cambridge-16-academic-test-2,IELTS Academic,Cambridge IELTS 16 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-16-academic-test-3,IELTS Academic,Cambridge IELTS 16 Academic,listening,40,unavailable,0
+cambridge-16-academic-test-3,IELTS Academic,Cambridge IELTS 16 Academic,listening,40,available,0
 cambridge-16-academic-test-3,IELTS Academic,Cambridge IELTS 16 Academic,reading,40,available,0
 cambridge-16-academic-test-3,IELTS Academic,Cambridge IELTS 16 Academic,writing,2,AI requires real answer/provider,0
 cambridge-16-academic-test-3,IELTS Academic,Cambridge IELTS 16 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-16-academic-test-4,IELTS Academic,Cambridge IELTS 16 Academic,listening,40,unavailable,0
+cambridge-16-academic-test-4,IELTS Academic,Cambridge IELTS 16 Academic,listening,40,available,0
 cambridge-16-academic-test-4,IELTS Academic,Cambridge IELTS 16 Academic,reading,40,available,0
 cambridge-16-academic-test-4,IELTS Academic,Cambridge IELTS 16 Academic,writing,2,AI requires real answer/provider,0
 cambridge-16-academic-test-4,IELTS Academic,Cambridge IELTS 16 Academic,speaking,11,AI requires real answer/provider,0
@@ -400,16 +400,16 @@ cambridge-17-academic-test-1,IELTS Academic,Cambridge IELTS 17 Academic,listenin
 cambridge-17-academic-test-1,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,available,0
 cambridge-17-academic-test-1,IELTS Academic,Cambridge IELTS 17 Academic,writing,2,AI requires real answer/provider,0
 cambridge-17-academic-test-1,IELTS Academic,Cambridge IELTS 17 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-17-academic-test-2,IELTS Academic,Cambridge IELTS 17 Academic,listening,40,unavailable,4
+cambridge-17-academic-test-2,IELTS Academic,Cambridge IELTS 17 Academic,listening,40,available,4
 cambridge-17-academic-test-2,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,available,0
 cambridge-17-academic-test-2,IELTS Academic,Cambridge IELTS 17 Academic,writing,2,AI requires real answer/provider,0
 cambridge-17-academic-test-2,IELTS Academic,Cambridge IELTS 17 Academic,speaking,11,AI requires real answer/provider,0
 cambridge-17-academic-test-3,IELTS Academic,Cambridge IELTS 17 Academic,listening,40,available,4
-cambridge-17-academic-test-3,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,unavailable,0
+cambridge-17-academic-test-3,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,available,0
 cambridge-17-academic-test-3,IELTS Academic,Cambridge IELTS 17 Academic,writing,2,AI requires real answer/provider,0
 cambridge-17-academic-test-3,IELTS Academic,Cambridge IELTS 17 Academic,speaking,11,AI requires real answer/provider,0
 cambridge-17-academic-test-4,IELTS Academic,Cambridge IELTS 17 Academic,listening,40,available,4
-cambridge-17-academic-test-4,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,unavailable,0
+cambridge-17-academic-test-4,IELTS Academic,Cambridge IELTS 17 Academic,reading,40,available,0
 cambridge-17-academic-test-4,IELTS Academic,Cambridge IELTS 17 Academic,writing,2,AI requires real answer/provider,0
 cambridge-17-academic-test-4,IELTS Academic,Cambridge IELTS 17 Academic,speaking,9,AI requires real answer/provider,0
 cambridge-17-general-test-1,IELTS General Training,Cambridge IELTS 17 General Training,listening,40,available,4
@@ -428,20 +428,20 @@ cambridge-17-general-test-4,IELTS General Training,Cambridge IELTS 17 General Tr
 cambridge-17-general-test-4,IELTS General Training,Cambridge IELTS 17 General Training,reading,40,unavailable,0
 cambridge-17-general-test-4,IELTS General Training,Cambridge IELTS 17 General Training,writing,2,AI requires real answer/provider,0
 cambridge-17-general-test-4,IELTS General Training,Cambridge IELTS 17 General Training,speaking,10,AI requires real answer/provider,0
-cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,unavailable,4
-cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,unavailable,0
+cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,available,4
+cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,available,0
 cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,writing,2,AI requires real answer/provider,0
 cambridge-18-academic-test-1,IELTS Academic,Cambridge IELTS 18 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-18-academic-test-2,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,unavailable,4
+cambridge-18-academic-test-2,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,available,4
 cambridge-18-academic-test-2,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,available,0
 cambridge-18-academic-test-2,IELTS Academic,Cambridge IELTS 18 Academic,writing,2,AI requires real answer/provider,0
 cambridge-18-academic-test-2,IELTS Academic,Cambridge IELTS 18 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,unavailable,4
-cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,unavailable,0
+cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,available,4
+cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,available,0
 cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,writing,2,AI requires real answer/provider,0
 cambridge-18-academic-test-3,IELTS Academic,Cambridge IELTS 18 Academic,speaking,11,AI requires real answer/provider,0
 cambridge-18-academic-test-4,IELTS Academic,Cambridge IELTS 18 Academic,listening,40,available,4
-cambridge-18-academic-test-4,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,unavailable,0
+cambridge-18-academic-test-4,IELTS Academic,Cambridge IELTS 18 Academic,reading,40,available,0
 cambridge-18-academic-test-4,IELTS Academic,Cambridge IELTS 18 Academic,writing,2,AI requires real answer/provider,0
 cambridge-18-academic-test-4,IELTS Academic,Cambridge IELTS 18 Academic,speaking,11,AI requires real answer/provider,0
 cambridge-18-general-test-1,IELTS General Training,Cambridge IELTS 18 General Training,listening,40,unavailable,4
@@ -460,19 +460,19 @@ cambridge-18-general-test-4,IELTS General Training,Cambridge IELTS 18 General Tr
 cambridge-18-general-test-4,IELTS General Training,Cambridge IELTS 18 General Training,reading,40,unavailable,0
 cambridge-18-general-test-4,IELTS General Training,Cambridge IELTS 18 General Training,writing,2,AI requires real answer/provider,0
 cambridge-18-general-test-4,IELTS General Training,Cambridge IELTS 18 General Training,speaking,11,AI requires real answer/provider,0
-cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,unavailable,4
-cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,unavailable,0
+cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,available,4
+cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,available,0
 cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,writing,2,AI requires real answer/provider,0
 cambridge-19-academic-test-1,IELTS Academic,Cambridge IELTS 19 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,unavailable,4
-cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,unavailable,0
+cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,available,4
+cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,available,0
 cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,writing,2,AI requires real answer/provider,0
 cambridge-19-academic-test-2,IELTS Academic,Cambridge IELTS 19 Academic,speaking,10,AI requires real answer/provider,0
-cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,unavailable,4
-cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,unavailable,0
+cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,available,4
+cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,available,0
 cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,writing,2,AI requires real answer/provider,0
 cambridge-19-academic-test-3,IELTS Academic,Cambridge IELTS 19 Academic,speaking,11,AI requires real answer/provider,0
-cambridge-19-academic-test-4,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,unavailable,4
+cambridge-19-academic-test-4,IELTS Academic,Cambridge IELTS 19 Academic,listening,40,available,4
 cambridge-19-academic-test-4,IELTS Academic,Cambridge IELTS 19 Academic,reading,40,available,0
 cambridge-19-academic-test-4,IELTS Academic,Cambridge IELTS 19 Academic,writing,2,AI requires real answer/provider,0
 cambridge-19-academic-test-4,IELTS Academic,Cambridge IELTS 19 Academic,speaking,11,AI requires real answer/provider,0
