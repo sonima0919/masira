@@ -16,7 +16,7 @@ const groupsOf=s=>{const out=[];const questions=s.questions;for(let i=0;i<questi
 const groupById=id=>{for(const candidate of papers)for(const s of candidate.sections)if(['reading','listening'].includes(s.skill))for(const g of groupsOf(s))if(g.prompt?.id===id)return {...g,section:s,paper:candidate};throw new Error('Group not found '+id);};
 const mark=(id,skill,number,value)=>{const s=section(id,skill),q=question(id,skill,number);return markPractice(s,{answers:{[q.id]:value}}).details.find(item=>item.id===q.id).correct;};
 
-test('Cambridge 1–21 stays structurally valid and all 41 scored sections grade their stored keys',()=>{
+test('Cambridge 1–21 stays structurally valid and all 49 scored sections grade their stored keys',()=>{
  assert.equal(papers.length,99);
  let scored=0,questions=0;
  for(const p of papers){validateExam(p);for(const s of p.sections){if(!['reading','listening'].includes(s.skill)||s.keyStatus==='unavailable')continue;scored++;questions+=s.questions.length;
@@ -25,7 +25,7 @@ test('Cambridge 1–21 stays structurally valid and all 41 scored sections grade
   const result=markPractice(s,{answers});
   assert.equal(result.correct,s.questions.length,`Stored key self-score failed for ${p.id} ${s.skill}`);
  }}
- assert.equal(scored,41);assert.equal(questions,1638);
+ assert.equal(scored,49);assert.equal(questions,1958);
 });
 
 test('scored keys keep no OCR annotations, case duplicates or unreachable options',()=>{
@@ -168,4 +168,64 @@ test('Cambridge 1–21 prompt-text defects are repaired with source-backed conte
 test('practiceTextSegments accepts a dot leader separated from its number by a line break',()=>{
  const parts=practiceTextSegments('g','Must have own ………...\n                  (7) Larch');
  assert.deepEqual(parts.filter(part=>part.number).map(part=>part.number),[7]);
+});
+
+test('Cambridge 4 printed keys are verified against the printed key pages and activate scoring',()=>{
+ for(let t=1;t<=4;t++)for(const skill of ['listening','reading']){
+  const id='cambridge-4-academic-test-'+t,s=section(id,skill);
+  assert.equal(s.keyStatus,undefined,id+' '+skill);
+  assert.equal(s.sourceKeyReview.page,98+t*2-(skill==='listening'?1:0),id+' '+skill);
+  assert.equal(s.sourceKeyReview.printedPage,151+t*2-(skill==='listening'?1:0),id+' '+skill);
+  assert.ok(s.questions.every(q=>q.acceptedAnswers?.length),id+' '+skill);
+  assert.equal(s.questions.length,40,id+' '+skill);
+ }
+ assert.ok(!allowlist.groups.some(g=>g.examId.startsWith('cambridge-4-')),'C4 allowlist must be empty');
+ // T1 Listening Q11: both blanks required, either order, one mark
+ assert.equal(mark('cambridge-4-academic-test-1','listening',11,['coal','firewood']),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',11,['firewood','coal']),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',11,['coal','coal']),false);
+ assert.equal(question('cambridge-4-academic-test-1','listening',11).answerFieldCount,2);
+ // T1 Reading Q17/Q21: two linked blanks
+ assert.equal(mark('cambridge-4-academic-test-1','reading',17,['forward','downward']),true);
+ assert.equal(mark('cambridge-4-academic-test-1','reading',17,['downward','forward']),true);
+ assert.equal(mark('cambridge-4-academic-test-1','reading',21,['humpback','bowhead']),true);
+ // T2 Listening Q25/26 and Q39/40: choose TWO letters in either order (39/40 printed E is the official key; scanned glyph misreads as I)
+ const c4t2l=section('cambridge-4-academic-test-2','listening');
+ assert.equal(markPractice(c4t2l,{answers:{'c4-academic-t2-listening-q25':'B','c4-academic-t2-listening-q26':'C'}}).correct,2);
+ assert.equal(markPractice(c4t2l,{answers:{'c4-academic-t2-listening-q25':'B','c4-academic-t2-listening-q26':'B'}}).correct,1);
+ assert.equal(mark('cambridge-4-academic-test-2','listening',39,'D'),true);
+ assert.equal(mark('cambridge-4-academic-test-2','listening',40,'E'),true);
+ assert.equal(mark('cambridge-4-academic-test-2','listening',39,'I'),false);
+ // T3 Listening Q38/Q40: single-number choose-TWO multi questions
+ assert.equal(mark('cambridge-4-academic-test-3','listening',38,['D','F']),true);
+ assert.equal(mark('cambridge-4-academic-test-3','listening',38,['F','D']),true);
+ assert.equal(mark('cambridge-4-academic-test-3','listening',38,['D','D']),false);
+ assert.equal(mark('cambridge-4-academic-test-3','listening',40,['C','A']),true);
+ assert.equal(question('cambridge-4-academic-test-3','listening',38).type,'multi');
+ // T3 Reading Q14–17 and T4 Reading Q28–31 headings have the full printed lists
+ assert.deepEqual(question('cambridge-4-academic-test-3','reading',14).options.map(o=>o.value),['i','ii','iii','iv','v','vi']);
+ assert.deepEqual([14,15,16,17].map(n=>question('cambridge-4-academic-test-3','reading',n).acceptedAnswers[0]),['iii','i','iv','vi']);
+ assert.deepEqual(question('cambridge-4-academic-test-4','reading',28).options.map(o=>o.value),['i','ii','iii','iv','v','vi','vii','viii']);
+ assert.deepEqual([28,29,30,31].map(n=>question('cambridge-4-academic-test-4','reading',n).acceptedAnswers[0]),['iv','i','iii','v']);
+ // T4 Listening Q8/9 and Q39/40 choose-TWO; Q2/3 either order
+ const c4t4l=section('cambridge-4-academic-test-4','listening');
+ assert.equal(markPractice(c4t4l,{answers:{'c4-academic-t4-listening-q2':'students','c4-academic-t4-listening-q3':'office staff'}}).correct,2);
+ assert.equal(markPractice(c4t4l,{answers:{'c4-academic-t4-listening-q8':'music','c4-academic-t4-listening-q9':'photos'}}).correct,2);
+ assert.equal(markPractice(c4t4l,{answers:{'c4-academic-t4-listening-q39':'B','c4-academic-t4-listening-q40':'E'}}).correct,2);
+ // T4 Reading Q25/26 either order; T2 Reading Q33–35 any order
+ assert.equal(markPractice(section('cambridge-4-academic-test-4','reading'),{answers:{'c4-academic-t4-reading-q25':'historical discipline','c4-academic-t4-reading-q26':'humanistic study'}}).correct,2);
+ assert.equal(markPractice(section('cambridge-4-academic-test-2','reading'),{answers:{'c4-academic-t2-reading-q33':'F','c4-academic-t2-reading-q34':'A','c4-academic-t2-reading-q35':'C'}}).correct,3);
+ // T1 Listening Section 2 plan answers are place names from the printed key; T1 Reading 27–32 letters
+ assert.equal(mark('cambridge-4-academic-test-1','listening',14,'Woodside'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',15,'Ticket Office'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',16,'Gift Shop'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',17,'main Workshop'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',18,'Showroom'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',19,'Café'),true);
+ assert.equal(mark('cambridge-4-academic-test-1','listening',20,'cottages'),true);
+ for(const [n,letter] of [[27,'C'],[28,'C'],[29,'A'],[30,'E'],[31,'C'],[32,'A']])assert.equal(mark('cambridge-4-academic-test-1','reading',n,letter),true,'c4 t1 reading q'+n);
+ // T1 Listening chart matching questions now carry readable labels
+ for(const n of [28,29,30])assert.match(question('cambridge-4-academic-test-1','listening',n).text,/bar/i);
+ // T2 Reading Q1 is a text answer, not YNNG
+ assert.equal(question('cambridge-4-academic-test-2','reading',1).type,'text');
 });

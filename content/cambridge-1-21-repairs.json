@@ -2480,28 +2480,491 @@
    "skill": "listening",
    "groups": [
     {
-     "questionId": "c4-academic-t1-listening-q11",
      "groupId": "c4-academic-t1-listening-context-11",
-     "answerSlots": [
+     "questionId": "c4-academic-t1-listening-q11",
+     "text": "Complete the sentences below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nRIVERSIDE INDUSTRIAL VILLAGE\n\n11  Riverside Village was a good place to start an industry because it had water, raw materials and fuels such as 11 ........ and [[11.2]] .\n\n12  The metal industry was established at Riverside Village by 12 ........ who lived in the area.\n\n13  There were over 13 ........ water-powered mills in the area in the eighteenth century."
+    },
+    {
+     "groupId": "c4-academic-t1-listening-context-14",
+     "questionId": "c4-academic-t1-listening-q14",
+     "text": "Label the plan below.\n\nWrite NO MORE THAN TWO WORDS for each answer.",
+     "table": {
+      "caption": "",
+      "headers": [
+       "Location on the plan",
+       "Label"
+      ],
+      "rows": [
+       [
+        "Road outside the entrance",
+        "14 ................ Road"
+       ],
+       [
+        "Building to the left of the Entrance, next to the Toilets",
+        "The 16 ................"
+       ],
+       [
+        "Building to the right of the Entrance, opposite the Toilets",
+        "The 15 ................"
+       ],
+       [
+        "Building at the top right, above the Yard",
+        "The 17 ..............."
+       ],
+       [
+        "Building to the right of the Yard, above the Stables",
+        "The 18 ............."
+       ],
+       [
+        "Building on the left, near the River",
+        "The 19 ......."
+       ],
+       [
+        "Building on the left, below the River",
+        "The 20 ................ for the workers"
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c4-academic-t1-listening-context-28",
+     "questionId": "c4-academic-t1-listening-q28",
+     "text": "Label the chart below.\nChoose your answers from the box below and write the letters A–H next to questions 28–30.\n\nPopulation studies\nReasons for changing accommodation\n\nPossible reasons\nA  uncooperative landlord\nB  environment\nC  space\nD  noisy neighbours\nE  near city\nF  work location\nG  transport\nH  rent"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c4-academic-t1-listening-q11",
+     "acceptedAnswers": [
+      [
+       "coal",
+       "firewood"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c4-academic-t1-listening-q23",
+     "text": "Jackson:",
+     "options": [
       {
-       "number": 11,
-       "start": 131,
-       "end": 133
+       "value": "A",
+       "text": "must read"
       },
       {
-       "number": 12,
-       "start": 276,
-       "end": 278
+       "value": "B",
+       "text": "useful"
       },
       {
-       "number": 13,
-       "start": 377,
-       "end": 379
+       "value": "C",
+       "text": "limited value"
+      },
+      {
+       "value": "D",
+       "text": "read first section"
+      },
+      {
+       "value": "E",
+       "text": "read research methods"
+      },
+      {
+       "value": "F",
+       "text": "read conclusion"
+      },
+      {
+       "value": "G",
+       "text": "don’t read"
       }
+     ],
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q24",
+     "text": "Roberts:",
+     "options": [
+      {
+       "value": "A",
+       "text": "must read"
+      },
+      {
+       "value": "B",
+       "text": "useful"
+      },
+      {
+       "value": "C",
+       "text": "limited value"
+      },
+      {
+       "value": "D",
+       "text": "read first section"
+      },
+      {
+       "value": "E",
+       "text": "read research methods"
+      },
+      {
+       "value": "F",
+       "text": "read conclusion"
+      },
+      {
+       "value": "G",
+       "text": "don’t read"
+      }
+     ],
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q25",
+     "text": "Morris:",
+     "options": [
+      {
+       "value": "A",
+       "text": "must read"
+      },
+      {
+       "value": "B",
+       "text": "useful"
+      },
+      {
+       "value": "C",
+       "text": "limited value"
+      },
+      {
+       "value": "D",
+       "text": "read first section"
+      },
+      {
+       "value": "E",
+       "text": "read research methods"
+      },
+      {
+       "value": "F",
+       "text": "read conclusion"
+      },
+      {
+       "value": "G",
+       "text": "don’t read"
+      }
+     ],
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q26",
+     "text": "Cooper:",
+     "options": [
+      {
+       "value": "A",
+       "text": "must read"
+      },
+      {
+       "value": "B",
+       "text": "useful"
+      },
+      {
+       "value": "C",
+       "text": "limited value"
+      },
+      {
+       "value": "D",
+       "text": "read first section"
+      },
+      {
+       "value": "E",
+       "text": "read research methods"
+      },
+      {
+       "value": "F",
+       "text": "read conclusion"
+      },
+      {
+       "value": "G",
+       "text": "don’t read"
+      }
+     ],
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q27",
+     "text": "Forster:",
+     "options": [
+      {
+       "value": "A",
+       "text": "must read"
+      },
+      {
+       "value": "B",
+       "text": "useful"
+      },
+      {
+       "value": "C",
+       "text": "limited value"
+      },
+      {
+       "value": "D",
+       "text": "read first section"
+      },
+      {
+       "value": "E",
+       "text": "read research methods"
+      },
+      {
+       "value": "F",
+       "text": "read conclusion"
+      },
+      {
+       "value": "G",
+       "text": "don’t read"
+      }
+     ],
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q28",
+     "text": "Bar 2 – the second bar on the chart (labelled 28)",
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q29",
+     "text": "Bar 4 – the fourth bar on the chart (labelled 29)",
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q30",
+     "text": "Bar 6 – the sixth bar on the chart (labelled 30)",
+     "anchorKind": "native-text",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q1",
+     "acceptedAnswers": [
+      "shopping",
+      "variety of shopping"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q2",
+     "acceptedAnswers": [
+      "guided tours"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q3",
+     "acceptedAnswers": [
+      "more than 12",
+      "over 12"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q4",
+     "acceptedAnswers": [
+      "notice board"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q5",
+     "acceptedAnswers": [
+      "13th February",
+      "13 February"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q6",
+     "acceptedAnswers": [
+      "Tower of London"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q7",
+     "acceptedAnswers": [
+      "Bristol"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q8",
+     "acceptedAnswers": [
+      "American Museum"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q9",
+     "acceptedAnswers": [
+      "student newspaper"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q10",
+     "acceptedAnswers": [
+      "Yentob"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q12",
+     "acceptedAnswers": [
+      "local craftsmen"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q13",
+     "acceptedAnswers": [
+      "160"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q14",
+     "acceptedAnswers": [
+      "Woodside"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q15",
+     "acceptedAnswers": [
+      "Ticket Office"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q16",
+     "acceptedAnswers": [
+      "Gift Shop"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q17",
+     "acceptedAnswers": [
+      "main Workshop",
+      "Workshop"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q18",
+     "acceptedAnswers": [
+      "Showroom"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q19",
+     "acceptedAnswers": [
+      "Café",
+      "Cafe"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q20",
+     "acceptedAnswers": [
+      "cottages",
+      "cottage"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q21",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q22",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q31",
+     "acceptedAnswers": [
+      "cities",
+      "environment"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q32",
+     "acceptedAnswers": [
+      "windy"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q33",
+     "acceptedAnswers": [
+      "humid"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q34",
+     "acceptedAnswers": [
+      "shady",
+      "shaded"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q35",
+     "acceptedAnswers": [
+      "dangerous"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q36",
+     "acceptedAnswers": [
+      "leaves"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q37",
+     "acceptedAnswers": [
+      "ground"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q38",
+     "acceptedAnswers": [
+      "considerably reduce",
+      "considerably decrease",
+      "considerably filter",
+      "reduce",
+      "decrease",
+      "filter"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q39",
+     "acceptedAnswers": [
+      "low"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-listening-q40",
+     "acceptedAnswers": [
+      "space",
+      "room"
      ]
     }
    ],
-   "questions": []
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 1,
+    "printedPage": 152,
+    "sourcePage": 99
+   }
   },
   {
    "examId": "cambridge-4-academic-test-1",
@@ -2568,9 +3031,374 @@
        "end": 390
       }
      ]
+    },
+    {
+     "groupId": "c4-academic-t1-reading-context-15",
+     "questionId": "c4-academic-t1-reading-q15",
+     "text": "Complete the table below.\n\nChoose NO MORE THAN THREE WORDS from Reading Passage 2 for each answer.\n\nWrite your answers in boxes 15–21 on your answer sheet.",
+     "table": {
+      "caption": "",
+      "headers": [
+       "SENSE",
+       "SPECIES",
+       "ABILITY",
+       "COMMENTS"
+      ],
+      "rows": [
+       [
+        "Smell",
+        "toothed",
+        "no",
+        "evidence from brain structure"
+       ],
+       [
+        "",
+        "baleen",
+        "not certain",
+        "related brain structures are present"
+       ],
+       [
+        "Taste",
+        "some types",
+        "poor",
+        "nerves linked to their 15 ........ are underdeveloped"
+       ],
+       [
+        "Touch",
+        "all",
+        "yes",
+        "region around the blowhole very sensitive"
+       ],
+       [
+        "Vision",
+        "16 ........",
+        "yes",
+        "probably do not have stereoscopic vision"
+       ],
+       [
+        "",
+        "dolphins, porpoises",
+        "yes",
+        "probably have stereoscopic vision 17 ........ and [[17.2]] ........"
+       ],
+       [
+        "",
+        "18 ........",
+        "yes",
+        "probably have stereoscopic vision forward and upward"
+       ],
+       [
+        "",
+        "bottlenose dolphin",
+        "yes",
+        "exceptional in 19 ........ and good in air–water interface"
+       ],
+       [
+        "",
+        "boutu and beiji",
+        "poor",
+        "have limited vision"
+       ],
+       [
+        "",
+        "Indian susu",
+        "no",
+        "probably only sense direction and intensity of light"
+       ],
+       [
+        "Hearing",
+        "most large baleen",
+        "yes",
+        "usually use 20 ........; repertoire limited"
+       ],
+       [
+        "",
+        "21 ........ whales and [[21.2]] ........",
+        "yes",
+        "song-like"
+       ],
+       [
+        "",
+        "toothed",
+        "yes",
+        "use more of frequency spectrum; have wider repertoire"
+       ]
+      ]
+     }
     }
    ],
-   "questions": []
+   "questions": [
+    {
+     "id": "c4-academic-t1-reading-q1",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q2",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q3",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q4",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q5",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q6",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q7",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q8",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q9",
+     "acceptedAnswers": [
+      "M"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q10",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q11",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q12",
+     "acceptedAnswers": [
+      "P"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q13",
+     "acceptedAnswers": [
+      "J"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q14",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q15",
+     "acceptedAnswers": [
+      "taste buds"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q16",
+     "acceptedAnswers": [
+      "baleen",
+      "the baleen whales"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q17",
+     "acceptedAnswers": [
+      [
+       "forward",
+       "downward"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c4-academic-t1-reading-q18",
+     "acceptedAnswers": [
+      "freshwater dolphin",
+      "freshwater dolphins",
+      "the freshwater dolphin",
+      "the freshwater dolphins"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q19",
+     "acceptedAnswers": [
+      "water",
+      "the water"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q20",
+     "acceptedAnswers": [
+      "lower frequencies",
+      "the lower frequencies"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q21",
+     "acceptedAnswers": [
+      [
+       "bowhead",
+       "humpback"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c4-academic-t1-reading-q22",
+     "acceptedAnswers": [
+      "touch",
+      "sense of touch"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q23",
+     "acceptedAnswers": [
+      "freshwater dolphin",
+      "freshwater dolphins",
+      "the freshwater dolphin",
+      "the freshwater dolphins"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q24",
+     "acceptedAnswers": [
+      "airborne flying fish"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q25",
+     "acceptedAnswers": [
+      "clear water",
+      "clear waters",
+      "clear open water",
+      "clear open waters"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q26",
+     "acceptedAnswers": [
+      "acoustic sense",
+      "the acoustic sense"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q27",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q28",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q29",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q30",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q31",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q32",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q33",
+     "acceptedAnswers": [
+      "pairs"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q34",
+     "acceptedAnswers": [
+      "shapes"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q35",
+     "acceptedAnswers": [
+      "sighted"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q36",
+     "acceptedAnswers": [
+      "sighted"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q37",
+     "acceptedAnswers": [
+      "deep"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q38",
+     "acceptedAnswers": [
+      "blind"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q39",
+     "acceptedAnswers": [
+      "similar"
+     ]
+    },
+    {
+     "id": "c4-academic-t1-reading-q40",
+     "acceptedAnswers": [
+      "B"
+     ]
+    }
+   ],
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 2,
+    "printedPage": 153,
+    "sourcePage": 100
+   }
   },
   {
    "examId": "cambridge-4-academic-test-2",
@@ -2627,47 +3455,713 @@
        "end": 408
       }
      ]
+    },
+    {
+     "groupId": "c4-academic-t2-listening-context-9",
+     "questionId": "c4-academic-t2-listening-q9",
+     "text": "Complete the sentences below.\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\n9  The first place Peter and Sally will visit is the 9 ........ .\n\n10  At the Cathedral, Peter really wants to 10 ........ ."
+    },
+    {
+     "groupId": "c4-academic-t2-listening-context-25",
+     "questionId": "c4-academic-t2-listening-q25",
+     "text": "Choose TWO letters, A–E.\n\nWhich TWO disadvantages of the questionnaire form of data collection do the students discuss?\n\nA  The data is sometimes invalid.\nB  Too few people may respond.\nC  It is less likely to reveal the unexpected.\nD  It can only be used with literate populations.\nE  There is a delay between the distribution and return of questionnaires."
+    },
+    {
+     "groupId": "c4-academic-t2-listening-context-39",
+     "questionId": "c4-academic-t2-listening-q39",
+     "text": "Choose TWO letters A–F.\n\nThe oil tanker explosion was an example of a crime which\n\nA  was no-one’s fault.\nB  was not a corporate crime.\nC  was intentional.\nD  was caused by indifference.\nE  had tragic results.\nF  made a large profit for the company."
     }
    ],
-   "questions": []
+   "questions": [
+    {
+     "id": "c4-academic-t2-listening-q1",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q2",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q3",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q4",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q5",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q6",
+     "acceptedAnswers": [
+      "Cathedral"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q7",
+     "acceptedAnswers": [
+      "Markets"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q8",
+     "acceptedAnswers": [
+      "Gardens"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q9",
+     "acceptedAnswers": [
+      "Art Gallery"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q10",
+     "acceptedAnswers": [
+      "climb the tower",
+      "see the view"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q11",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q12",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q13",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q14",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q15",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q16",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q17",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q18",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q19",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q20",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q21",
+     "acceptedAnswers": [
+      "collecting data",
+      "gathering data",
+      "data collection"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q22",
+     "acceptedAnswers": [
+      "1,500",
+      "1500"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q23",
+     "acceptedAnswers": [
+      "5",
+      "five"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q24",
+     "acceptedAnswers": [
+      "3,000-4,000",
+      "3,000–4,000",
+      "3000-4000",
+      "3000–4000",
+      "3,000 to 4,000"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q25",
+     "acceptedAnswers": [
+      "B",
+      "C"
+     ],
+     "answerGroup": "c4-academic-t2-listening-key-group-25",
+     "options": [
+      {
+       "value": "A",
+       "text": "The data is sometimes invalid."
+      },
+      {
+       "value": "B",
+       "text": "Too few people may respond."
+      },
+      {
+       "value": "C",
+       "text": "It is less likely to reveal the unexpected."
+      },
+      {
+       "value": "D",
+       "text": "It can only be used with literate populations."
+      },
+      {
+       "value": "E",
+       "text": "There is a delay between the distribution and return of questionnaires."
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q26",
+     "acceptedAnswers": [
+      "B",
+      "C"
+     ],
+     "answerGroup": "c4-academic-t2-listening-key-group-25",
+     "options": [
+      {
+       "value": "A",
+       "text": "The data is sometimes invalid."
+      },
+      {
+       "value": "B",
+       "text": "Too few people may respond."
+      },
+      {
+       "value": "C",
+       "text": "It is less likely to reveal the unexpected."
+      },
+      {
+       "value": "D",
+       "text": "It can only be used with literate populations."
+      },
+      {
+       "value": "E",
+       "text": "There is a delay between the distribution and return of questionnaires."
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q27",
+     "acceptedAnswers": [
+      "Mehta"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q28",
+     "acceptedAnswers": [
+      "Survey Research"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q29",
+     "acceptedAnswers": [
+      "London University",
+      "London University Press"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q30",
+     "acceptedAnswers": [
+      "1988"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q31",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q32",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q33",
+     "acceptedAnswers": [
+      "mass media",
+      "media"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q34",
+     "acceptedAnswers": [
+      "academic circles",
+      "academies",
+      "researchers"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q35",
+     "acceptedAnswers": [
+      "specialist knowledge",
+      "specialised knowledge",
+      "specialized knowledge"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q36",
+     "acceptedAnswers": [
+      "unaware"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q37",
+     "acceptedAnswers": [
+      "individual customers",
+      "individual consumers",
+      "individuals"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q38",
+     "acceptedAnswers": [
+      "illegal profit",
+      "illegal profits"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-listening-q39",
+     "acceptedAnswers": [
+      "D",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t2-listening-key-group-39",
+     "type": "choice",
+     "previousType": "matching",
+     "text": "The oil tanker explosion was an example of a crime which",
+     "options": [
+      {
+       "value": "A",
+       "text": "was no-one’s fault."
+      },
+      {
+       "value": "B",
+       "text": "was not a corporate crime."
+      },
+      {
+       "value": "C",
+       "text": "was intentional."
+      },
+      {
+       "value": "D",
+       "text": "was caused by indifference."
+      },
+      {
+       "value": "E",
+       "text": "had tragic results."
+      },
+      {
+       "value": "F",
+       "text": "made a large profit for the company."
+      }
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t2-listening-q40",
+     "acceptedAnswers": [
+      "D",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t2-listening-key-group-39",
+     "type": "choice",
+     "previousType": "matching",
+     "text": "The oil tanker explosion was an example of a crime which",
+     "options": [
+      {
+       "value": "A",
+       "text": "was no-one’s fault."
+      },
+      {
+       "value": "B",
+       "text": "was not a corporate crime."
+      },
+      {
+       "value": "C",
+       "text": "was intentional."
+      },
+      {
+       "value": "D",
+       "text": "was caused by indifference."
+      },
+      {
+       "value": "E",
+       "text": "had tragic results."
+      },
+      {
+       "value": "F",
+       "text": "made a large profit for the company."
+      }
+     ],
+     "anchorKind": "native-text"
+    }
+   ],
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 3,
+    "printedPage": 154,
+    "sourcePage": 101
+   }
   },
   {
    "examId": "cambridge-4-academic-test-2",
    "skill": "reading",
    "groups": [
     {
-     "questionId": "c4-academic-t2-reading-q36",
      "groupId": "c4-academic-t2-reading-context-36",
+     "questionId": "c4-academic-t2-reading-q36",
+     "text": "Look at the following researchers (Questions 36–40) and the list of findings below.\nMatch each researcher with the correct finding.\nWrite the correct letter A–H in boxes 36–40 on your answer sheet.\n\n36  Robert Barton\n37  Marc Bekoff\n38  John Byers\n39  Sergio Pellis\n40  Stephen Siviy\n\nList of Findings\nA  There is a link between a specific substance in the brain and playing.\nB  Play provides input concerning physical surroundings.\nC  Varieties of play can be matched to different stages of evolutionary history.\nD  There is a tendency for mammals with smaller brains to play less.\nE  Play is not a form of fitness training for the future.\nF  Some species of larger-brained birds engage in play.\nG  A wide range of activities are combined during play.\nH  Play is a method of teaching survival techniques.",
      "answerSlots": [
       {
        "number": 36,
-       "start": 195,
-       "end": 197
+       "start": 199,
+       "end": 201
       },
       {
        "number": 37,
-       "start": 212,
-       "end": 214
+       "start": 217,
+       "end": 219
       },
       {
        "number": 38,
-       "start": 227,
-       "end": 229
+       "start": 233,
+       "end": 235
       },
       {
        "number": 39,
-       "start": 241,
-       "end": 243
+       "start": 248,
+       "end": 250
       },
       {
        "number": 40,
-       "start": 258,
-       "end": 260
+       "start": 266,
+       "end": 268
       }
+     ]
+    },
+    {
+     "groupId": "c4-academic-t2-reading-context-1",
+     "questionId": "c4-academic-t2-reading-q1",
+     "text": "Complete the summary below.\n\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\n\nWrite your answers in boxes 1–4 on your answer sheet.\n\nThere are currently approximately 6,800 languages in the world. This great variety of languages came about largely as a result of geographical 1 ........ . But in today’s world, factors such as government initiatives and 2 ........ are contributing to a huge decrease in the number of languages. One factor which may help to ensure that some endangered languages do not die out completely is people’s increasing appreciation of their 3 ........ . This has been encouraged through programmes of language classes for children and through ‘apprentice’ schemes, in which the endangered language is used as the medium of instruction to teach people a 4 ........ . Some speakers of endangered languages have even produced writing systems in order to help secure the survival of their mother tongue."
+    },
+    {
+     "groupId": "c4-academic-t2-reading-context-24",
+     "questionId": "c4-academic-t2-reading-q24",
+     "text": "Complete the vertical axis on the table below.\n\nChoose NO MORE THAN THREE WORDS from READING PASSAGE 2 for each answer.\n\nWrite your answers in boxes 24–26 on your answer sheet.\n\nMedical complaints of patients visiting therapists\n\nOther\nMusculo-skeletal\nDigestive\n24 ........\nRespiratory\nCandida\n25 ........\n26 ........\nGeneral health maintenance"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c4-academic-t2-reading-q1",
+     "type": "text",
+     "previousType": "ynng",
+     "text": "",
+     "acceptedAnswers": [
+      "isolation"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q2",
+     "acceptedAnswers": [
+      "economic globalisation",
+      "economic globalization",
+      "socio-economic pressures"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q3",
+     "acceptedAnswers": [
+      "cultural identity"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q4",
+     "acceptedAnswers": [
+      "traditional skill"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q5",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q6",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q7",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q8",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q9",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q10",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q11",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q12",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q13",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q14",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q15",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q16",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q17",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q18",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q19",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q20",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q21",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q22",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q23",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q24",
+     "acceptedAnswers": [
+      "emotional",
+      "emotional problems"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q25",
+     "acceptedAnswers": [
+      "headache",
+      "headaches"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q26",
+     "acceptedAnswers": [
+      "general ill health"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q27",
+     "acceptedAnswers": [
+      "H"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q28",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q29",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q30",
+     "acceptedAnswers": [
+      "H"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q31",
+     "acceptedAnswers": [
+      "I"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q32",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q33",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "F"
+     ],
+     "answerGroup": "c4-academic-t2-reading-key-group-33"
+    },
+    {
+     "id": "c4-academic-t2-reading-q34",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "F"
+     ],
+     "answerGroup": "c4-academic-t2-reading-key-group-33"
+    },
+    {
+     "id": "c4-academic-t2-reading-q35",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "F"
+     ],
+     "answerGroup": "c4-academic-t2-reading-key-group-33"
+    },
+    {
+     "id": "c4-academic-t2-reading-q36",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q37",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q38",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q39",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c4-academic-t2-reading-q40",
+     "acceptedAnswers": [
+      "A"
      ]
     }
    ],
-   "questions": []
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 4,
+    "printedPage": 155,
+    "sourcePage": 102
+   }
   },
   {
    "examId": "cambridge-4-academic-test-3",
@@ -2719,9 +4213,456 @@
        "end": 205
       }
      ]
+    },
+    {
+     "groupId": "c4-academic-t3-listening-context-15",
+     "questionId": "c4-academic-t3-listening-q15",
+     "text": "Complete the notes below.\n\nWrite NO MORE THAN THREE WORDS for each answer.",
+     "table": {
+      "caption": "",
+      "headers": [
+       "",
+       "Where",
+       "Type of performance",
+       "Highlights",
+       "Type of audience"
+      ],
+      "rows": [
+       [
+        "Circus Romano",
+        "",
+        "Clowns and acrobats",
+        "Music and 15 ..................",
+        "16 .................."
+       ],
+       [
+        "Circus Electrica",
+        "17 ..................",
+        "Dancers and magicians",
+        "Aerial displays",
+        "18 .................."
+       ],
+       [
+        "Mekong Water Puppets",
+        "19 ..................",
+        "Puppets",
+        "Seeing the puppeteers at the end",
+        "20 .................."
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c4-academic-t3-listening-context-33",
+     "questionId": "c4-academic-t3-listening-q33",
+     "text": "Complete the table below.\n\nWrite NO MORE THAN THREE WORDS for each answer.",
+     "table": {
+      "caption": "CHOICE OF SITE",
+      "headers": [
+       "",
+       "Site One",
+       "Site Two",
+       "Site Three"
+      ],
+      "rows": [
+       [
+        "Location",
+        "City centre near Faculty of 33 ..................",
+        "Outskirts near park",
+        "Out of town near the 34 .................."
+       ],
+       [
+        "Advantages and/or disadvantages",
+        "Problems with 35 ........ and [[35.2]] ........",
+        "Close to 36 ..................",
+        "Access to living quarters. Larger site, so more 37 .................."
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c4-academic-t3-listening-context-38",
+     "questionId": "c4-academic-t3-listening-q38",
+     "text": "Choose TWO letters A–G.\nWhich TWO facilities did the students request in the new Union building?\n\nA  a library\nB  a games room\nC  a student health centre\nD  a mini fitness centre\nE  a large swimming pool\nF  a travel agency\nG  a lecture theatre"
+    },
+    {
+     "groupId": "c4-academic-t3-listening-context-39",
+     "questionId": "c4-academic-t3-listening-q39",
+     "text": "Choose the correct letter, A, B or C.\nWhich argument was used AGAINST having a drama theatre?"
+    },
+    {
+     "groupId": "c4-academic-t3-listening-context-40",
+     "questionId": "c4-academic-t3-listening-q40",
+     "text": "Choose TWO letters, A–E.\nWhich TWO security measures have been requested?\n\nA  closed-circuit TV\nB  show Union Card on entering the building\nC  show Union Card when asked\nD  spot searches of bags\nE  permanent Security Office on site"
     }
    ],
-   "questions": []
+   "questions": [
+    {
+     "id": "c4-academic-t3-listening-q1",
+     "acceptedAnswers": [
+      "1½ years",
+      "1.5 years",
+      "1 and a half years"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q2",
+     "acceptedAnswers": [
+      "Forest",
+      "Forests"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q3",
+     "acceptedAnswers": [
+      "Academic"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q4",
+     "acceptedAnswers": [
+      "Thursday"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q5",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q6",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q7",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q8",
+     "acceptedAnswers": [
+      "deposit"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q9",
+     "acceptedAnswers": [
+      "monthly"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q10",
+     "acceptedAnswers": [
+      "telephone",
+      "phone"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q11",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q12",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q13",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q14",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q15",
+     "acceptedAnswers": [
+      "lighting",
+      "lights",
+      "light"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q16",
+     "acceptedAnswers": [
+      "adult",
+      "adults"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q17",
+     "acceptedAnswers": [
+      "Studio Theatre",
+      "the Studio Theatre",
+      "at Studio Theatre",
+      "at the Studio Theatre",
+      "Studio Theater",
+      "the Studio Theater",
+      "at Studio Theater",
+      "at the Studio Theater"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q18",
+     "acceptedAnswers": [
+      "the whole family",
+      "all the family",
+      "families"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q19",
+     "acceptedAnswers": [
+      "City Gardens",
+      "the City Gardens",
+      "city City Gardens",
+      "outdoors"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q20",
+     "acceptedAnswers": [
+      "young children",
+      "younger children",
+      "children"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q21",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q22",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q23",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q24",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q25",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q26",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q27",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q28",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q29",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q30",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q31",
+     "acceptedAnswers": [
+      "questionnaire"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q32",
+     "acceptedAnswers": [
+      "approximately 2,000",
+      "about 2,000",
+      "approximately 2000",
+      "about 2000"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q33",
+     "acceptedAnswers": [
+      "Education"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q34",
+     "acceptedAnswers": [
+      "halls of residence",
+      "living quarters"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q35",
+     "acceptedAnswers": [
+      [
+       "traffic",
+       "parking"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c4-academic-t3-listening-q36",
+     "acceptedAnswers": [
+      "lecture rooms",
+      "most lecture rooms",
+      "lecture halls",
+      "lecture theatres",
+      "lecture theaters"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q37",
+     "acceptedAnswers": [
+      "facilities",
+      "choice of facilities",
+      "room for facilities"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-listening-q38",
+     "acceptedAnswers": [
+      [
+       "D",
+       "F"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "matching",
+     "maxSelections": 2,
+     "options": [
+      {
+       "value": "A",
+       "text": "a library"
+      },
+      {
+       "value": "B",
+       "text": "a games room"
+      },
+      {
+       "value": "C",
+       "text": "a student health centre"
+      },
+      {
+       "value": "D",
+       "text": "a mini fitness centre"
+      },
+      {
+       "value": "E",
+       "text": "a large swimming pool"
+      },
+      {
+       "value": "F",
+       "text": "a travel agency"
+      },
+      {
+       "value": "G",
+       "text": "a lecture theatre"
+      }
+     ],
+     "text": "Which TWO facilities did the students request in the new Union building?"
+    },
+    {
+     "id": "c4-academic-t3-listening-q39",
+     "acceptedAnswers": [
+      "B"
+     ],
+     "type": "choice",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "It would be expensive and no students would use it."
+      },
+      {
+       "value": "B",
+       "text": "It would be a poor use of resources because only a minority would use it."
+      },
+      {
+       "value": "C",
+       "text": "It could not accommodate large productions of plays."
+      }
+     ],
+     "text": "Which argument was used AGAINST having a drama theatre?"
+    },
+    {
+     "id": "c4-academic-t3-listening-q40",
+     "acceptedAnswers": [
+      [
+       "A",
+       "C"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "text",
+     "maxSelections": 2,
+     "options": [
+      {
+       "value": "A",
+       "text": "closed-circuit TV"
+      },
+      {
+       "value": "B",
+       "text": "show Union Card on entering the building"
+      },
+      {
+       "value": "C",
+       "text": "show Union Card when asked"
+      },
+      {
+       "value": "D",
+       "text": "spot searches of bags"
+      },
+      {
+       "value": "E",
+       "text": "permanent Security Office on site"
+      }
+     ],
+     "text": "Which TWO security measures have been requested?"
+    }
+   ],
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 5,
+    "printedPage": 156,
+    "sourcePage": 103
+   }
   },
   {
    "examId": "cambridge-4-academic-test-3",
@@ -2849,150 +4790,614 @@
       }
      ],
      "source": "Cambridge 4 Test 3 question PDF p.21: replace the duplicated passage with the printed Questions 37–40 summary."
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-1",
+     "questionId": "c4-academic-t3-reading-q1",
+     "text": "Choose the correct letter, A, B, C or D.\n\nWrite your answers in boxes 1–4 on your answer sheet."
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-5",
+     "questionId": "c4-academic-t3-reading-q5",
+     "text": "Complete the table below.\n\nChoose NO MORE THAN THREE WORDS from Reading Passage 1 for each answer.\n\nWrite your answers in boxes 5–8 on your answer sheet.",
+     "table": {
+      "caption": "",
+      "headers": [
+       "Country",
+       "Organisations Involved",
+       "Type of Project",
+       "Support Provided"
+      ],
+      "rows": [
+       [
+        "5 ........ and [[5.2]] ........",
+        "• S.K.I.",
+        "courier service",
+        "• provision of 6 ........"
+       ],
+       [
+        "Dominican Republic",
+        "• S.K.I.\n• Y.W.C.A.",
+        "7 ........",
+        "• loans\n• storage facilities\n• savings plans"
+       ],
+       [
+        "Zambia",
+        "• S.K.I.\n• The Red Cross\n• Y.W.C.A.",
+        "setting up small businesses",
+        "• business training\n• 8 ........ training\n• access to credit"
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-9",
+     "questionId": "c4-academic-t3-reading-q9",
+     "text": "Do the following statements agree with the claims of the writer in Reading Passage 1?\n\nIn boxes 9–12 on your answer sheet write\n\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this"
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-13",
+     "questionId": "c4-academic-t3-reading-q13",
+     "text": "Choose the correct letter, A, B, C or D.\n\nWrite your answer in box 13 on your answer sheet."
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-14",
+     "questionId": "c4-academic-t3-reading-q14",
+     "text": "Reading Passage 2 has four sections A–D.\n\nChoose the correct heading for each section from the list of headings below.\n\nWrite the correct number i–vi in boxes 14–17 on your answer sheet.\n\nList of Headings\ni  Causes of volcanic eruption\nii  Efforts to predict volcanic eruption\niii  Volcanoes and the features of our planet\niv  Different types of volcanic eruption\nv  International relief efforts\nvi  The unpredictability of volcanic eruptions"
+    },
+    {
+     "groupId": "c4-academic-t3-reading-context-22",
+     "questionId": "c4-academic-t3-reading-q22",
+     "text": "Complete the summary below.\n\nChoose NO MORE THAN TWO WORDS from the passage for each answer.\n\nWrite your answers in boxes 22–26 on your answer sheet.\n\nVolcanic eruptions have shaped the earth’s land surface. They may also have produced the world’s atmosphere and 22 ........ . Eruptions occur when molten rocks from the earth’s mantle rise and expand. When they become liquid, they move more quickly through cracks in the surface. There are different types of eruption. Sometimes the 23 ........ moves slowly and forms outcrops of granite on the earth’s surface. When it moves more quickly it may flow out in thick horizontal sheets. Examples of this type of eruption can be found in Northern Ireland, Wales, South Africa and 24 ........ . A third type of eruption occurs when the lava emerges very quickly and 25 ........ violently. This happens because the magma moves so suddenly that 26 ........ are emitted."
     }
    ],
    "questions": [
     {
      "id": "c4-academic-t3-reading-q28",
-     "type": "matching",
-     "options": [
-      {
-       "value": "A",
-       "text": "A"
-      },
-      {
-       "value": "B",
-       "text": "B"
-      },
-      {
-       "value": "C",
-       "text": "C"
-      },
-      {
-       "value": "D",
-       "text": "D"
-      },
-      {
-       "value": "E",
-       "text": "E"
-      },
-      {
-       "value": "F",
-       "text": "F"
-      },
-      {
-       "value": "G",
-       "text": "G"
-      }
-     ],
-     "previousType": "text"
+     "acceptedAnswers": [
+      "E"
+     ]
     },
     {
      "id": "c4-academic-t3-reading-q29",
-     "type": "matching",
-     "options": [
-      {
-       "value": "A",
-       "text": "A"
-      },
-      {
-       "value": "B",
-       "text": "B"
-      },
-      {
-       "value": "C",
-       "text": "C"
-      },
-      {
-       "value": "D",
-       "text": "D"
-      },
-      {
-       "value": "E",
-       "text": "E"
-      },
-      {
-       "value": "F",
-       "text": "F"
-      },
-      {
-       "value": "G",
-       "text": "G"
-      }
-     ],
-     "previousType": "text"
+     "acceptedAnswers": [
+      "C"
+     ]
     },
     {
      "id": "c4-academic-t3-reading-q30",
-     "type": "matching",
-     "options": [
-      {
-       "value": "A",
-       "text": "A"
-      },
-      {
-       "value": "B",
-       "text": "B"
-      },
-      {
-       "value": "C",
-       "text": "C"
-      },
-      {
-       "value": "D",
-       "text": "D"
-      },
-      {
-       "value": "E",
-       "text": "E"
-      },
-      {
-       "value": "F",
-       "text": "F"
-      },
-      {
-       "value": "G",
-       "text": "G"
-      }
-     ],
-     "previousType": "text"
+     "acceptedAnswers": [
+      "D"
+     ]
     },
     {
      "id": "c4-academic-t3-reading-q31",
-     "type": "matching",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q1",
+     "acceptedAnswers": [
+      "A"
+     ],
      "options": [
       {
        "value": "A",
-       "text": "A"
+       "text": "exemplify the effects of S.K.I."
       },
       {
        "value": "B",
-       "text": "B"
+       "text": "explain why S.K.I. was set up."
       },
       {
        "value": "C",
-       "text": "C"
+       "text": "outline the problems of street children."
       },
       {
        "value": "D",
-       "text": "D"
+       "text": "highlight the benefits to society of S.K.I."
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q2",
+     "type": "choice",
+     "previousType": "text",
+     "text": "The main purpose of S.K.I. is to",
+     "options": [
+      {
+       "value": "A",
+       "text": "draw the attention of governments to the problem of street children."
       },
       {
-       "value": "E",
-       "text": "E"
+       "value": "B",
+       "text": "provide schools and social support for street children."
       },
       {
-       "value": "F",
-       "text": "F"
+       "value": "C",
+       "text": "encourage the public to give money to street children."
       },
       {
-       "value": "G",
-       "text": "G"
+       "value": "D",
+       "text": "give business training and loans to street children."
       }
      ],
-     "previousType": "text"
+     "acceptedAnswers": [
+      "D"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t3-reading-q3",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Which of the following is mentioned by the writer as a reason why children end up living on the streets?",
+     "options": [
+      {
+       "value": "A",
+       "text": "unemployment"
+      },
+      {
+       "value": "B",
+       "text": "war"
+      },
+      {
+       "value": "C",
+       "text": "poverty"
+      },
+      {
+       "value": "D",
+       "text": "crime"
+      }
+     ],
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q4",
+     "type": "choice",
+     "previousType": "text",
+     "text": "In order to become more independent, street children may",
+     "options": [
+      {
+       "value": "A",
+       "text": "reject paid employment."
+      },
+      {
+       "value": "B",
+       "text": "leave their families."
+      },
+      {
+       "value": "C",
+       "text": "set up their own businesses."
+      },
+      {
+       "value": "D",
+       "text": "employ other children."
+      }
+     ],
+     "acceptedAnswers": [
+      "C"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t3-reading-q5",
+     "acceptedAnswers": [
+      [
+       "Sudan",
+       "India"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c4-academic-t3-reading-q6",
+     "acceptedAnswers": [
+      "bicycles"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q7",
+     "acceptedAnswers": [
+      "Shoe Shine",
+      "Shoe Shine Collective"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q8",
+     "acceptedAnswers": [
+      "life skills"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q9",
+     "text": "Any street child can set up their own small business if given enough support.",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q10",
+     "type": "ynng",
+     "previousType": "text",
+     "text": "In some cases, the families of street children may need financial support from S.K.I.",
+     "options": [
+      {
+       "value": "YES",
+       "text": "YES"
+      },
+      {
+       "value": "NO",
+       "text": "NO"
+      },
+      {
+       "value": "NOT GIVEN",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q11",
+     "type": "ynng",
+     "previousType": "text",
+     "text": "Only one fixed loan should be given to each child.",
+     "options": [
+      {
+       "value": "YES",
+       "text": "YES"
+      },
+      {
+       "value": "NO",
+       "text": "NO"
+      },
+      {
+       "value": "NOT GIVEN",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q12",
+     "type": "ynng",
+     "previousType": "text",
+     "text": "The children have to pay back slightly more money than they borrowed.",
+     "options": [
+      {
+       "value": "YES",
+       "text": "YES"
+      },
+      {
+       "value": "NO",
+       "text": "NO"
+      },
+      {
+       "value": "NOT GIVEN",
+       "text": "NOT GIVEN"
+      }
+     ],
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q13",
+     "type": "choice",
+     "previousType": "text",
+     "text": "The writers conclude that money should only be lent to street children",
+     "options": [
+      {
+       "value": "A",
+       "text": "as part of a wider program of aid."
+      },
+      {
+       "value": "B",
+       "text": "for programs that are not too ambitious."
+      },
+      {
+       "value": "C",
+       "text": "when programs are supported by local businesses."
+      },
+      {
+       "value": "D",
+       "text": "if the projects planned are realistic and useful."
+      }
+     ],
+     "acceptedAnswers": [
+      "A"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t3-reading-q14",
+     "text": "Section A",
+     "options": [
+      {
+       "value": "i",
+       "text": "Causes of volcanic eruption"
+      },
+      {
+       "value": "ii",
+       "text": "Efforts to predict volcanic eruption"
+      },
+      {
+       "value": "iii",
+       "text": "Volcanoes and the features of our planet"
+      },
+      {
+       "value": "iv",
+       "text": "Different types of volcanic eruption"
+      },
+      {
+       "value": "v",
+       "text": "International relief efforts"
+      },
+      {
+       "value": "vi",
+       "text": "The unpredictability of volcanic eruptions"
+      }
+     ],
+     "acceptedAnswers": [
+      "iii"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q15",
+     "text": "Section B",
+     "options": [
+      {
+       "value": "i",
+       "text": "Causes of volcanic eruption"
+      },
+      {
+       "value": "ii",
+       "text": "Efforts to predict volcanic eruption"
+      },
+      {
+       "value": "iii",
+       "text": "Volcanoes and the features of our planet"
+      },
+      {
+       "value": "iv",
+       "text": "Different types of volcanic eruption"
+      },
+      {
+       "value": "v",
+       "text": "International relief efforts"
+      },
+      {
+       "value": "vi",
+       "text": "The unpredictability of volcanic eruptions"
+      }
+     ],
+     "acceptedAnswers": [
+      "i"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q16",
+     "text": "Section C",
+     "options": [
+      {
+       "value": "i",
+       "text": "Causes of volcanic eruption"
+      },
+      {
+       "value": "ii",
+       "text": "Efforts to predict volcanic eruption"
+      },
+      {
+       "value": "iii",
+       "text": "Volcanoes and the features of our planet"
+      },
+      {
+       "value": "iv",
+       "text": "Different types of volcanic eruption"
+      },
+      {
+       "value": "v",
+       "text": "International relief efforts"
+      },
+      {
+       "value": "vi",
+       "text": "The unpredictability of volcanic eruptions"
+      }
+     ],
+     "acceptedAnswers": [
+      "iv"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q17",
+     "text": "Section D",
+     "options": [
+      {
+       "value": "i",
+       "text": "Causes of volcanic eruption"
+      },
+      {
+       "value": "ii",
+       "text": "Efforts to predict volcanic eruption"
+      },
+      {
+       "value": "iii",
+       "text": "Volcanoes and the features of our planet"
+      },
+      {
+       "value": "iv",
+       "text": "Different types of volcanic eruption"
+      },
+      {
+       "value": "v",
+       "text": "International relief efforts"
+      },
+      {
+       "value": "vi",
+       "text": "The unpredictability of volcanic eruptions"
+      }
+     ],
+     "acceptedAnswers": [
+      "vi"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q18",
+     "acceptedAnswers": [
+      "plates",
+      "the plates",
+      "the tectonic plates"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q19",
+     "acceptedAnswers": [
+      "magma"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q20",
+     "acceptedAnswers": [
+      "ring of fire"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q21",
+     "acceptedAnswers": [
+      "600",
+      "600 years",
+      "for 600 years"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q22",
+     "acceptedAnswers": [
+      "water",
+      "the water",
+      "oceans",
+      "the oceans"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q23",
+     "acceptedAnswers": [
+      "lava",
+      "magma",
+      "molten rock"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q24",
+     "acceptedAnswers": [
+      "India",
+      "western India"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q25",
+     "acceptedAnswers": [
+      "explodes"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q26",
+     "acceptedAnswers": [
+      "gases",
+      "the gases",
+      "trapped gases"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q27",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q32",
+     "acceptedAnswers": [
+      "linguist",
+      "the linguist",
+      "linguist acts",
+      "the linguist acts",
+      "linguists",
+      "the linguists",
+      "linguists act",
+      "the linguists act"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q33",
+     "acceptedAnswers": [
+      "foreign languages"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q34",
+     "acceptedAnswers": [
+      "quality",
+      "the quality",
+      "the poor quality"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q35",
+     "acceptedAnswers": [
+      "non-verbal behaviour",
+      "non-verbal behavior",
+      "facial expression",
+      "facial expressions"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q36",
+     "acceptedAnswers": [
+      "camera",
+      "video camera",
+      "recording",
+      "video recording"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q37",
+     "acceptedAnswers": [
+      "frequency of usage",
+      "usage frequency"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q38",
+     "acceptedAnswers": [
+      "particular linguistic feature"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q39",
+     "acceptedAnswers": [
+      "size"
+     ]
+    },
+    {
+     "id": "c4-academic-t3-reading-q40",
+     "acceptedAnswers": [
+      "intuitions"
+     ]
     }
-   ]
+   ],
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 6,
+    "printedPage": 157,
+    "sourcePage": 104
+   }
   },
   {
    "examId": "cambridge-4-academic-test-4",
@@ -3033,9 +5438,626 @@
        "end": 884
       }
      ]
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-1",
+     "questionId": "c4-academic-t4-listening-q1",
+     "text": "Complete the notes below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nGOODBYE PARTY FOR JOHN\n\nExample    Date: 22nd December\n\nVenue: 1 ..................\n\nInvitations (Tony)\nWho to invite:\n- John and his wife\n- Director\n- the 2 ..................\n- all the teachers\n- all the 3 ..................\n\nDate for sending invitations: 4 ..................\n\nPresent (Lisa)\nCollect money during the 5 ..................\nSuggested amount per person: 6 $ ..................\n\nCheck prices for:\n- CD players\n- 7 ..................\n- coffee maker\n\nAsk guests to bring:\n- snacks\n- 8 ..................\n- 9 ..................\n\nAsk student representative to prepare a 10 .................."
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-16",
+     "questionId": "c4-academic-t4-listening-q16",
+     "text": "Complete the table below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+     "table": {
+      "caption": "",
+      "headers": [
+       "Length of holiday",
+       "Cost per person (including all accommodation costs)",
+       "Special offers included in price"
+      ],
+      "rows": [
+       [
+        "3 days",
+        "16 $ ..................",
+        "Pick up from the 17 .................."
+       ],
+       [
+        "7 days",
+        "$350",
+        "As above plus\n• book of 18 ..................\n• maps"
+       ],
+       [
+        "14 days",
+        "19 $ ..................",
+        "As above plus membership of a 20 .................."
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-27",
+     "questionId": "c4-academic-t4-listening-q27",
+     "text": "What problems do the speakers identify for each experiment?\nChoose your answers from the box and write the letters A–H next to questions 27–30.\n\nProblems\nA  too messy\nB  too boring\nC  too difficult\nD  too much equipment\nE  too long\nF  too easy\nG  too noisy\nH  too dangerous\n\nExperiment 1:  27 ............\nExperiment 2:  28 ............\nExperiment 3:  29 ............\nExperiment 4:  Example F\nExperiment 5:  30 ............"
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-31",
+     "questionId": "c4-academic-t4-listening-q31",
+     "text": "Complete the notes below.\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSharks in Australia\n\nLength          largest caught: 16 metres\nWeight          heaviest: 31 .................. kg\nSkeleton        cartilage\nSkin texture    rough barbs\nSwimming aide   fins and 32 ..................\nFood            gathered from the ocean 33 ..................\n                sharks locate food by using their 34 .................."
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-35",
+     "questionId": "c4-academic-t4-listening-q35",
+     "text": "Choose the correct letter, A, B or C."
+    },
+    {
+     "groupId": "c4-academic-t4-listening-context-39",
+     "questionId": "c4-academic-t4-listening-q39",
+     "text": "Choose TWO letters A–G.\n\nWhich TWO factors reduce the benefits of shark nets?\n\nA  nets wrongly positioned\nB  strong waves and currents\nC  too many fish\nD  sharks eat holes in nets\nE  moving sands\nF  nets too short\nG  holes in nets scare sharks"
     }
    ],
-   "questions": []
+   "questions": [
+    {
+     "id": "c4-academic-t4-listening-q1",
+     "acceptedAnswers": [
+      "College Dining Room"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q2",
+     "acceptedAnswers": [
+      "office staff",
+      "students"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-2"
+    },
+    {
+     "id": "c4-academic-t4-listening-q3",
+     "acceptedAnswers": [
+      "office staff",
+      "students"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-2"
+    },
+    {
+     "id": "c4-academic-t4-listening-q4",
+     "acceptedAnswers": [
+      "10th December",
+      "10 December"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q5",
+     "acceptedAnswers": [
+      "coffee break",
+      "coffee breaks"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q6",
+     "acceptedAnswers": [
+      "6"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q7",
+     "acceptedAnswers": [
+      "set of dictionaries",
+      "dictionaries",
+      "a good dictionary"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q8",
+     "acceptedAnswers": [
+      "music",
+      "some music",
+      "music tapes",
+      "some music tapes",
+      "tapes",
+      "some tapes",
+      "photos",
+      "photographs"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-8"
+    },
+    {
+     "id": "c4-academic-t4-listening-q9",
+     "acceptedAnswers": [
+      "music",
+      "some music",
+      "music tapes",
+      "some music tapes",
+      "tapes",
+      "some tapes",
+      "photos",
+      "photographs"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-8"
+    },
+    {
+     "id": "c4-academic-t4-listening-q10",
+     "acceptedAnswers": [
+      "speech"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q11",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q12",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q13",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q14",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q15",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q16",
+     "acceptedAnswers": [
+      "180"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q17",
+     "acceptedAnswers": [
+      "nearest station"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q18",
+     "acceptedAnswers": [
+      "local history"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q19",
+     "acceptedAnswers": [
+      "690"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q20",
+     "acceptedAnswers": [
+      "walking club",
+      "local walking club"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q21",
+     "acceptedAnswers": [
+      "20 balloons",
+      "twenty balloons"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q22",
+     "acceptedAnswers": [
+      "units of measurement",
+      "measurements",
+      "measurement units"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q23",
+     "acceptedAnswers": [
+      "rock salt",
+      "salt"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q24",
+     "acceptedAnswers": [
+      "crystals"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q25",
+     "acceptedAnswers": [
+      "string",
+      "piece of string"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q26",
+     "acceptedAnswers": [
+      "light",
+      "white light",
+      "ordinary light",
+      "ordinary white light"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q27",
+     "acceptedAnswers": [
+      "H"
+     ],
+     "options": [
+      {
+       "value": "A",
+       "text": "too messy"
+      },
+      {
+       "value": "B",
+       "text": "too boring"
+      },
+      {
+       "value": "C",
+       "text": "too difficult"
+      },
+      {
+       "value": "D",
+       "text": "too much equipment"
+      },
+      {
+       "value": "E",
+       "text": "too long"
+      },
+      {
+       "value": "F",
+       "text": "too easy"
+      },
+      {
+       "value": "G",
+       "text": "too noisy"
+      },
+      {
+       "value": "H",
+       "text": "too dangerous"
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q28",
+     "acceptedAnswers": [
+      "B"
+     ],
+     "options": [
+      {
+       "value": "A",
+       "text": "too messy"
+      },
+      {
+       "value": "B",
+       "text": "too boring"
+      },
+      {
+       "value": "C",
+       "text": "too difficult"
+      },
+      {
+       "value": "D",
+       "text": "too much equipment"
+      },
+      {
+       "value": "E",
+       "text": "too long"
+      },
+      {
+       "value": "F",
+       "text": "too easy"
+      },
+      {
+       "value": "G",
+       "text": "too noisy"
+      },
+      {
+       "value": "H",
+       "text": "too dangerous"
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q29",
+     "acceptedAnswers": [
+      "E"
+     ],
+     "options": [
+      {
+       "value": "A",
+       "text": "too messy"
+      },
+      {
+       "value": "B",
+       "text": "too boring"
+      },
+      {
+       "value": "C",
+       "text": "too difficult"
+      },
+      {
+       "value": "D",
+       "text": "too much equipment"
+      },
+      {
+       "value": "E",
+       "text": "too long"
+      },
+      {
+       "value": "F",
+       "text": "too easy"
+      },
+      {
+       "value": "G",
+       "text": "too noisy"
+      },
+      {
+       "value": "H",
+       "text": "too dangerous"
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q30",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "options": [
+      {
+       "value": "A",
+       "text": "too messy"
+      },
+      {
+       "value": "B",
+       "text": "too boring"
+      },
+      {
+       "value": "C",
+       "text": "too difficult"
+      },
+      {
+       "value": "D",
+       "text": "too much equipment"
+      },
+      {
+       "value": "E",
+       "text": "too long"
+      },
+      {
+       "value": "F",
+       "text": "too easy"
+      },
+      {
+       "value": "G",
+       "text": "too noisy"
+      },
+      {
+       "value": "H",
+       "text": "too dangerous"
+      }
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q31",
+     "acceptedAnswers": [
+      "795"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q32",
+     "acceptedAnswers": [
+      "tail"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q33",
+     "acceptedAnswers": [
+      "floor",
+      "bed",
+      "bottom"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q34",
+     "acceptedAnswers": [
+      "sense of smell"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-listening-q35",
+     "type": "choice",
+     "previousType": "matching",
+     "text": "Shark meshing uses nets laid",
+     "options": [
+      {
+       "value": "A",
+       "text": "along the coastline."
+      },
+      {
+       "value": "B",
+       "text": "at an angle to the beach."
+      },
+      {
+       "value": "C",
+       "text": "from the beach to the sea."
+      }
+     ],
+     "acceptedAnswers": [
+      "A"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-listening-q36",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Other places that have taken up shark meshing include",
+     "options": [
+      {
+       "value": "A",
+       "text": "South Africa."
+      },
+      {
+       "value": "B",
+       "text": "New Zealand."
+      },
+      {
+       "value": "C",
+       "text": "Tahiti."
+      }
+     ],
+     "acceptedAnswers": [
+      "A"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-listening-q37",
+     "type": "choice",
+     "previousType": "text",
+     "text": "The average number of sharks caught in nets each year is",
+     "options": [
+      {
+       "value": "A",
+       "text": "15."
+      },
+      {
+       "value": "B",
+       "text": "150."
+      },
+      {
+       "value": "C",
+       "text": "1,500."
+      }
+     ],
+     "acceptedAnswers": [
+      "B"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-listening-q38",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Most sharks are caught in",
+     "options": [
+      {
+       "value": "A",
+       "text": "spring."
+      },
+      {
+       "value": "B",
+       "text": "summer."
+      },
+      {
+       "value": "C",
+       "text": "winter."
+      }
+     ],
+     "acceptedAnswers": [
+      "B"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-listening-q39",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Which TWO factors reduce the benefits of shark nets?",
+     "options": [
+      {
+       "value": "A",
+       "text": "nets wrongly positioned"
+      },
+      {
+       "value": "B",
+       "text": "strong waves and currents"
+      },
+      {
+       "value": "C",
+       "text": "too many fish"
+      },
+      {
+       "value": "D",
+       "text": "sharks eat holes in nets"
+      },
+      {
+       "value": "E",
+       "text": "moving sands"
+      },
+      {
+       "value": "F",
+       "text": "nets too short"
+      },
+      {
+       "value": "G",
+       "text": "holes in nets scare sharks"
+      }
+     ],
+     "acceptedAnswers": [
+      "B",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-39",
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-listening-q40",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Which TWO factors reduce the benefits of shark nets?",
+     "options": [
+      {
+       "value": "A",
+       "text": "nets wrongly positioned"
+      },
+      {
+       "value": "B",
+       "text": "strong waves and currents"
+      },
+      {
+       "value": "C",
+       "text": "too many fish"
+      },
+      {
+       "value": "D",
+       "text": "sharks eat holes in nets"
+      },
+      {
+       "value": "E",
+       "text": "moving sands"
+      },
+      {
+       "value": "F",
+       "text": "nets too short"
+      },
+      {
+       "value": "G",
+       "text": "holes in nets scare sharks"
+      }
+     ],
+     "acceptedAnswers": [
+      "B",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t4-listening-key-group-39",
+     "anchorKind": "native-text"
+    }
+   ],
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 7,
+    "printedPage": 158,
+    "sourcePage": 105
+   }
   },
   {
    "examId": "cambridge-4-academic-test-4",
@@ -3068,33 +6090,493 @@
      ]
     },
     {
-     "questionId": "c4-academic-t4-reading-q28",
      "groupId": "c4-academic-t4-reading-context-28",
-     "answerSlots": [
+     "questionId": "c4-academic-t4-reading-q28",
+     "text": "Reading Passage 3 has five sections A–E.\n\nChoose the correct heading for sections A and C–E from the list of headings below.\n\nWrite the correct number i–viii in boxes 28–31 on your answer sheet.\n\nList of Headings\ni  The connection between health-care and other human rights\nii  The development of market-based health systems\niii  The role of the state in health-care\niv  A problem shared by every economically developed country\nv  The impact of recent change\nvi  The views of the medical establishment\nvii  The end of an illusion\nviii  Sustainable economic development\n\nExample: Section B – viii"
+    },
+    {
+     "groupId": "c4-academic-t4-reading-context-11",
+     "questionId": "c4-academic-t4-reading-q11",
+     "text": "Choose the correct letter, A, B, C or D.\n\nWrite your answers in boxes 11–13 on your answer sheet."
+    }
+   ],
+   "questions": [
+    {
+     "id": "c4-academic-t4-reading-q1",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q2",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q3",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q4",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q5",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q6",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q7",
+     "acceptedAnswers": [
+      "genetics"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q8",
+     "acceptedAnswers": [
+      "power"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q9",
+     "acceptedAnswers": [
+      "injuries"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q10",
+     "acceptedAnswers": [
+      "training"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q11",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Biomechanics films are proving particularly useful because they enable trainers to",
+     "options": [
       {
-       "number": 28,
-       "start": 555,
-       "end": 557
+       "value": "A",
+       "text": "highlight areas for improvement in athletes."
       },
       {
-       "number": 29,
-       "start": 590,
-       "end": 592
+       "value": "B",
+       "text": "assess the fitness levels of athletes."
       },
       {
-       "number": 30,
-       "start": 603,
-       "end": 605
+       "value": "C",
+       "text": "select top athletes."
       },
       {
-       "number": 31,
-       "start": 616,
-       "end": 618
+       "value": "D",
+       "text": "predict the success of athletes."
       }
+     ],
+     "acceptedAnswers": [
+      "A"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q12",
+     "type": "choice",
+     "previousType": "text",
+     "text": "Biomechanics specialists used theoretical models to",
+     "options": [
+      {
+       "value": "A",
+       "text": "soften the Fosbury flop."
+      },
+      {
+       "value": "B",
+       "text": "create the Fosbury flop."
+      },
+      {
+       "value": "C",
+       "text": "correct the Fosbury flop."
+      },
+      {
+       "value": "D",
+       "text": "explain the Fosbury flop."
+      }
+     ],
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q13",
+     "type": "choice",
+     "previousType": "text",
+     "text": "John S. Raglin believes our current knowledge of athletics is",
+     "options": [
+      {
+       "value": "A",
+       "text": "mistaken."
+      },
+      {
+       "value": "B",
+       "text": "basic."
+      },
+      {
+       "value": "C",
+       "text": "diverse."
+      },
+      {
+       "value": "D",
+       "text": "theoretical."
+      }
+     ],
+     "acceptedAnswers": [
+      "B"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q14",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q15",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q16",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q17",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q18",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q19",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q20",
+     "acceptedAnswers": [
+      "D",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-20"
+    },
+    {
+     "id": "c4-academic-t4-reading-q21",
+     "acceptedAnswers": [
+      "D",
+      "E"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-20"
+    },
+    {
+     "id": "c4-academic-t4-reading-q22",
+     "acceptedAnswers": [
+      "C",
+      "D"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-22"
+    },
+    {
+     "id": "c4-academic-t4-reading-q23",
+     "acceptedAnswers": [
+      "C",
+      "D"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-22"
+    },
+    {
+     "id": "c4-academic-t4-reading-q24",
+     "acceptedAnswers": [
+      "oral histories"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q25",
+     "acceptedAnswers": [
+      "humanistic study",
+      "historical discipline"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-25"
+    },
+    {
+     "id": "c4-academic-t4-reading-q26",
+     "acceptedAnswers": [
+      "humanistic study",
+      "historical discipline"
+     ],
+     "answerGroup": "c4-academic-t4-reading-key-group-25"
+    },
+    {
+     "id": "c4-academic-t4-reading-q27",
+     "acceptedAnswers": [
+      "scientist"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q28",
+     "text": "Section A",
+     "options": [
+      {
+       "value": "i",
+       "text": "The connection between health-care and other human rights"
+      },
+      {
+       "value": "ii",
+       "text": "The development of market-based health systems"
+      },
+      {
+       "value": "iii",
+       "text": "The role of the state in health-care"
+      },
+      {
+       "value": "iv",
+       "text": "A problem shared by every economically developed country"
+      },
+      {
+       "value": "v",
+       "text": "The impact of recent change"
+      },
+      {
+       "value": "vi",
+       "text": "The views of the medical establishment"
+      },
+      {
+       "value": "vii",
+       "text": "The end of an illusion"
+      },
+      {
+       "value": "viii",
+       "text": "Sustainable economic development"
+      }
+     ],
+     "acceptedAnswers": [
+      "iv"
+     ],
+     "type": "matching",
+     "previousType": "text",
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q29",
+     "type": "matching",
+     "previousType": "text",
+     "text": "Section C",
+     "options": [
+      {
+       "value": "i",
+       "text": "The connection between health-care and other human rights"
+      },
+      {
+       "value": "ii",
+       "text": "The development of market-based health systems"
+      },
+      {
+       "value": "iii",
+       "text": "The role of the state in health-care"
+      },
+      {
+       "value": "iv",
+       "text": "A problem shared by every economically developed country"
+      },
+      {
+       "value": "v",
+       "text": "The impact of recent change"
+      },
+      {
+       "value": "vi",
+       "text": "The views of the medical establishment"
+      },
+      {
+       "value": "vii",
+       "text": "The end of an illusion"
+      },
+      {
+       "value": "viii",
+       "text": "Sustainable economic development"
+      }
+     ],
+     "acceptedAnswers": [
+      "i"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q30",
+     "type": "matching",
+     "previousType": "text",
+     "text": "Section D",
+     "options": [
+      {
+       "value": "i",
+       "text": "The connection between health-care and other human rights"
+      },
+      {
+       "value": "ii",
+       "text": "The development of market-based health systems"
+      },
+      {
+       "value": "iii",
+       "text": "The role of the state in health-care"
+      },
+      {
+       "value": "iv",
+       "text": "A problem shared by every economically developed country"
+      },
+      {
+       "value": "v",
+       "text": "The impact of recent change"
+      },
+      {
+       "value": "vi",
+       "text": "The views of the medical establishment"
+      },
+      {
+       "value": "vii",
+       "text": "The end of an illusion"
+      },
+      {
+       "value": "viii",
+       "text": "Sustainable economic development"
+      }
+     ],
+     "acceptedAnswers": [
+      "iii"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q31",
+     "type": "matching",
+     "previousType": "text",
+     "text": "Section E",
+     "options": [
+      {
+       "value": "i",
+       "text": "The connection between health-care and other human rights"
+      },
+      {
+       "value": "ii",
+       "text": "The development of market-based health systems"
+      },
+      {
+       "value": "iii",
+       "text": "The role of the state in health-care"
+      },
+      {
+       "value": "iv",
+       "text": "A problem shared by every economically developed country"
+      },
+      {
+       "value": "v",
+       "text": "The impact of recent change"
+      },
+      {
+       "value": "vi",
+       "text": "The views of the medical establishment"
+      },
+      {
+       "value": "vii",
+       "text": "The end of an illusion"
+      },
+      {
+       "value": "viii",
+       "text": "Sustainable economic development"
+      }
+     ],
+     "acceptedAnswers": [
+      "v"
+     ],
+     "anchorKind": "native-text"
+    },
+    {
+     "id": "c4-academic-t4-reading-q32",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q33",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q34",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q35",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q36",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q37",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q38",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q39",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c4-academic-t4-reading-q40",
+     "acceptedAnswers": [
+      "NOT GIVEN"
      ]
     }
    ],
-   "questions": []
+   "verifiedKey": {
+    "pdf": "cambridge-04-shared-private-keys.pdf",
+    "page": 8,
+    "printedPage": 159,
+    "sourcePage": 106
+   }
   },
   {
    "examId": "cambridge-5-academic-test-1",
