@@ -16,7 +16,7 @@ const groupsOf=s=>{const out=[];const questions=s.questions;for(let i=0;i<questi
 const groupById=id=>{for(const candidate of papers)for(const s of candidate.sections)if(['reading','listening'].includes(s.skill))for(const g of groupsOf(s))if(g.prompt?.id===id)return {...g,section:s,paper:candidate};throw new Error('Group not found '+id);};
 const mark=(id,skill,number,value)=>{const s=section(id,skill),q=question(id,skill,number);return markPractice(s,{answers:{[q.id]:value}}).details.find(item=>item.id===q.id).correct;};
 
-test('Cambridge 1–21 stays structurally valid and all 49 scored sections grade their stored keys',()=>{
+test('Cambridge 1–21 stays structurally valid and all 71 scored sections grade their stored keys',()=>{
  assert.equal(papers.length,99);
  let scored=0,questions=0;
  for(const p of papers){validateExam(p);for(const s of p.sections){if(!['reading','listening'].includes(s.skill)||s.keyStatus==='unavailable')continue;scored++;questions+=s.questions.length;
@@ -25,7 +25,7 @@ test('Cambridge 1–21 stays structurally valid and all 49 scored sections grade
   const result=markPractice(s,{answers});
   assert.equal(result.correct,s.questions.length,`Stored key self-score failed for ${p.id} ${s.skill}`);
  }}
- assert.equal(scored,49);assert.equal(questions,1958);
+ assert.equal(scored,71);assert.equal(questions,2845);
 });
 
 test('scored keys keep no OCR annotations, case duplicates or unreachable options',()=>{
@@ -228,4 +228,85 @@ test('Cambridge 4 printed keys are verified against the printed key pages and ac
  for(const n of [28,29,30])assert.match(question('cambridge-4-academic-test-1','listening',n).text,/bar/i);
  // T2 Reading Q1 is a text answer, not YNNG
  assert.equal(question('cambridge-4-academic-test-2','reading',1).type,'text');
+});
+
+test('Cambridge 1–3 printed keys are verified against the printed key pages and activate scoring',()=>{
+ const verified={
+  'cambridge-1-academic-test-2|listening':[140,134],'cambridge-1-academic-test-2|reading':[141,135],
+  'cambridge-1-academic-test-3|listening':[144,138],'cambridge-1-academic-test-4|listening':[148,142],
+  'cambridge-1-general-test-a|reading':[152,146],
+  'cambridge-2-academic-test-1|listening':[71,71],'cambridge-2-academic-test-1|reading':[71,71],
+  'cambridge-2-academic-test-2|reading':[72,72],'cambridge-2-academic-test-3|listening':[73,73],
+  'cambridge-2-academic-test-3|reading':[73,73],'cambridge-2-academic-test-4|listening':[74,74],
+  'cambridge-2-academic-test-4|reading':[74,74],'cambridge-2-general-test-a|reading':[75,75],
+  'cambridge-3-academic-test-1|listening':[154,149],'cambridge-3-academic-test-1|reading':[155,150],
+  'cambridge-3-academic-test-2|listening':[156,151],'cambridge-3-academic-test-2|reading':[157,152],
+  'cambridge-3-academic-test-3|reading':[159,154],'cambridge-3-academic-test-4|listening':[160,155],
+  'cambridge-3-academic-test-4|reading':[161,156],'cambridge-3-general-test-a|reading':[162,157],
+  'cambridge-3-general-test-b|reading':[163,158]
+ };
+ for(const [key,[page,printedPage]] of Object.entries(verified)){
+  const [id,skill]=key.split('|'),s=section(id,skill);
+  assert.equal(s.keyStatus,undefined,key);
+  assert.equal(s.sourceKeyReview.page,page,key);
+  assert.equal(s.sourceKeyReview.printedPage,printedPage,key);
+  assert.ok(s.questions.every(q=>q.acceptedAnswers?.length),key);
+ }
+ assert.ok(!allowlist.groups.some(g=>/^cambridge-[123]-/.test(g.examId)),'C1–C3 allowlist must be empty');
+ // printed alternatives and accepted annotations
+ assert.equal(mark('cambridge-1-academic-test-2','listening',3,'not friendly'),true);
+ assert.equal(mark('cambridge-1-academic-test-2','listening',3,'lonely'),false);
+ assert.equal(mark('cambridge-1-academic-test-2','listening',30,'ones to ripen'),true);
+ assert.equal(mark('cambridge-1-academic-test-2','listening',40,'eat in moderation'),true);
+ assert.equal(mark('cambridge-1-academic-test-2','listening',40,'not too much'),true);
+ assert.equal(mark('cambridge-1-academic-test-2','reading',20,'hexagonal cells'),true);
+ assert.equal(mark('cambridge-1-academic-test-4','listening',20,'permission from bank'),true);
+ assert.equal(mark('cambridge-1-general-test-a','reading',30,'replaceable'),true);
+ assert.equal(mark('cambridge-1-general-test-a','reading',39,'repulped'),true);
+ assert.equal(mark('cambridge-2-academic-test-1','listening',33,'1-year diploma'),true);
+ assert.equal(mark('cambridge-2-academic-test-1','listening',12,'900'),false);
+ assert.equal(mark('cambridge-2-academic-test-1','listening',12,'nine hundred miles'),true);
+ assert.equal(mark('cambridge-2-academic-test-1','reading',20,'the wealthy members of society'),true);
+ assert.equal(mark('cambridge-2-academic-test-4','listening',10,'1 pm and 5 pm'),true);
+ assert.equal(mark('cambridge-3-academic-test-1','listening',7,'Wednesday afternoon'),true);
+ assert.equal(mark('cambridge-3-academic-test-1','listening',10,"one month's rent"),true);
+ assert.equal(mark('cambridge-3-academic-test-1','listening',10,'one month'),false);
+ assert.equal(mark('cambridge-3-academic-test-2','listening',37,'white, grey, brown'),true);
+ assert.equal(mark('cambridge-3-academic-test-2','listening',37,'brown gray white'),true);
+ assert.equal(mark('cambridge-3-academic-test-2','listening',37,'white, grey'),false);
+ assert.equal(mark('cambridge-3-academic-test-4','listening',31,'7.30pm to 5.30am'),true);
+ assert.equal(mark('cambridge-3-academic-test-4','listening',34,'25,000'),false);
+ assert.equal(mark('cambridge-3-academic-test-4','listening',34,'$25,000'),true);
+ // paired / grouped printed answers (either order; each letter usable once)
+ const c1t2l=section('cambridge-1-academic-test-2','listening');
+ assert.equal(markPractice(c1t2l,{answers:{'c1-academic-t2-listening-q31':'C','c1-academic-t2-listening-q32':'D'}}).correct,2);
+ assert.equal(markPractice(c1t2l,{answers:{'c1-academic-t2-listening-q31':'D','c1-academic-t2-listening-q32':'C'}}).correct,2);
+ assert.equal(markPractice(c1t2l,{answers:{'c1-academic-t2-listening-q31':'C','c1-academic-t2-listening-q32':'C'}}).correct,1);
+ const c2t1l=section('cambridge-2-academic-test-1','listening');
+ assert.equal(markPractice(c2t1l,{answers:{'c2-academic-t1-listening-q6':'B','c2-academic-t1-listening-q7':'D','c2-academic-t1-listening-q8':'F'}}).correct,3);
+ assert.equal(markPractice(c2t1l,{answers:{'c2-academic-t1-listening-q19':'B','c2-academic-t1-listening-q20':'D'}}).correct,2);
+ assert.equal(markPractice(c2t1l,{answers:{'c2-academic-t1-listening-q19':'D','c2-academic-t1-listening-q20':'B'}}).correct,2);
+ const c2t3l=section('cambridge-2-academic-test-3','listening');
+ assert.equal(markPractice(c2t3l,{answers:{'c2-academic-t3-listening-q5':['A','E']}}).correct,1);
+ assert.equal(markPractice(c2t3l,{answers:{'c2-academic-t3-listening-q5':['E','A']}}).correct,1);
+ assert.equal(markPractice(c2t3l,{answers:{'c2-academic-t3-listening-q5':['A']}}).correct,0);
+ assert.equal(markPractice(c2t3l,{answers:{'c2-academic-t3-listening-q26':['May','March']}}).correct,1);
+ assert.equal(markPractice(c2t3l,{answers:{'c2-academic-t3-listening-q38':'B','c2-academic-t3-listening-q39':'D','c2-academic-t3-listening-q40':'E'}}).correct,3);
+ const c2ga=section('cambridge-2-general-test-a','reading');
+ assert.equal(markPractice(c2ga,{answers:{'c2-general-tA-reading-q6':'D','c2-general-tA-reading-q7':'I'}}).correct,2);
+ assert.equal(markPractice(c2ga,{answers:{'c2-general-tA-reading-q6':'I','c2-general-tA-reading-q7':'D'}}).correct,2);
+ assert.equal(markPractice(c2ga,{answers:{'c2-general-tA-reading-q6':'D','c2-general-tA-reading-q7':'D'}}).correct,1);
+ const c3t1l=section('cambridge-3-academic-test-1','listening');
+ assert.equal(markPractice(c3t1l,{answers:{'c3-academic-t1-listening-q19':['E','B']}}).correct,1);
+ assert.equal(markPractice(c3t1l,{answers:{'c3-academic-t1-listening-q19':['B']}}).correct,0);
+ const c2t2r=section('cambridge-2-academic-test-2','reading');
+ assert.equal(markPractice(c2t2r,{answers:{'c2-academic-t2-reading-q21':'translation services','c2-academic-t2-reading-q22':'industrial training','c2-academic-t2-reading-q23':'technical glossaries','c2-academic-t2-reading-q24':'part-time language courses'}}).correct,4);
+ const c3t3r=section('cambridge-3-academic-test-3','reading');
+ assert.equal(markPractice(c3t3r,{answers:{'c3-academic-t3-reading-q35':'B','c3-academic-t3-reading-q36':'D','c3-academic-t3-reading-q37':'E'}}).correct,3);
+ // diagram/table and heading-list repairs
+ assert.equal(question('cambridge-3-academic-test-1','reading',29).options.length,10);
+ assert.equal(question('cambridge-3-academic-test-2','reading',14).options.length,9);
+ assert.equal(question('cambridge-3-general-test-b','reading',14).options.length,10);
+ assert.equal(groupById('c1-academic-t2-listening-context-40').prompt.table.rows.length,3);
+ assert.equal(groupById('c2-academic-t3-listening-context-24').prompt.table.rows[1][1],'(24) ........');
 });

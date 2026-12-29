@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T08:35:40.416Z",
+ "generatedAt": "2026-12-29T10:24:23.508Z",
  "description": "Cambridge 1-21 audit repairs: verified key fixes, prompt text repairs and validated inline answer slots.",
  "patches": [
   {
@@ -16051,6 +16051,8447 @@
       "page": 5
      },
      "source": "Cambridge 2 shared key PDF p.5: \"transmitted (NOT sent) (electronically)\"."
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-academic-test-2",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-01-shared-private-keys.pdf",
+    "page": 5,
+    "printedPage": 134,
+    "sourcePage": 140
+   },
+   "groups": [
+    {
+     "groupId": "c1-academic-t2-listening-context-31",
+     "questionId": "c1-academic-t2-listening-q31",
+     "text": "Questions 31 and 32\n\nCircle the TWO correct boxes.\n\nConsumption of Australian bananas\nA   Europe\nB   Asia\nC   New Zealand\nD   Australia\nE   Other"
+    },
+    {
+     "groupId": "c1-academic-t2-listening-context-40",
+     "questionId": "c1-academic-t2-listening-q40",
+     "text": "Questions 40–41\n\nComplete the diagram by writing NO MORE THAN THREE WORDS in the boxes provided.",
+     "table": {
+      "caption": "Food pyramid: guide to a balanced diet",
+      "headers": [
+       "Level of the food pyramid",
+       "Foods shown"
+      ],
+      "rows": [
+       [
+        "Top (Example)",
+        "Try to avoid: sugar, salt and butter"
+       ],
+       [
+        "(40) ........",
+        "milk, lean meat, fish, nuts, eggs"
+       ],
+       [
+        "(41) ........",
+        "bread, vegetables and fruit"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "c1-academic-t2-listening-q1",
+     "acceptedAnswers": [
+      "student accommodation",
+      "hostel"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q2",
+     "acceptedAnswers": [
+      "awful food"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q3",
+     "acceptedAnswers": [
+      "not friendly",
+      "kept to themselves"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q4",
+     "acceptedAnswers": [
+      "lecturers busy",
+      "lecturers too busy"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q5",
+     "acceptedAnswers": [
+      "regular meetings",
+      "meetings with lecturers",
+      "fortnightly meetings"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q6",
+     "acceptedAnswers": [
+      "family",
+      "homestay"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q7",
+     "acceptedAnswers": [
+      "lot of noise",
+      "children made noise",
+      "difficult to study"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q8",
+     "acceptedAnswers": [
+      "student house"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q9",
+     "acceptedAnswers": [
+      "Computing",
+      "Bachelor of Computing"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q10",
+     "acceptedAnswers": [
+      "reserve computer time"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q11",
+     "acceptedAnswers": [
+      "mountain"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q12",
+     "acceptedAnswers": [
+      "quality"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q13",
+     "acceptedAnswers": [
+      "$2,000"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q14",
+     "acceptedAnswers": [
+      "short rides",
+      "casual rides"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q15",
+     "acceptedAnswers": [
+      "town riding",
+      "shopping"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q16",
+     "acceptedAnswers": [
+      "serious touring"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q17",
+     "acceptedAnswers": [
+      "similar",
+      "almost the same"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q18",
+     "acceptedAnswers": [
+      "better quality",
+      "better quality components"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q19",
+     "acceptedAnswers": [
+      "buying clothes"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q20",
+     "acceptedAnswers": [
+      "frame"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q21",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q22",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q23",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q24",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q25",
+     "acceptedAnswers": [
+      "one bunch"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q26",
+     "acceptedAnswers": [
+      "15 months"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q27",
+     "acceptedAnswers": [
+      "uphill",
+      "on hillsides"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q28",
+     "acceptedAnswers": [
+      "lots of water",
+      "plenty of water"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q29",
+     "acceptedAnswers": [
+      "plastic bags"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q30",
+     "acceptedAnswers": [
+      "bananas to ripen",
+      "ones to ripen"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q31",
+     "acceptedAnswers": [
+      "C",
+      "D"
+     ],
+     "answerGroup": "c1-academic-t2-listening-key-group-31",
+     "type": "choice",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "Europe"
+      },
+      {
+       "value": "B",
+       "text": "Asia"
+      },
+      {
+       "value": "C",
+       "text": "New Zealand"
+      },
+      {
+       "value": "D",
+       "text": "Australia"
+      },
+      {
+       "value": "E",
+       "text": "Other"
+      }
+     ],
+     "text": "Consumption of Australian bananas"
+    },
+    {
+     "id": "c1-academic-t2-listening-q32",
+     "acceptedAnswers": [
+      "C",
+      "D"
+     ],
+     "answerGroup": "c1-academic-t2-listening-key-group-31",
+     "type": "choice",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "Europe"
+      },
+      {
+       "value": "B",
+       "text": "Asia"
+      },
+      {
+       "value": "C",
+       "text": "New Zealand"
+      },
+      {
+       "value": "D",
+       "text": "Australia"
+      },
+      {
+       "value": "E",
+       "text": "Other"
+      }
+     ],
+     "text": "Consumption of Australian bananas"
+    },
+    {
+     "id": "c1-academic-t2-listening-q33",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q34",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q35",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q36",
+     "acceptedAnswers": [
+      "cooking"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q37",
+     "acceptedAnswers": [
+      "daily intake",
+      "regular daily intake"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q38",
+     "acceptedAnswers": [
+      "variety",
+      "a variety"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q39",
+     "acceptedAnswers": [
+      "the dark",
+      "the fridge",
+      "a cool place",
+      "a dark place"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q40",
+     "acceptedAnswers": [
+      "eat in moderation",
+      "not too much"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-listening-q41",
+     "acceptedAnswers": [
+      "eat lots",
+      "eat most"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-academic-test-2",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-01-shared-private-keys.pdf",
+    "page": 6,
+    "printedPage": 135,
+    "sourcePage": 141
+   },
+   "groups": [
+    {
+     "groupId": "c1-academic-t2-reading-context-20",
+     "questionId": "c1-academic-t2-reading-q20",
+     "text": "Questions 20–23\n\nLabel the diagram below. Choose ONE OR TWO WORDS from the Reading Passage for each answer. Write your answers in boxes 20–23 on your answer sheet.\n\nA BEEHIVE",
+     "table": {
+      "caption": "A beehive",
+      "headers": [
+       "Part of the beehive diagram",
+       "What it shows"
+      ],
+      "rows": [
+       [
+        "(20) ........",
+        "the six-sided cells of the honeycomb (shown in the circular inset)"
+       ],
+       [
+        "(21) ........",
+        "frames of comb hanging inside the upper box"
+       ],
+       [
+        "(22) ........",
+        "the screen between the upper and lower boxes"
+       ],
+       [
+        "(23) ........",
+        "the brood chamber (the large lower box)"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "c1-academic-t2-reading-q1",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q2",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q3",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q4",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q5",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q6",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q7",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q8",
+     "acceptedAnswers": [
+      "15-20%"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q9",
+     "acceptedAnswers": [
+      "40%"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q10",
+     "acceptedAnswers": [
+      "6%"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q11",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q12",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q13",
+     "acceptedAnswers": [
+      "prepare"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q14",
+     "acceptedAnswers": [
+      "full"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q15",
+     "acceptedAnswers": [
+      "smoke"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q16",
+     "acceptedAnswers": [
+      "charge"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q17",
+     "acceptedAnswers": [
+      "machines"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q18",
+     "acceptedAnswers": [
+      "combs"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q19",
+     "acceptedAnswers": [
+      "split"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q20",
+     "acceptedAnswers": [
+      "cells",
+      "hexagonal cells",
+      "comb"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q21",
+     "acceptedAnswers": [
+      "frames",
+      "frames of comb"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q22",
+     "acceptedAnswers": [
+      "screen"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q23",
+     "acceptedAnswers": [
+      "brood chamber"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q24",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q25",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q26",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q27",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q28",
+     "acceptedAnswers": [
+      "iii"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q29",
+     "acceptedAnswers": [
+      "v"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q30",
+     "acceptedAnswers": [
+      "iv"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q31",
+     "acceptedAnswers": [
+      "vii"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q32",
+     "acceptedAnswers": [
+      "viii"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q33",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q34",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q35",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q36",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q37",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q38",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q39",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q40",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c1-academic-t2-reading-q41",
+     "acceptedAnswers": [
+      "H"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-academic-test-3",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-01-shared-private-keys.pdf",
+    "page": 9,
+    "printedPage": 138,
+    "sourcePage": 144
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c1-academic-t3-listening-q1",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q2",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q3",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q4",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q5",
+     "acceptedAnswers": [
+      "Richard Lee"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q6",
+     "acceptedAnswers": [
+      "30 Enmore Road"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q7",
+     "acceptedAnswers": [
+      "Newport"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q8",
+     "acceptedAnswers": [
+      "Architecture"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q9",
+     "acceptedAnswers": [
+      "LJX 058K"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q10",
+     "acceptedAnswers": [
+      "Ford"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q11",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q12",
+     "acceptedAnswers": [
+      "window",
+      "windscreen",
+      "front window",
+      "front windscreen",
+      "on the window",
+      "on the front window",
+      "on the windscreen",
+      "on the front windscreen"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q13",
+     "acceptedAnswers": [
+      "November 1991"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q14",
+     "acceptedAnswers": [
+      "ships",
+      "historic ships"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q15",
+     "acceptedAnswers": [
+      "green arrows"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q16",
+     "acceptedAnswers": [
+      "information desk"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q17",
+     "acceptedAnswers": [
+      "stairs to climb",
+      "lots of stairs"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q18",
+     "acceptedAnswers": [
+      "every hour"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q19",
+     "acceptedAnswers": [
+      "Captain Cook"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q20",
+     "acceptedAnswers": [
+      "the sea"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q21",
+     "acceptedAnswers": [
+      "Australian artists",
+      "painters"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q22",
+     "acceptedAnswers": [
+      "$70"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q23",
+     "acceptedAnswers": [
+      "souvenirs"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q24",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q25",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q26",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q27",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q28",
+     "acceptedAnswers": [
+      "law has changed",
+      "law changes",
+      "changes in law"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q29",
+     "acceptedAnswers": [
+      "computer programs",
+      "powerful computer programs"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q30",
+     "acceptedAnswers": [
+      "from home",
+      "from home computer"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q31",
+     "acceptedAnswers": [
+      "hotels",
+      "hotel beds",
+      "rooms"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q32",
+     "acceptedAnswers": [
+      "hire cars"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q33",
+     "acceptedAnswers": [
+      "displays",
+      "products",
+      "displays and products"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q34",
+     "acceptedAnswers": [
+      "TV cameras",
+      "hidden TV cameras"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q35",
+     "acceptedAnswers": [
+      "recorder",
+      "recording"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q36",
+     "acceptedAnswers": [
+      "“Spaceman”"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q37",
+     "acceptedAnswers": [
+      "position",
+      "shelf",
+      "spot",
+      "place"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q38",
+     "acceptedAnswers": [
+      "walk past",
+      "walk straight past",
+      "walk right past",
+      "ignore",
+      "pass"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q39",
+     "acceptedAnswers": [
+      "at eye level",
+      "near customers’ eyes"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q40",
+     "acceptedAnswers": [
+      "hotspots"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q41",
+     "acceptedAnswers": [
+      "special offers"
+     ]
+    },
+    {
+     "id": "c1-academic-t3-listening-q42",
+     "acceptedAnswers": [
+      "chocolates"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-academic-test-4",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-01-shared-private-keys.pdf",
+    "page": 13,
+    "printedPage": 142,
+    "sourcePage": 148
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c1-academic-t4-listening-q1",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q2",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q3",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q4",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q5",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q6",
+     "acceptedAnswers": [
+      "Julia Perkins"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q7",
+     "acceptedAnswers": [
+      "15 Waratah Road"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q8",
+     "acceptedAnswers": [
+      "Brisbane"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q9",
+     "acceptedAnswers": [
+      "to be advised",
+      "not connected",
+      "no phone",
+      "none"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q10",
+     "acceptedAnswers": [
+      "first year Law"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q11",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q12",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q13",
+     "acceptedAnswers": [
+      "Hope Street"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q14",
+     "acceptedAnswers": [
+      "evidence"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q15",
+     "acceptedAnswers": [
+      "passport"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q16",
+     "acceptedAnswers": [
+      "current account",
+      "student account"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q17",
+     "acceptedAnswers": [
+      "chequebook"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q18",
+     "acceptedAnswers": [
+      "withdraw",
+      "draw",
+      "draw out",
+      "take out"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q19",
+     "acceptedAnswers": [
+      "directly from",
+      "right out of"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q20",
+     "acceptedAnswers": [
+      "permission of bank",
+      "permission from bank"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q21",
+     "acceptedAnswers": [
+      "4.30 pm to 5 pm",
+      "4.30 pm or 5 pm",
+      "4.30 to 5 pm",
+      "4.30pm to 5pm",
+      "4.30-5pm",
+      "4.30-5 pm",
+      "4.30 pm–5 pm",
+      "4:30 pm to 5 pm"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q22",
+     "acceptedAnswers": [
+      "300 million"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q23",
+     "acceptedAnswers": [
+      "paper clips"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q24",
+     "acceptedAnswers": [
+      "magazine pages",
+      "pieces of paper",
+      "pages"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q25",
+     "acceptedAnswers": [
+      "three times"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q26",
+     "acceptedAnswers": [
+      "thicker"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q27",
+     "acceptedAnswers": [
+      "label"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q28",
+     "acceptedAnswers": [
+      "dome",
+      "a dome"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q29",
+     "acceptedAnswers": [
+      "flange"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q30",
+     "acceptedAnswers": [
+      "25%"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q31",
+     "acceptedAnswers": [
+      "scored opening"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q32",
+     "acceptedAnswers": [
+      "a university lecture"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q33",
+     "acceptedAnswers": [
+      "Sports Studies",
+      "Sports Studies programme"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q34",
+     "acceptedAnswers": [
+      "management"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q35",
+     "acceptedAnswers": [
+      "top athletes"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q36",
+     "acceptedAnswers": [
+      "makes winners",
+      "makes them win",
+      "makes people win"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q37",
+     "acceptedAnswers": [
+      "market forces"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q38",
+     "acceptedAnswers": [
+      "leisure activities",
+      "other leisure activities"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q39",
+     "acceptedAnswers": [
+      "entertainment",
+      "to be entertained"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q40",
+     "acceptedAnswers": [
+      "exercise science"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q41",
+     "acceptedAnswers": [
+      "fitness testing",
+      "body measurements"
+     ]
+    },
+    {
+     "id": "c1-academic-t4-listening-q42",
+     "acceptedAnswers": [
+      "cellular research",
+      "cellular change",
+      "body cells"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-academic-test-4",
+   "skill": "reading",
+   "groups": [
+    {
+     "groupId": "c1-academic-t4-reading-context-6",
+     "questionId": "c1-academic-t4-reading-q6",
+     "text": "Questions 6–8\n\nThe diagram below shows the principle of Corning’s ribbon machine. Label the diagram by selecting NO MORE THAN THREE WORDS from the Reading Passage to fill each numbered space. Write your answers in boxes 6–8 on your answer sheet.",
+     "table": {
+      "caption": "Corning’s ribbon machine",
+      "headers": [
+       "Label on the diagram",
+       "Feature shown"
+      ],
+      "rows": [
+       [
+        "(6) ........",
+        "the stream of molten glass pouring onto the machine from above"
+       ],
+       [
+        "(7) ........",
+        "the moving belt carrying the glass"
+       ],
+       [
+        "(8) ........",
+        "the lightbulb-shaped moulds below the belt"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-1-general-test-a",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-01-shared-private-keys.pdf",
+    "page": 17,
+    "printedPage": 146,
+    "sourcePage": 152
+   },
+   "groups": [
+    {
+     "groupId": "c1-general-tA-reading-context-5",
+     "questionId": "c1-general-tA-reading-q5",
+     "text": "Questions 5–8\n\nAnswer the following questions on the Moulex iron using NO MORE THAN THREE WORDS. Write your answers in boxes 5–8 on your answer sheet.\n\n5 What sort of water are you advised to use?\n6 What factor makes you decide on the quantity of steam to use?\n7 What should you do if your iron starts to drip water?\n8 What could damage your iron if you do not clean it?",
+     "answerSlots": [
+      {
+       "number": 5,
+       "start": 152,
+       "end": 153
+      },
+      {
+       "number": 6,
+       "start": 197,
+       "end": 198
+      },
+      {
+       "number": 7,
+       "start": 261,
+       "end": 262
+      },
+      {
+       "number": 8,
+       "start": 317,
+       "end": 318
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c1-general-tA-reading-q1",
+     "acceptedAnswers": [
+      "D"
+     ],
+     "text": "Picture 1: the iron giving out an extra shot of steam beneath the soleplate",
+     "options": [
+      {
+       "value": "A",
+       "text": "Filling the reservoir"
+      },
+      {
+       "value": "B",
+       "text": "Temperature and steam control"
+      },
+      {
+       "value": "C",
+       "text": "Spray button"
+      },
+      {
+       "value": "D",
+       "text": "Pressing button"
+      },
+      {
+       "value": "E",
+       "text": "Suits etc."
+      },
+      {
+       "value": "F",
+       "text": "Auto-clean"
+      }
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q2",
+     "acceptedAnswers": [
+      "A"
+     ],
+     "text": "Picture 2: filling the iron with water from a tap",
+     "options": [
+      {
+       "value": "A",
+       "text": "Filling the reservoir"
+      },
+      {
+       "value": "B",
+       "text": "Temperature and steam control"
+      },
+      {
+       "value": "C",
+       "text": "Spray button"
+      },
+      {
+       "value": "D",
+       "text": "Pressing button"
+      },
+      {
+       "value": "E",
+       "text": "Suits etc."
+      },
+      {
+       "value": "F",
+       "text": "Auto-clean"
+      }
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q3",
+     "acceptedAnswers": [
+      "C"
+     ],
+     "text": "Picture 3: a jet of water sprayed from the front of the iron",
+     "options": [
+      {
+       "value": "A",
+       "text": "Filling the reservoir"
+      },
+      {
+       "value": "B",
+       "text": "Temperature and steam control"
+      },
+      {
+       "value": "C",
+       "text": "Spray button"
+      },
+      {
+       "value": "D",
+       "text": "Pressing button"
+      },
+      {
+       "value": "E",
+       "text": "Suits etc."
+      },
+      {
+       "value": "F",
+       "text": "Auto-clean"
+      }
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q4",
+     "acceptedAnswers": [
+      "E"
+     ],
+     "text": "Picture 4: the iron held vertically next to a curtain",
+     "options": [
+      {
+       "value": "A",
+       "text": "Filling the reservoir"
+      },
+      {
+       "value": "B",
+       "text": "Temperature and steam control"
+      },
+      {
+       "value": "C",
+       "text": "Spray button"
+      },
+      {
+       "value": "D",
+       "text": "Pressing button"
+      },
+      {
+       "value": "E",
+       "text": "Suits etc."
+      },
+      {
+       "value": "F",
+       "text": "Auto-clean"
+      }
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q5",
+     "acceptedAnswers": [
+      "distilled",
+      "distilled water"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q6",
+     "acceptedAnswers": [
+      "the fabric",
+      "the type of fabric"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q7",
+     "acceptedAnswers": [
+      "turn up the temperature",
+      "turn up temperature",
+      "increase the temperature",
+      "increase temperature"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q8",
+     "acceptedAnswers": [
+      "calcium deposits",
+      "furring up"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q9",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q10",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q11",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q12",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q13",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q14",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q15",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q16",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q17",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q18",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q19",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q20",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q21",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q22",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q23",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q24",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q25",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q26",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q27",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q28",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q29",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q30",
+     "acceptedAnswers": [
+      "sustainable",
+      "replaceable"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q31",
+     "acceptedAnswers": [
+      "biodegradable"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q32",
+     "acceptedAnswers": [
+      "virgin fibre",
+      "pulp"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q33",
+     "acceptedAnswers": [
+      "governments",
+      "the government"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q34",
+     "acceptedAnswers": [
+      "advances"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q35",
+     "acceptedAnswers": [
+      "quality"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q36",
+     "acceptedAnswers": [
+      "contaminants"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q37",
+     "acceptedAnswers": [
+      "offices"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q38",
+     "acceptedAnswers": [
+      "sorted"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q39",
+     "acceptedAnswers": [
+      "pulped",
+      "repulped"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q40",
+     "acceptedAnswers": [
+      "de-ink",
+      "remove ink",
+      "make white"
+     ]
+    },
+    {
+     "id": "c1-general-tA-reading-q41",
+     "acceptedAnswers": [
+      "refined"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-1",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 1,
+    "printedPage": 71,
+    "sourcePage": 71
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c2-academic-t1-listening-q1",
+     "acceptedAnswers": [
+      "Black"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q2",
+     "acceptedAnswers": [
+      "2085"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q3",
+     "acceptedAnswers": [
+      "9456 1309"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q4",
+     "acceptedAnswers": [
+      "2020BD"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q5",
+     "acceptedAnswers": [
+      "July"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q6",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "F"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-6"
+    },
+    {
+     "id": "c2-academic-t1-listening-q7",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "F"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-6"
+    },
+    {
+     "id": "c2-academic-t1-listening-q8",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "F"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-6"
+    },
+    {
+     "id": "c2-academic-t1-listening-q9",
+     "acceptedAnswers": [
+      "$25",
+      "twenty-five dollars",
+      "twenty-five dollars refundable"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q10",
+     "acceptedAnswers": [
+      "next week",
+      "in a week",
+      "in one week",
+      "the following week"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q11",
+     "acceptedAnswers": [
+      "route book"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q12",
+     "acceptedAnswers": [
+      "900 miles",
+      "nine hundred miles"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q13",
+     "acceptedAnswers": [
+      "North Africa",
+      "N Africa"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q14",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q15",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q16",
+     "acceptedAnswers": [
+      "B",
+      "C",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t1-listening-q17",
+     "acceptedAnswers": [
+      "B",
+      "C",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t1-listening-q18",
+     "acceptedAnswers": [
+      "B",
+      "C",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t1-listening-q19",
+     "acceptedAnswers": [
+      "B",
+      "D"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-19"
+    },
+    {
+     "id": "c2-academic-t1-listening-q20",
+     "acceptedAnswers": [
+      "B",
+      "D"
+     ],
+     "answerGroup": "c2-academic-t1-listening-key-group-19"
+    },
+    {
+     "id": "c2-academic-t1-listening-q21",
+     "acceptedAnswers": [
+      "Friday",
+      "on Friday"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q22",
+     "acceptedAnswers": [
+      "Biology"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q23",
+     "acceptedAnswers": [
+      "57",
+      "fifty-seven",
+      "fifty-seven books"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q24",
+     "acceptedAnswers": [
+      "43",
+      "forty-three",
+      "forty-three books"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q25",
+     "acceptedAnswers": [
+      "Wed",
+      "Wednesday"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q26",
+     "acceptedAnswers": [
+      "record them",
+      "records them",
+      "record lectures",
+      "records lectures",
+      "she records them",
+      "she record them",
+      "she records lectures",
+      "she record lectures",
+      "she uses a tape recorder",
+      "she uses a cassette recorder",
+      "she uses a recorder",
+      "she use a tape recorder",
+      "she use a cassette recorder",
+      "she use a recorder",
+      "uses a tape recorder",
+      "uses a cassette recorder",
+      "tape recorder",
+      "cassette recorder",
+      "recording"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q27",
+     "acceptedAnswers": [
+      "skimming",
+      "he skims books",
+      "he skims a book",
+      "skims books",
+      "skim the book first",
+      "skim book first",
+      "skim reading"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q28",
+     "acceptedAnswers": [
+      "French Revolution",
+      "The French Revolution"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q29",
+     "acceptedAnswers": [
+      "Why study history",
+      "Why study history?"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q30",
+     "acceptedAnswers": [
+      "animal language",
+      "language of animals",
+      "the language of animals"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q31",
+     "acceptedAnswers": [
+      "4-month certificate",
+      "four-month certificate",
+      "4-month cert",
+      "four-month cert",
+      "4-month certificate course",
+      "four-month certificate course",
+      "4-month cert course",
+      "four-month cert course",
+      "4 month certificate",
+      "four month certificate"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q32",
+     "acceptedAnswers": [
+      "employment",
+      "current employment",
+      "job"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q33",
+     "acceptedAnswers": [
+      "1-year diploma",
+      "one-year diploma",
+      "diploma"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q34",
+     "acceptedAnswers": [
+      "none",
+      "no qualifications",
+      "no prior qualifications",
+      "no quals",
+      "no prior quals"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q35",
+     "acceptedAnswers": [
+      "6-month certificate",
+      "six-month certificate",
+      "6-month cert",
+      "six-month cert",
+      "6-month certificate course",
+      "six-month certificate course",
+      "6-month cert course",
+      "six-month cert course",
+      "6 month certificate",
+      "six month certificate"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q36",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q37",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q38",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q39",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-listening-q40",
+     "acceptedAnswers": [
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-1",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 1,
+    "printedPage": 71,
+    "sourcePage": 71
+   },
+   "groups": [
+    {
+     "groupId": "c2-academic-t1-reading-context-6",
+     "questionId": "c2-academic-t1-reading-q6",
+     "text": "Questions 6–9\n\nComplete the labels on Diagram B below.\nChoose your answers from the box below the diagram and write them in boxes 6–9 on your answer sheet.\nNB There are more words/phrases than spaces, so you will not use them all.\n\nDIAGRAM B — Cross-section of the same area at the time the article was written\n\ngranite · mud · sand · terminal building site · runways and taxiways · water · stiff clay",
+     "table": {
+      "caption": "Diagram B",
+      "headers": [
+       "Label on Diagram B",
+       "Position in the cross-section"
+      ],
+      "rows": [
+       [
+        "(6) ........",
+        "the long raised flat surface across the top (above the boulders)"
+       ],
+       [
+        "(7) ........",
+        "the shorter raised flat surface at the top right"
+       ],
+       [
+        "(8) ........",
+        "the layer of rounded rocks below the top surface"
+       ],
+       [
+        "(9) ........",
+        "the bottom layer beneath the rounded rocks"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "c2-academic-t1-reading-q1",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q2",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q3",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q4",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q5",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q6",
+     "acceptedAnswers": [
+      "runways and taxiways"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q7",
+     "acceptedAnswers": [
+      "terminal building site"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q8",
+     "acceptedAnswers": [
+      "sand"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q9",
+     "acceptedAnswers": [
+      "stiff clay"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q10",
+     "acceptedAnswers": [
+      "Lantau Island",
+      "sea walls"
+     ],
+     "answerGroup": "c2-academic-t1-reading-key-group-10"
+    },
+    {
+     "id": "c2-academic-t1-reading-q11",
+     "acceptedAnswers": [
+      "Lantau Island",
+      "sea walls"
+     ],
+     "answerGroup": "c2-academic-t1-reading-key-group-10"
+    },
+    {
+     "id": "c2-academic-t1-reading-q12",
+     "acceptedAnswers": [
+      "rainfall"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q13",
+     "acceptedAnswers": [
+      "geotextile"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q14",
+     "acceptedAnswers": [
+      "viii"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q15",
+     "acceptedAnswers": [
+      "ii"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q16",
+     "acceptedAnswers": [
+      "iv"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q17",
+     "acceptedAnswers": [
+      "ix"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q18",
+     "acceptedAnswers": [
+      "vii"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q19",
+     "acceptedAnswers": [
+      "1946"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q20",
+     "acceptedAnswers": [
+      "the wealthy members of society",
+      "wealthy members of society",
+      "the wealthy of society",
+      "wealthy of society",
+      "the wealthy members",
+      "wealthy members",
+      "the wealthy",
+      "wealthy"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q21",
+     "acceptedAnswers": [
+      "social, economic, environmental"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q22",
+     "acceptedAnswers": [
+      "1970s",
+      "the 1970s"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q23",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q24",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q25",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q26",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q27",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q28",
+     "acceptedAnswers": [
+      "CH"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q29",
+     "acceptedAnswers": [
+      "MC"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q30",
+     "acceptedAnswers": [
+      "MC"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q31",
+     "acceptedAnswers": [
+      "SH"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q32",
+     "acceptedAnswers": [
+      "SH"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q33",
+     "acceptedAnswers": [
+      "MC"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q34",
+     "acceptedAnswers": [
+      "HTK"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q35",
+     "acceptedAnswers": [
+      "SH"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q36",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q37",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q38",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q39",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t1-reading-q40",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-2",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 2,
+    "printedPage": 72,
+    "sourcePage": 72
+   },
+   "groups": [
+    {
+     "groupId": "c2-academic-t2-reading-context-6",
+     "questionId": "c2-academic-t2-reading-q6",
+     "text": "Complete the following summary of the last four paragraphs of Reading Passage 1 using ONE OR TWO words from the Reading Passage for each answer.\nWrite your answers in boxes 6-13 on your answer sheet.\nWHAT THEY DID AT SAH\nTeams of employees were selected from different hotel departments to participate in a ... (6) ... exercise.\nThe information collected was used to compare ... (7) ... processes which, in turn, led to the development of ... (8) ... that would be used to increase the hotel's capacity to improve ... (9) ... as well as quality.\nAlso, an older program known as ... (10) ... was introduced at SAH. In this program, ... (11) ... is sought from customers and staff. Wherever possible ... (12) ... suggestions are implemented within 48 hours. Other suggestions are investigated for their feasibility for a period of up to ... (13) ..."
+    },
+    {
+     "groupId": "c2-academic-t2-reading-context-21",
+     "questionId": "c2-academic-t2-reading-q21",
+     "text": "Questions 21–24\n\nLIST the four main ways in which British companies have tried to solve the problem of the language barrier since the 1960s.\nWRITE NO MORE THAN THREE WORDS for each answer.\nWrite your answers in boxes 21–24 on your answer sheet.\n\n21 ........................................................\n22 ........................................................\n23 ........................................................\n24 ........................................................"
+    }
+   ],
+   "questions": [
+    {
+     "id": "c2-academic-t2-reading-q1",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q2",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q3",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q4",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q5",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q6",
+     "acceptedAnswers": [
+      "benchmarking"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q7",
+     "acceptedAnswers": [
+      "service delivery",
+      "a range of service delivery"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q8",
+     "acceptedAnswers": [
+      "measures",
+      "performance measures"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q9",
+     "acceptedAnswers": [
+      "productivity"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q10",
+     "acceptedAnswers": [
+      "Take Charge"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q11",
+     "acceptedAnswers": [
+      "feedback"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q12",
+     "acceptedAnswers": [
+      "employee",
+      "employees'",
+      "employee's",
+      "staff"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q13",
+     "acceptedAnswers": [
+      "30 days"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q14",
+     "acceptedAnswers": [
+      "major consequences"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q15",
+     "acceptedAnswers": [
+      "surveys"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q16",
+     "acceptedAnswers": [
+      "sales literature"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q17",
+     "acceptedAnswers": [
+      "Eastern Europe",
+      "Far East",
+      "Russia",
+      "Arab world",
+      "Latin America",
+      "French-speaking Africa"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q18",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q19",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q20",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q21",
+     "acceptedAnswers": [
+      "industrial training",
+      "industrial training schemes",
+      "training",
+      "training schemes",
+      "translation services",
+      "language courses",
+      "part-time language courses",
+      "glossaries",
+      "technical glossaries"
+     ],
+     "answerGroup": "c2-academic-t2-reading-key-group-21"
+    },
+    {
+     "id": "c2-academic-t2-reading-q22",
+     "acceptedAnswers": [
+      "industrial training",
+      "industrial training schemes",
+      "training",
+      "training schemes",
+      "translation services",
+      "language courses",
+      "part-time language courses",
+      "glossaries",
+      "technical glossaries"
+     ],
+     "answerGroup": "c2-academic-t2-reading-key-group-21"
+    },
+    {
+     "id": "c2-academic-t2-reading-q23",
+     "acceptedAnswers": [
+      "industrial training",
+      "industrial training schemes",
+      "training",
+      "training schemes",
+      "translation services",
+      "language courses",
+      "part-time language courses",
+      "glossaries",
+      "technical glossaries"
+     ],
+     "answerGroup": "c2-academic-t2-reading-key-group-21"
+    },
+    {
+     "id": "c2-academic-t2-reading-q24",
+     "acceptedAnswers": [
+      "industrial training",
+      "industrial training schemes",
+      "training",
+      "training schemes",
+      "translation services",
+      "language courses",
+      "part-time language courses",
+      "glossaries",
+      "technical glossaries"
+     ],
+     "answerGroup": "c2-academic-t2-reading-key-group-21"
+    },
+    {
+     "id": "c2-academic-t2-reading-q25",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q26",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q27",
+     "acceptedAnswers": [
+      "ii"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q28",
+     "acceptedAnswers": [
+      "i"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q29",
+     "acceptedAnswers": [
+      "v"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q30",
+     "acceptedAnswers": [
+      "vi"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q31",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q32",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q33",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q34",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q35",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q36",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q37",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q38",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q39",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t2-reading-q40",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-3",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 3,
+    "printedPage": 73,
+    "sourcePage": 73
+   },
+   "groups": [
+    {
+     "groupId": "c2-academic-t3-listening-context-24",
+     "questionId": "c2-academic-t3-listening-q24",
+     "text": "Questions 24–26\n\nComplete the table below.\n\nDISSERTATION TIMETABLE",
+     "table": {
+      "caption": "DISSERTATION TIMETABLE",
+      "headers": [
+       "Date",
+       "Action"
+      ],
+      "rows": [
+       [
+        "31 January",
+        "Basic bibliography"
+       ],
+       [
+        "7 February",
+        "(24) ........"
+       ],
+       [
+        "February-March",
+        "(25) ........"
+       ],
+       [
+        "(26) ........ to ........",
+        "Write up work"
+       ],
+       [
+        "21 May",
+        "Hand in work"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "c2-academic-t3-listening-q1",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q2",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q3",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q4",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q5",
+     "acceptedAnswers": [
+      [
+       "A",
+       "E"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "choice",
+     "options": [
+      {
+       "value": "A",
+       "text": "in the early morning."
+      },
+      {
+       "value": "B",
+       "text": "around midday."
+      },
+      {
+       "value": "C",
+       "text": "in the afternoon."
+      },
+      {
+       "value": "D",
+       "text": "in the early evening."
+      },
+      {
+       "value": "E",
+       "text": "at night."
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c2-academic-t3-listening-q6",
+     "acceptedAnswers": [
+      [
+       "A",
+       "C"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "choice",
+     "options": [
+      {
+       "value": "A",
+       "text": "children's programmes."
+      },
+      {
+       "value": "B",
+       "text": "documentaries."
+      },
+      {
+       "value": "C",
+       "text": "local service programmes."
+      },
+      {
+       "value": "D",
+       "text": "travel programmes."
+      },
+      {
+       "value": "E",
+       "text": "health programmes."
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c2-academic-t3-listening-q7",
+     "acceptedAnswers": [
+      [
+       "C",
+       "E"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "choice",
+     "options": [
+      {
+       "value": "A",
+       "text": "A"
+      },
+      {
+       "value": "B",
+       "text": "B"
+      },
+      {
+       "value": "C",
+       "text": "C"
+      },
+      {
+       "value": "D",
+       "text": "D"
+      },
+      {
+       "value": "E",
+       "text": "E"
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c2-academic-t3-listening-q8",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q9",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q10",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q11",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-11"
+    },
+    {
+     "id": "c2-academic-t3-listening-q12",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-11"
+    },
+    {
+     "id": "c2-academic-t3-listening-q13",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-11"
+    },
+    {
+     "id": "c2-academic-t3-listening-q14",
+     "acceptedAnswers": [
+      "A",
+      "C",
+      "E",
+      "G"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-11"
+    },
+    {
+     "id": "c2-academic-t3-listening-q15",
+     "acceptedAnswers": [
+      "B",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-15"
+    },
+    {
+     "id": "c2-academic-t3-listening-q16",
+     "acceptedAnswers": [
+      "B",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-15"
+    },
+    {
+     "id": "c2-academic-t3-listening-q17",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q18",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q19",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q20",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q21",
+     "acceptedAnswers": [
+      "21 May",
+      "21st May",
+      "May 21",
+      "May 21st"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q22",
+     "acceptedAnswers": [
+      "18,000-20,000",
+      "18-20,000",
+      "18,000 to 20,000",
+      "18 to 20,000",
+      "18000-20000",
+      "18000 to 20000",
+      "eighteen thousand to twenty thousand",
+      "eighteen to twenty thousand"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q23",
+     "acceptedAnswers": [
+      "research methods"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q24",
+     "acceptedAnswers": [
+      "plan",
+      "draft plan"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q25",
+     "acceptedAnswers": [
+      "research",
+      "do research",
+      "carry out research",
+      "conduct research"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q26",
+     "acceptedAnswers": [
+      [
+       "March",
+       "May"
+      ]
+     ],
+     "answerFieldCount": 2,
+     "answerOrder": "any"
+    },
+    {
+     "id": "c2-academic-t3-listening-q27",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q28",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q29",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q30",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q31",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q32",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q33",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q34",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q35",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q36",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q37",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-listening-q38",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-38"
+    },
+    {
+     "id": "c2-academic-t3-listening-q39",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-38"
+    },
+    {
+     "id": "c2-academic-t3-listening-q40",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c2-academic-t3-listening-key-group-38"
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-3",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 3,
+    "printedPage": 73,
+    "sourcePage": 73
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c2-academic-t3-reading-q1",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q2",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q3",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q4",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q5",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q6",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q7",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q8",
+     "acceptedAnswers": [
+      "businesses",
+      "local businesses"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q9",
+     "acceptedAnswers": [
+      "schedule",
+      "work schedule",
+      "working schedule",
+      "rostering",
+      "roster",
+      "rosters"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q10",
+     "acceptedAnswers": [
+      "excessive"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q11",
+     "acceptedAnswers": [
+      "voluntary absence",
+      "absenteeism"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q12",
+     "acceptedAnswers": [
+      "twenty",
+      "20"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q13",
+     "acceptedAnswers": [
+      "communication"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q14",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q15",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q16",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q17",
+     "acceptedAnswers": [
+      "H"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q18",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q19",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q20",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q21",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q22",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q23",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q24",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q25",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q26",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q27",
+     "acceptedAnswers": [
+      "iv"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q28",
+     "acceptedAnswers": [
+      "vii"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q29",
+     "acceptedAnswers": [
+      "viii"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q30",
+     "acceptedAnswers": [
+      "iii"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q31",
+     "acceptedAnswers": [
+      "ii"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q32",
+     "acceptedAnswers": [
+      "i"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q33",
+     "acceptedAnswers": [
+      "x"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q34",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q35",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q36",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q37",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q38",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q39",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t3-reading-q40",
+     "acceptedAnswers": [
+      "E"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-4",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 4,
+    "printedPage": 74,
+    "sourcePage": 74
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c2-academic-t4-listening-q1",
+     "acceptedAnswers": [
+      "16 Rose Lane"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q2",
+     "acceptedAnswers": [
+      "27 June",
+      "27th June"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q3",
+     "acceptedAnswers": [
+      "door broken",
+      "broken door"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q4",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q5",
+     "acceptedAnswers": [
+      "no locks",
+      "no locks on them",
+      "need locks"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q6",
+     "acceptedAnswers": [
+      "bathroom light"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q7",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q8",
+     "acceptedAnswers": [
+      "kitchen curtains"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q9",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q10",
+     "acceptedAnswers": [
+      "1 pm and 5 pm",
+      "1 pm to 5 pm",
+      "1 and 5 pm",
+      "1-5 pm",
+      "1pm and 5pm",
+      "1pm to 5pm",
+      "1 pm–5 pm",
+      "1 pm – 5 pm"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q11",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q12",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q13",
+     "acceptedAnswers": [
+      "waterfall",
+      "waterfalls",
+      "water fall",
+      "water falls",
+      "water-fall",
+      "water-falls"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q14",
+     "acceptedAnswers": [
+      "eleven",
+      "11.00",
+      "11",
+      "11 am"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q15",
+     "acceptedAnswers": [
+      "Spotlight",
+      "Spotlight tour"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q16",
+     "acceptedAnswers": [
+      "walking boots",
+      "socks",
+      "long trousers"
+     ],
+     "answerGroup": "c2-academic-t4-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t4-listening-q17",
+     "acceptedAnswers": [
+      "walking boots",
+      "socks",
+      "long trousers"
+     ],
+     "answerGroup": "c2-academic-t4-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t4-listening-q18",
+     "acceptedAnswers": [
+      "walking boots",
+      "socks",
+      "long trousers"
+     ],
+     "answerGroup": "c2-academic-t4-listening-key-group-16"
+    },
+    {
+     "id": "c2-academic-t4-listening-q19",
+     "acceptedAnswers": [
+      "venomous snakes",
+      "poisonous snakes",
+      "snakes",
+      "certain plants",
+      "plants"
+     ],
+     "answerGroup": "c2-academic-t4-listening-key-group-19"
+    },
+    {
+     "id": "c2-academic-t4-listening-q20",
+     "acceptedAnswers": [
+      "venomous snakes",
+      "poisonous snakes",
+      "snakes",
+      "certain plants",
+      "plants"
+     ],
+     "answerGroup": "c2-academic-t4-listening-key-group-19"
+    },
+    {
+     "id": "c2-academic-t4-listening-q21",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q22",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q23",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q24",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q25",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q26",
+     "acceptedAnswers": [
+      "check your work",
+      "check over your work",
+      "check work",
+      "check over work",
+      "check your errors",
+      "check errors",
+      "revise work",
+      "revise"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q27",
+     "acceptedAnswers": [
+      "record"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q28",
+     "acceptedAnswers": [
+      "friend",
+      "a friend",
+      "freind"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q29",
+     "acceptedAnswers": [
+      "general interest"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q30",
+     "acceptedAnswers": [
+      "dictionary"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q31",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q32",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q33",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q34",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q35",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q36",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q37",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q38",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q39",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-listening-q40",
+     "acceptedAnswers": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-academic-test-4",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 4,
+    "printedPage": 74,
+    "sourcePage": 74
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c2-academic-t4-reading-q1",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q2",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q3",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q4",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q5",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q6",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q7",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q8",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q9",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q10",
+     "acceptedAnswers": [
+      "honesty and openness"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q11",
+     "acceptedAnswers": [
+      "consumers"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q12",
+     "acceptedAnswers": [
+      "armchair ethicals"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q13",
+     "acceptedAnswers": [
+      "social record"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q14",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q15",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q16",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q17",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q18",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q19",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q20",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q21",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q22",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q23",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q24",
+     "acceptedAnswers": [
+      "J"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q25",
+     "acceptedAnswers": [
+      "I"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q26",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q27",
+     "acceptedAnswers": [
+      "Apollo programme",
+      "Apollo space programme"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q28",
+     "acceptedAnswers": [
+      "next century",
+      "early next century"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q29",
+     "acceptedAnswers": [
+      "7,000"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q30",
+     "acceptedAnswers": [
+      "disease"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q31",
+     "acceptedAnswers": [
+      "muscular dystrophy"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q32",
+     "acceptedAnswers": [
+      "cystic fibrosis"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q33",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q34",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q35",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q36",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q37",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q38",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q39",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c2-academic-t4-reading-q40",
+     "acceptedAnswers": [
+      "A"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-2-general-test-a",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-02-shared-private-keys.pdf",
+    "page": 5,
+    "printedPage": 75,
+    "sourcePage": 75
+   },
+   "groups": [
+    {
+     "groupId": "c2-general-tA-reading-context-6",
+     "questionId": "c2-general-tA-reading-q6",
+     "text": "Questions 6 and 7\n\nLook at the patient information leaflet on the following page.\nMatch each of the following sentences with TWO possible endings A–M from the box below.\nWrite the appropriate letters A–M in boxes 6–13 on your answer sheet.\n\nQuestions 6 and 7\nBorodine tablets might be used to treat...\n\nPossible Endings\nA   children under 12 years of age.\nB   a headache.\nC   an uncomfortable feeling in your stomach.\nD   symptoms similar to a cold.\nE   a change in your skin colour.\nF   anything treated by a prescription medicine.\nG   a kidney complaint.\nH   a whitening of the eyes.\nI   sore or broken skin.\nJ   a fungal infection.\nK   a feeling of sadness.\nL   shortness of breath.\nM   a woman expecting a child."
+    },
+    {
+     "groupId": "c2-general-tA-reading-context-8",
+     "questionId": "c2-general-tA-reading-q8",
+     "text": "Questions 8 and 9\n\nMatch the following sentence with TWO possible endings A–M from the box below.\nWrite the appropriate letters A–M in boxes 6–13 on your answer sheet.\n\nQuestions 8 and 9\nYou must ask your doctor before taking Borodine tablets if you are already being treated for...\n\nPossible Endings\nA   children under 12 years of age.\nB   a headache.\nC   an uncomfortable feeling in your stomach.\nD   symptoms similar to a cold.\nE   a change in your skin colour.\nF   anything treated by a prescription medicine.\nG   a kidney complaint.\nH   a whitening of the eyes.\nI   sore or broken skin.\nJ   a fungal infection.\nK   a feeling of sadness.\nL   shortness of breath.\nM   a woman expecting a child."
+    },
+    {
+     "groupId": "c2-general-tA-reading-context-10",
+     "questionId": "c2-general-tA-reading-q10",
+     "text": "Questions 10 and 11\n\nMatch the following sentence with TWO possible endings A–M from the box below.\nWrite the appropriate letters A–M in boxes 6–13 on your answer sheet.\n\nQuestions 10 and 11\nYou do not need to consult your doctor immediately if Borodine tablets give you...\n\nPossible Endings\nA   children under 12 years of age.\nB   a headache.\nC   an uncomfortable feeling in your stomach.\nD   symptoms similar to a cold.\nE   a change in your skin colour.\nF   anything treated by a prescription medicine.\nG   a kidney complaint.\nH   a whitening of the eyes.\nI   sore or broken skin.\nJ   a fungal infection.\nK   a feeling of sadness.\nL   shortness of breath.\nM   a woman expecting a child."
+    },
+    {
+     "groupId": "c2-general-tA-reading-context-12",
+     "questionId": "c2-general-tA-reading-q12",
+     "text": "Questions 12 and 13\n\nMatch the following sentence with TWO possible endings A–M from the box below.\nWrite the appropriate letters A–M in boxes 6–13 on your answer sheet.\n\nQuestions 12 and 13\nYou must consult your doctor at once if you find Borodine tablets cause ...\n\nPossible Endings\nA   children under 12 years of age.\nB   a headache.\nC   an uncomfortable feeling in your stomach.\nD   symptoms similar to a cold.\nE   a change in your skin colour.\nF   anything treated by a prescription medicine.\nG   a kidney complaint.\nH   a whitening of the eyes.\nI   sore or broken skin.\nJ   a fungal infection.\nK   a feeling of sadness.\nL   shortness of breath.\nM   a woman expecting a child."
+    }
+   ],
+   "questions": [
+    {
+     "id": "c2-general-tA-reading-q1",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q2",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q3",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q4",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q5",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q6",
+     "acceptedAnswers": [
+      "D",
+      "I"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-6",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "Borodine tablets might be used to treat..."
+    },
+    {
+     "id": "c2-general-tA-reading-q7",
+     "acceptedAnswers": [
+      "D",
+      "I"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-6",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "Borodine tablets might be used to treat..."
+    },
+    {
+     "id": "c2-general-tA-reading-q8",
+     "acceptedAnswers": [
+      "G",
+      "J"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-8",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You must ask your doctor before taking Borodine tablets if you are already being treated for..."
+    },
+    {
+     "id": "c2-general-tA-reading-q9",
+     "acceptedAnswers": [
+      "G",
+      "J"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-8",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You must ask your doctor before taking Borodine tablets if you are already being treated for..."
+    },
+    {
+     "id": "c2-general-tA-reading-q10",
+     "acceptedAnswers": [
+      "B",
+      "C"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-10",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You do not need to consult your doctor immediately if Borodine tablets give you..."
+    },
+    {
+     "id": "c2-general-tA-reading-q11",
+     "acceptedAnswers": [
+      "B",
+      "C"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-10",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You do not need to consult your doctor immediately if Borodine tablets give you..."
+    },
+    {
+     "id": "c2-general-tA-reading-q12",
+     "acceptedAnswers": [
+      "E",
+      "K"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-12",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You must consult your doctor at once if you find Borodine tablets cause ..."
+    },
+    {
+     "id": "c2-general-tA-reading-q13",
+     "acceptedAnswers": [
+      "E",
+      "K"
+     ],
+     "answerGroup": "c2-general-tA-reading-key-group-12",
+     "type": "matching",
+     "previousType": "text",
+     "options": [
+      {
+       "value": "A",
+       "text": "children under 12 years of age."
+      },
+      {
+       "value": "B",
+       "text": "a headache."
+      },
+      {
+       "value": "C",
+       "text": "an uncomfortable feeling in your stomach."
+      },
+      {
+       "value": "D",
+       "text": "symptoms similar to a cold."
+      },
+      {
+       "value": "E",
+       "text": "a change in your skin colour."
+      },
+      {
+       "value": "F",
+       "text": "anything treated by a prescription medicine."
+      },
+      {
+       "value": "G",
+       "text": "a kidney complaint."
+      },
+      {
+       "value": "H",
+       "text": "a whitening of the eyes."
+      },
+      {
+       "value": "I",
+       "text": "sore or broken skin."
+      },
+      {
+       "value": "J",
+       "text": "a fungal infection."
+      },
+      {
+       "value": "K",
+       "text": "a feeling of sadness."
+      },
+      {
+       "value": "L",
+       "text": "shortness of breath."
+      },
+      {
+       "value": "M",
+       "text": "a woman expecting a child."
+      }
+     ],
+     "text": "You must consult your doctor at once if you find Borodine tablets cause ..."
+    },
+    {
+     "id": "c2-general-tA-reading-q14",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q15",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q16",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q17",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q18",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q19",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q20",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q21",
+     "acceptedAnswers": [
+      "vi"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q22",
+     "acceptedAnswers": [
+      "viii"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q23",
+     "acceptedAnswers": [
+      "x"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q24",
+     "acceptedAnswers": [
+      "ii"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q25",
+     "acceptedAnswers": [
+      "v"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q26",
+     "acceptedAnswers": [
+      "vii"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q27",
+     "acceptedAnswers": [
+      "1772"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q28",
+     "acceptedAnswers": [
+      "1781"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q29",
+     "acceptedAnswers": [
+      "1787"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q30",
+     "acceptedAnswers": [
+      "1977"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q31",
+     "acceptedAnswers": [
+      "1986"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q32",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q33",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q34",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q35",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q36",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q37",
+     "acceptedAnswers": [
+      "georgium sidus"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q38",
+     "acceptedAnswers": [
+      "Herschel"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q39",
+     "acceptedAnswers": [
+      "James L. Elliot"
+     ]
+    },
+    {
+     "id": "c2-general-tA-reading-q40",
+     "acceptedAnswers": [
+      "Miranda"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-1",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 1,
+    "printedPage": 149,
+    "sourcePage": 154
+   },
+   "groups": [
+    {
+     "groupId": "c3-academic-t1-listening-context-13",
+     "questionId": "c3-academic-t1-listening-q13",
+     "text": "Questions 13–17\n\nComplete the table below.\n\nWrite NO MORE THAN THREE WORDS OR A NUMBER for each answer.",
+     "table": {
+      "caption": "Health Centres",
+      "headers": [
+       "Name of Health Centre",
+       "Number of doctors",
+       "Other information",
+       "Information about doctors"
+      ],
+      "rows": [
+       [
+        "Dean End",
+        "(13) ........",
+        "Appointment system (15) ........ than South Hay",
+        "Dr Jones is good with (16) ........ patients.\nDr Shaw is good with small children."
+       ],
+       [
+        "South Hay",
+        "(14) ........",
+        "Building less modern than Dean End",
+        "Dr Williams helps people with (17) ........"
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c3-academic-t1-listening-context-18",
+     "questionId": "c3-academic-t1-listening-q18",
+     "text": "Questions 18–20\n\nQuestion 18\n\nWrite NO MORE THAN TWO WORDS OR A NUMBER.\n\nDoctors start seeing patients at the Health Centre from (18) ........ o’clock.",
+     "answerSlots": [
+      {
+       "number": 18,
+       "start": 129,
+       "end": 133
+      }
+     ]
+    },
+    {
+     "groupId": "c3-academic-t1-listening-context-20",
+     "questionId": "c3-academic-t1-listening-q20",
+     "text": "Questions 18–20\n\nQuestion 20\n\nWrite NO MORE THAN TWO WORDS OR A NUMBER.\n\nThe charge for one item of medication is about £ (20) ........",
+     "answerSlots": [
+      {
+       "number": 20,
+       "start": 122,
+       "end": 126
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c3-academic-t1-listening-q1",
+     "acceptedAnswers": [
+      "city centre",
+      "the city centre",
+      "city centre itself",
+      "the city centre itself",
+      "city center",
+      "the city center",
+      "city center itself",
+      "the city center itself"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q2",
+     "acceptedAnswers": [
+      "£250 to £500",
+      "250 to 500 pounds",
+      "£250 to about £500",
+      "250 to about 500 pounds",
+      "250 pounds to 500 pounds",
+      "250 pounds to about 500 pounds",
+      "250 to 500",
+      "£250 to 500",
+      "250-500",
+      "£250-£500",
+      "250 to about 500"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q3",
+     "acceptedAnswers": [
+      "garden",
+      "a garden"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q4",
+     "acceptedAnswers": [
+      "325",
+      "325 pounds",
+      "£ 325",
+      "£ 325 pounds"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q5",
+     "acceptedAnswers": [
+      "water",
+      "water bills",
+      "the water",
+      "the water bills"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q6",
+     "acceptedAnswers": [
+      "telephone",
+      "phone",
+      "telephone rental",
+      "phone rental",
+      "the telephone",
+      "the phone",
+      "the telephone rental",
+      "the phone rental"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q7",
+     "acceptedAnswers": [
+      "Wednesday",
+      "Wed",
+      "Wed afternoon",
+      "Wednesday afternoon"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q8",
+     "acceptedAnswers": [
+      "employer",
+      "your employer"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q9",
+     "acceptedAnswers": [
+      "two weeks",
+      "two wks",
+      "2 weeks",
+      "2 wks",
+      "two weeks'",
+      "2 weeks'",
+      "a fortnight",
+      "fortnight",
+      "a fortnight's",
+      "fortnight's",
+      "fourteen days",
+      "fourteen days'"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q10",
+     "acceptedAnswers": [
+      "1 month's rent",
+      "one month's rent",
+      "1 month rent",
+      "one month rent",
+      "a month's rent",
+      "a month rent"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q11",
+     "acceptedAnswers": [
+      "daughter",
+      "daughter Anna",
+      "her daughter",
+      "her daughter Anna",
+      "Anna",
+      "Ana",
+      "child",
+      "her child"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q12",
+     "acceptedAnswers": [
+      "practice",
+      "a practice",
+      "practices"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q13",
+     "acceptedAnswers": [
+      "6",
+      "about 6",
+      "six",
+      "about six",
+      "six doctors",
+      "about six doctors"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q14",
+     "acceptedAnswers": [
+      "4",
+      "about 4",
+      "four",
+      "about four",
+      "four doctors",
+      "about four doctors"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q15",
+     "acceptedAnswers": [
+      "better",
+      "more efficient",
+      "faster"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q16",
+     "acceptedAnswers": [
+      "elderly",
+      "old",
+      "older"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q17",
+     "acceptedAnswers": [
+      "back problems",
+      "back trouble",
+      "bad backs"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q18",
+     "acceptedAnswers": [
+      "9",
+      "nine",
+      "9 am",
+      "9.00",
+      "nine am",
+      "9 o'clock",
+      "nine o'clock",
+      "9.00 am"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q19",
+     "acceptedAnswers": [
+      [
+       "B",
+       "E"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "multi",
+     "options": [
+      {
+       "value": "A",
+       "text": "people over 17 years old"
+      },
+      {
+       "value": "B",
+       "text": "unemployed people"
+      },
+      {
+       "value": "C",
+       "text": "non-UK residents"
+      },
+      {
+       "value": "D",
+       "text": "people over 60 years old"
+      },
+      {
+       "value": "E",
+       "text": "pregnant women"
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c3-academic-t1-listening-q20",
+     "acceptedAnswers": [
+      "£5",
+      "5",
+      "five",
+      "five pounds",
+      "5 pounds"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q21",
+     "acceptedAnswers": [
+      "Politics"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q22",
+     "acceptedAnswers": [
+      "Africa",
+      "West Africa"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q23",
+     "acceptedAnswers": [
+      "1990 to 1992"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q24",
+     "acceptedAnswers": [
+      "Teach South"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q25",
+     "acceptedAnswers": [
+      "rural cooperative",
+      "rural co-operative"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q26",
+     "acceptedAnswers": [
+      "Geography"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q27",
+     "acceptedAnswers": [
+      "5",
+      "five",
+      "V",
+      "Form 5"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q28",
+     "acceptedAnswers": [
+      "homesick",
+      "very homesick",
+      "missed family",
+      "missed my family",
+      "missed his family",
+      "homesickness"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q29",
+     "acceptedAnswers": [
+      "favourite subject",
+      "favorite subject"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q30",
+     "acceptedAnswers": [
+      "applications",
+      "useful applications",
+      "many applications",
+      "many useful applications"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q31",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q32",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q33",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q34",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q35",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q36",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q37",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q38",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q39",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-listening-q40",
+     "acceptedAnswers": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-1",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 2,
+    "printedPage": 150,
+    "sourcePage": 155
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c3-academic-t1-reading-q1",
+     "acceptedAnswers": [
+      "iv"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q2",
+     "acceptedAnswers": [
+      "i"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q3",
+     "acceptedAnswers": [
+      "v"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q4",
+     "acceptedAnswers": [
+      "vii"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q5",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q6",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q7",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q8",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q9",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q10",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q11",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q12",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q13",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q14",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q15",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q16",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q17",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q18",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q19",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q20",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q21",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q22",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q23",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q24",
+     "acceptedAnswers": [
+      "H"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q25",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q26",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q27",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q28",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q29",
+     "acceptedAnswers": [
+      "iv"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The Crick and Watson approach to research"
+      },
+      {
+       "value": "ii",
+       "text": "Antidotes to bacterial infection"
+      },
+      {
+       "value": "iii",
+       "text": "The testing of hypotheses"
+      },
+      {
+       "value": "iv",
+       "text": "Explaining the inductive method"
+      },
+      {
+       "value": "v",
+       "text": "Anticipating results before data is collected"
+      },
+      {
+       "value": "vi",
+       "text": "How research is done and how it is reported"
+      },
+      {
+       "value": "vii",
+       "text": "The role of hypotheses in scientific research"
+      },
+      {
+       "value": "viii",
+       "text": "Deducing the consequences of hypotheses"
+      },
+      {
+       "value": "ix",
+       "text": "Karl Popper's claim that the scientific method is hypothetico-deductive"
+      },
+      {
+       "value": "x",
+       "text": "The unbiased researcher"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q30",
+     "acceptedAnswers": [
+      "vii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The Crick and Watson approach to research"
+      },
+      {
+       "value": "ii",
+       "text": "Antidotes to bacterial infection"
+      },
+      {
+       "value": "iii",
+       "text": "The testing of hypotheses"
+      },
+      {
+       "value": "iv",
+       "text": "Explaining the inductive method"
+      },
+      {
+       "value": "v",
+       "text": "Anticipating results before data is collected"
+      },
+      {
+       "value": "vi",
+       "text": "How research is done and how it is reported"
+      },
+      {
+       "value": "vii",
+       "text": "The role of hypotheses in scientific research"
+      },
+      {
+       "value": "viii",
+       "text": "Deducing the consequences of hypotheses"
+      },
+      {
+       "value": "ix",
+       "text": "Karl Popper's claim that the scientific method is hypothetico-deductive"
+      },
+      {
+       "value": "x",
+       "text": "The unbiased researcher"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q31",
+     "acceptedAnswers": [
+      "iii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The Crick and Watson approach to research"
+      },
+      {
+       "value": "ii",
+       "text": "Antidotes to bacterial infection"
+      },
+      {
+       "value": "iii",
+       "text": "The testing of hypotheses"
+      },
+      {
+       "value": "iv",
+       "text": "Explaining the inductive method"
+      },
+      {
+       "value": "v",
+       "text": "Anticipating results before data is collected"
+      },
+      {
+       "value": "vi",
+       "text": "How research is done and how it is reported"
+      },
+      {
+       "value": "vii",
+       "text": "The role of hypotheses in scientific research"
+      },
+      {
+       "value": "viii",
+       "text": "Deducing the consequences of hypotheses"
+      },
+      {
+       "value": "ix",
+       "text": "Karl Popper's claim that the scientific method is hypothetico-deductive"
+      },
+      {
+       "value": "x",
+       "text": "The unbiased researcher"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q32",
+     "acceptedAnswers": [
+      "v"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The Crick and Watson approach to research"
+      },
+      {
+       "value": "ii",
+       "text": "Antidotes to bacterial infection"
+      },
+      {
+       "value": "iii",
+       "text": "The testing of hypotheses"
+      },
+      {
+       "value": "iv",
+       "text": "Explaining the inductive method"
+      },
+      {
+       "value": "v",
+       "text": "Anticipating results before data is collected"
+      },
+      {
+       "value": "vi",
+       "text": "How research is done and how it is reported"
+      },
+      {
+       "value": "vii",
+       "text": "The role of hypotheses in scientific research"
+      },
+      {
+       "value": "viii",
+       "text": "Deducing the consequences of hypotheses"
+      },
+      {
+       "value": "ix",
+       "text": "Karl Popper's claim that the scientific method is hypothetico-deductive"
+      },
+      {
+       "value": "x",
+       "text": "The unbiased researcher"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q33",
+     "acceptedAnswers": [
+      "vi"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The Crick and Watson approach to research"
+      },
+      {
+       "value": "ii",
+       "text": "Antidotes to bacterial infection"
+      },
+      {
+       "value": "iii",
+       "text": "The testing of hypotheses"
+      },
+      {
+       "value": "iv",
+       "text": "Explaining the inductive method"
+      },
+      {
+       "value": "v",
+       "text": "Anticipating results before data is collected"
+      },
+      {
+       "value": "vi",
+       "text": "How research is done and how it is reported"
+      },
+      {
+       "value": "vii",
+       "text": "The role of hypotheses in scientific research"
+      },
+      {
+       "value": "viii",
+       "text": "Deducing the consequences of hypotheses"
+      },
+      {
+       "value": "ix",
+       "text": "Karl Popper's claim that the scientific method is hypothetico-deductive"
+      },
+      {
+       "value": "x",
+       "text": "The unbiased researcher"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q34",
+     "acceptedAnswers": [
+      "B",
+      "F"
+     ],
+     "answerGroup": "c3-academic-t1-reading-key-group-34"
+    },
+    {
+     "id": "c3-academic-t1-reading-q35",
+     "acceptedAnswers": [
+      "B",
+      "F"
+     ],
+     "answerGroup": "c3-academic-t1-reading-key-group-34"
+    },
+    {
+     "id": "c3-academic-t1-reading-q36",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q37",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q38",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q39",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t1-reading-q40",
+     "acceptedAnswers": [
+      "D"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-2",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 3,
+    "printedPage": 151,
+    "sourcePage": 156
+   },
+   "groups": [
+    {
+     "groupId": "c3-academic-t2-listening-context-6",
+     "questionId": "c3-academic-t2-listening-q6",
+     "text": "Questions 6–10\n\nLabel the rooms on the map below.\n\nChoose your answers from the box below and write them next to questions 6–10.\n\nCL   Computer Laboratory\nDO   Director’s Office\nL     Library\nMH  Main Hall\nS     Storeroom\nSAR  Self Access Room\nSCR  Student Common Room\nSR    Staff Room",
+     "table": {
+      "caption": "Map of the college",
+      "headers": [
+       "Room on the map",
+       "Location on the map"
+      ],
+      "rows": [
+       [
+        "(6) ........",
+        "room on the top row, immediately to the left of the Language Laboratory"
+       ],
+       [
+        "(7) ........",
+        "large room at the top left corner of the map"
+       ],
+       [
+        "(8) ........",
+        "room on the top row, immediately to the right of the Language Laboratory"
+       ],
+       [
+        "(9) ........",
+        "room at the bottom left of the map, to the left of the Main Entrance corridor"
+       ],
+       [
+        "(10) ........",
+        "room at the bottom right of the map, to the right of Reception"
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c3-academic-t2-listening-context-16",
+     "questionId": "c3-academic-t2-listening-q16",
+     "text": "Questions 16–20\n\nComplete the notes below.\n\nWrite NUMBERS OR NO MORE THAN THREE WORDS for each answer.\n\nHELPLINE DETAILS\n\nOfficer              Jackie (16) ........\nAddress              Student Welfare Office\n                     13 Marshall Road\nTelephone number     (17) ........\nOpening hours        9.30am – 6pm (weekdays)\n                     (18) ........ (Saturdays)\nRing or visit office for (19) ........\nN.B. At peak times there may be a (20) ........"
+    },
+    {
+     "groupId": "c3-academic-t2-listening-context-33",
+     "questionId": "c3-academic-t2-listening-q33",
+     "text": "Questions 33 and 34\n\nLabel the diagrams.\nWrite NO MORE THAN THREE WORDS for each answer.\n\nIntroduction to Hat-Making\n\nFirst Hat: the circle (A) is cut from the centre to the edge, and the cut is (33) ........ to form a conical hat (B).\n\nSecond Hat: flaps are cut around the edge of the circle (A) and stuck to (34) ........ of the circle to make a pillbox hat (C).",
+     "answerSlots": [
+      {
+       "number": 33,
+       "start": 195,
+       "end": 199
+      },
+      {
+       "number": 34,
+       "start": 310,
+       "end": 314
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c3-academic-t2-listening-q1",
+     "acceptedAnswers": [
+      "Main Hall",
+      "the Main Hall"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q2",
+     "acceptedAnswers": [
+      "Director",
+      "Director Studies",
+      "Director of",
+      "Director of Studies",
+      "the Director",
+      "the Director Studies",
+      "the Director of",
+      "the Director of Studies",
+      "DOS"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q3",
+     "acceptedAnswers": [
+      "Student Advisor",
+      "Adviser",
+      "Students Advisor",
+      "the Student Advisor",
+      "the Students Advisor"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q4",
+     "acceptedAnswers": [
+      "eleven",
+      "11 o’clock",
+      "11.00",
+      "11.00 am"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q5",
+     "acceptedAnswers": [
+      "placement",
+      "English",
+      "English test"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q6",
+     "acceptedAnswers": [
+      "L",
+      "Library"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q7",
+     "acceptedAnswers": [
+      "MH",
+      "Main Hall"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q8",
+     "acceptedAnswers": [
+      "CL",
+      "Computer Laboratory"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q9",
+     "acceptedAnswers": [
+      "SR",
+      "Staff Room"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q10",
+     "acceptedAnswers": [
+      "SCR",
+      "Student Common Room"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q11",
+     "acceptedAnswers": [
+      "tuition fees",
+      "overseas students' fees",
+      "overseas student's fees",
+      "overseas student fees",
+      "student tuition fees",
+      "students' tuition fees",
+      "overseas tuition fees",
+      "overseas students tuition fees",
+      "tuition fee",
+      "fees"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q12",
+     "acceptedAnswers": [
+      "domestic",
+      "domestic area",
+      "the domestic",
+      "the domestic area"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q13",
+     "acceptedAnswers": [
+      "deadlines",
+      "essay deadlines",
+      "essays' deadlines",
+      "essay's deadline"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q14",
+     "acceptedAnswers": [
+      "social",
+      "social life"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q15",
+     "acceptedAnswers": [
+      "outings",
+      "trips"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q16",
+     "acceptedAnswers": [
+      "KOUACHI"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q17",
+     "acceptedAnswers": [
+      "3269940"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q18",
+     "acceptedAnswers": [
+      "10 am to 4 pm",
+      "10-4",
+      "10 to 4",
+      "ten to four",
+      "10 am - 4 pm",
+      "10am-4pm",
+      "10 am to 4pm",
+      "10am to 4pm",
+      "ten am to four pm"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q19",
+     "acceptedAnswers": [
+      "appointment",
+      "appointments",
+      "an appointment"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q20",
+     "acceptedAnswers": [
+      "waiting list"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q21",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q22",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q23",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q24",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q25",
+     "acceptedAnswers": [
+      "selection",
+      "selection procedure"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q26",
+     "acceptedAnswers": [
+      "the ancient Chinese",
+      "ancient Chinese",
+      "the Chinese",
+      "Chinese",
+      "the military",
+      "military",
+      "army",
+      "the army"
+     ],
+     "answerGroup": "c3-academic-t2-listening-key-group-26"
+    },
+    {
+     "id": "c3-academic-t2-listening-q27",
+     "acceptedAnswers": [
+      "the ancient Chinese",
+      "ancient Chinese",
+      "the Chinese",
+      "Chinese",
+      "the military",
+      "military",
+      "army",
+      "the army"
+     ],
+     "answerGroup": "c3-academic-t2-listening-key-group-26"
+    },
+    {
+     "id": "c3-academic-t2-listening-q28",
+     "acceptedAnswers": [
+      "two thirds",
+      "almost two thirds",
+      "2/3",
+      "two-thirds"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q29",
+     "acceptedAnswers": [
+      "experts"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q30",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q31",
+     "acceptedAnswers": [
+      "secondary"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q32",
+     "acceptedAnswers": [
+      "14",
+      "fourteen",
+      "fourteen year olds",
+      "fourteen years old"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q33",
+     "acceptedAnswers": [
+      "overlap",
+      "overlapping",
+      "over-lap",
+      "over-lapping"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q34",
+     "acceptedAnswers": [
+      "underside",
+      "underneath",
+      "bottom"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q35",
+     "acceptedAnswers": [
+      "on paper",
+      "in two dimensions"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q36",
+     "acceptedAnswers": [
+      "3",
+      "threedimensional",
+      "three-dimensional",
+      "3D",
+      "3-D"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q37",
+     "acceptedAnswers": [
+      "white, grey, brown",
+      "white grey brown",
+      "white and grey and brown",
+      "white, brown, grey",
+      "white brown grey",
+      "white and brown and grey",
+      "grey, white, brown",
+      "grey white brown",
+      "grey and white and brown",
+      "grey, brown, white",
+      "grey brown white",
+      "grey and brown and white",
+      "brown, white, grey",
+      "brown white grey",
+      "brown and white and grey",
+      "brown, grey, white",
+      "brown grey white",
+      "brown and grey and white",
+      "white, gray, brown",
+      "white gray brown",
+      "white and gray and brown",
+      "white, brown, gray",
+      "white brown gray",
+      "white and brown and gray",
+      "gray, white, brown",
+      "gray white brown",
+      "gray and white and brown",
+      "gray, brown, white",
+      "gray brown white",
+      "gray and brown and white",
+      "brown, white, gray",
+      "brown white gray",
+      "brown and white and gray",
+      "brown, gray, white",
+      "brown gray white",
+      "brown and gray and white"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q38",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q39",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-listening-q40",
+     "acceptedAnswers": [
+      "A"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-2",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 4,
+    "printedPage": 152,
+    "sourcePage": 157
+   },
+   "groups": [
+    {
+     "groupId": "c3-academic-t2-reading-context-6",
+     "questionId": "c3-academic-t2-reading-q6",
+     "text": "Questions 6–8\n\nLabel the tunnels on the diagram below. Choose your labels from the box below the diagram.\n\nWrite your answers in boxes 6–8 on your answer sheet.\n\nDung Beetle Types\nFrench · Spanish\nMediterranean · South African\nAustralian native · South African ball roller",
+     "table": {
+      "caption": "Dung beetle tunnels below a cow pat (depth 0–30 cm below the surface)",
+      "headers": [
+       "Tunnel on the diagram",
+       "Position and shape in the diagram"
+      ],
+      "rows": [
+       [
+        "(6) ........",
+        "tunnels branching out with brood chambers, reaching about 20 cm below the surface"
+       ],
+       [
+        "(7) ........",
+        "the deepest tunnels, reaching about 30 cm below the surface"
+       ],
+       [
+        "(8) ........",
+        "the shallowest tunnels, only a few centimetres below the surface"
+       ]
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "c3-academic-t2-reading-q1",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q2",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q3",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q4",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q5",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q6",
+     "acceptedAnswers": [
+      "South African"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q7",
+     "acceptedAnswers": [
+      "French"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q8",
+     "acceptedAnswers": [
+      "Spanish"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q9",
+     "acceptedAnswers": [
+      "temperate"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q10",
+     "acceptedAnswers": [
+      "early spring"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q11",
+     "acceptedAnswers": [
+      "2-5",
+      "two to five"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q12",
+     "acceptedAnswers": [
+      "sub-tropical"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q13",
+     "acceptedAnswers": [
+      "South African tunnelling",
+      "South African tunneling",
+      "South African tunneler",
+      "South African tunneller",
+      "South African tunnelling species",
+      "South African tunneling species"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q14",
+     "acceptedAnswers": [
+      "v"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The probable effects of the new international trade agreement"
+      },
+      {
+       "value": "ii",
+       "text": "The environmental impact of modern farming"
+      },
+      {
+       "value": "iii",
+       "text": "Farming and soil erosion"
+      },
+      {
+       "value": "iv",
+       "text": "The effects of government policy in rich countries"
+      },
+      {
+       "value": "v",
+       "text": "Governments and management of the environment"
+      },
+      {
+       "value": "vi",
+       "text": "The effects of government policy in poor countries"
+      },
+      {
+       "value": "vii",
+       "text": "Farming and food output"
+      },
+      {
+       "value": "viii",
+       "text": "The effects of government policy on food output"
+      },
+      {
+       "value": "ix",
+       "text": "The new prospects for world trade"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q15",
+     "acceptedAnswers": [
+      "vii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The probable effects of the new international trade agreement"
+      },
+      {
+       "value": "ii",
+       "text": "The environmental impact of modern farming"
+      },
+      {
+       "value": "iii",
+       "text": "Farming and soil erosion"
+      },
+      {
+       "value": "iv",
+       "text": "The effects of government policy in rich countries"
+      },
+      {
+       "value": "v",
+       "text": "Governments and management of the environment"
+      },
+      {
+       "value": "vi",
+       "text": "The effects of government policy in poor countries"
+      },
+      {
+       "value": "vii",
+       "text": "Farming and food output"
+      },
+      {
+       "value": "viii",
+       "text": "The effects of government policy on food output"
+      },
+      {
+       "value": "ix",
+       "text": "The new prospects for world trade"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q16",
+     "acceptedAnswers": [
+      "ii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The probable effects of the new international trade agreement"
+      },
+      {
+       "value": "ii",
+       "text": "The environmental impact of modern farming"
+      },
+      {
+       "value": "iii",
+       "text": "Farming and soil erosion"
+      },
+      {
+       "value": "iv",
+       "text": "The effects of government policy in rich countries"
+      },
+      {
+       "value": "v",
+       "text": "Governments and management of the environment"
+      },
+      {
+       "value": "vi",
+       "text": "The effects of government policy in poor countries"
+      },
+      {
+       "value": "vii",
+       "text": "Farming and food output"
+      },
+      {
+       "value": "viii",
+       "text": "The effects of government policy on food output"
+      },
+      {
+       "value": "ix",
+       "text": "The new prospects for world trade"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q17",
+     "acceptedAnswers": [
+      "iv"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The probable effects of the new international trade agreement"
+      },
+      {
+       "value": "ii",
+       "text": "The environmental impact of modern farming"
+      },
+      {
+       "value": "iii",
+       "text": "Farming and soil erosion"
+      },
+      {
+       "value": "iv",
+       "text": "The effects of government policy in rich countries"
+      },
+      {
+       "value": "v",
+       "text": "Governments and management of the environment"
+      },
+      {
+       "value": "vi",
+       "text": "The effects of government policy in poor countries"
+      },
+      {
+       "value": "vii",
+       "text": "Farming and food output"
+      },
+      {
+       "value": "viii",
+       "text": "The effects of government policy on food output"
+      },
+      {
+       "value": "ix",
+       "text": "The new prospects for world trade"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q18",
+     "acceptedAnswers": [
+      "i"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "The probable effects of the new international trade agreement"
+      },
+      {
+       "value": "ii",
+       "text": "The environmental impact of modern farming"
+      },
+      {
+       "value": "iii",
+       "text": "Farming and soil erosion"
+      },
+      {
+       "value": "iv",
+       "text": "The effects of government policy in rich countries"
+      },
+      {
+       "value": "v",
+       "text": "Governments and management of the environment"
+      },
+      {
+       "value": "vi",
+       "text": "The effects of government policy in poor countries"
+      },
+      {
+       "value": "vii",
+       "text": "Farming and food output"
+      },
+      {
+       "value": "viii",
+       "text": "The effects of government policy on food output"
+      },
+      {
+       "value": "ix",
+       "text": "The new prospects for world trade"
+      }
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q19",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q20",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q21",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q22",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q23",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q24",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q25",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q26",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q27",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q28",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q29",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q30",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q31",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q32",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q33",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q34",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q35",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q36",
+     "acceptedAnswers": [
+      "role sign"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q37",
+     "acceptedAnswers": [
+      "ritual"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q38",
+     "acceptedAnswers": [
+      "role sign"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q39",
+     "acceptedAnswers": [
+      "role set"
+     ]
+    },
+    {
+     "id": "c3-academic-t2-reading-q40",
+     "acceptedAnswers": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-3",
+   "skill": "listening",
+   "groups": [
+    {
+     "groupId": "c3-academic-t3-listening-context-17",
+     "questionId": "c3-academic-t3-listening-q17",
+     "text": "Questions 17–20\n\nLook at the map of the Sports Complex below.\n\nLabel the buildings on the map of the Sports Complex.\n\nChoose your answers from the box below and write them against Questions 17–20.\n\nArts Studio\nFootball Pitch\nTennis Courts\nDance Studio\nFitness Room\nReception\nSquash Courts",
+     "table": {
+      "caption": "Map of the Sports Complex",
+      "headers": [
+       "Building on the map",
+       "Location on the map"
+      ],
+      "rows": [
+       [
+        "(17) ........",
+        "small building directly below the Main Hall, on the left side of the car park"
+       ],
+       [
+        "(18) ........",
+        "building at the bottom left of the map, below the building numbered 17"
+       ],
+       [
+        "(19) ........",
+        "the row of six small adjoining courts to the right of the car park"
+       ],
+       [
+        "(20) ........",
+        "the large rectangular building at the bottom right, below the row of courts"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-3",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 6,
+    "printedPage": 154,
+    "sourcePage": 159
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c3-academic-t3-reading-q1",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q2",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q3",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q4",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q5",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q6",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q7",
+     "acceptedAnswers": [
+      "TS"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q8",
+     "acceptedAnswers": [
+      "AT"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q9",
+     "acceptedAnswers": [
+      "FA"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q10",
+     "acceptedAnswers": [
+      "AT"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q11",
+     "acceptedAnswers": [
+      "FA"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q12",
+     "acceptedAnswers": [
+      "SE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q13",
+     "acceptedAnswers": [
+      "v"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q14",
+     "acceptedAnswers": [
+      "i"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q15",
+     "acceptedAnswers": [
+      "vi"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q16",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q17",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q18",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q19",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q20",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q21",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q22",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q23",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q24",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q25",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q26",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q27",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q28",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q29",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q30",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q31",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q32",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q33",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q34",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q35",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c3-academic-t3-reading-key-group-35"
+    },
+    {
+     "id": "c3-academic-t3-reading-q36",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c3-academic-t3-reading-key-group-35"
+    },
+    {
+     "id": "c3-academic-t3-reading-q37",
+     "acceptedAnswers": [
+      "B",
+      "D",
+      "E"
+     ],
+     "answerGroup": "c3-academic-t3-reading-key-group-35"
+    },
+    {
+     "id": "c3-academic-t3-reading-q38",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q39",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t3-reading-q40",
+     "acceptedAnswers": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-4",
+   "skill": "listening",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 7,
+    "printedPage": 155,
+    "sourcePage": 160
+   },
+   "groups": [
+    {
+     "groupId": "c3-academic-t4-listening-context-1",
+     "questionId": "c3-academic-t4-listening-q1",
+     "text": "Questions 1 and 2\n\nComplete the form opposite.\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nBirth Statistics\n\nExample        Answer\nDate of birth: 10 August\n\nSex:             male\nFirst name:      Tom\nSurname:         Lightfoot\nWeight:          (1) ........ kgs\nLength:          (2) ........ cms\nColour of hair:  black",
+     "answerSlots": [
+      {
+       "number": 1,
+       "start": 265,
+       "end": 268
+      },
+      {
+       "number": 2,
+       "start": 299,
+       "end": 302
+      }
+     ]
+    },
+    {
+     "groupId": "c3-academic-t4-listening-context-6",
+     "questionId": "c3-academic-t4-listening-q6",
+     "text": "Questions 6–10\n\nWrite NO MORE THAN THREE WORDS OR A NUMBER for each answer.",
+     "table": {
+      "caption": "Gifts",
+      "headers": [
+       "",
+       "Gift for Susan",
+       "Gift for baby"
+      ],
+      "rows": [
+       [
+        "What will they buy?",
+        "(6) ........",
+        "(7) ........"
+       ],
+       [
+        "Where will they buy the gifts?",
+        "(8) ........",
+        "(9) ........"
+       ],
+       [
+        "Approximate prices?",
+        "$15",
+        "(10) $ ........"
+       ]
+      ]
+     }
+    },
+    {
+     "groupId": "c3-academic-t4-listening-context-27",
+     "questionId": "c3-academic-t4-listening-q27",
+     "text": "Questions 27–30\n\nComplete the notes below.\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSCHEDULE OF ACTION\n\n• Read ‘Approaches to Local History’ by John Mervis.\n• Read (27) ........ by Kate Oakwell.\n• Make changes and show to (28) ........ .\n• Do (29) ........ by 29 June.\n• Laser print before (30) ........ .\n• Hand in to Faculty Office.",
+     "answerSlots": [
+      {
+       "number": 27,
+       "start": 188,
+       "end": 192
+      },
+      {
+       "number": 28,
+       "start": 246,
+       "end": 250
+      },
+      {
+       "number": 29,
+       "start": 267,
+       "end": 271
+      },
+      {
+       "number": 30,
+       "start": 314,
+       "end": 318
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c3-academic-t4-listening-q1",
+     "acceptedAnswers": [
+      "4.25",
+      "4.1/4",
+      "4 1/4",
+      "four and a quarter",
+      "four and quarter",
+      "4:25"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q2",
+     "acceptedAnswers": [
+      "46",
+      "forty-six"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q3",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q4",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q5",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q6",
+     "acceptedAnswers": [
+      "a box of chocolates",
+      "box of chocolates",
+      "a box chocolates",
+      "chocolates"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q7",
+     "acceptedAnswers": [
+      "a soft toy",
+      "soft toy",
+      "a teddy bear",
+      "teddy bear",
+      "a teddy",
+      "teddy",
+      "a bear",
+      "bear"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q8",
+     "acceptedAnswers": [
+      "market",
+      "markets",
+      "at the market",
+      "at the markets"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q9",
+     "acceptedAnswers": [
+      "market",
+      "markets",
+      "at the market",
+      "at the markets"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q10",
+     "acceptedAnswers": [
+      "35",
+      "thirty-five",
+      "thirty-five dollars",
+      "$35"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q11",
+     "acceptedAnswers": [
+      "glass"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q12",
+     "acceptedAnswers": [
+      "18 hours",
+      "eighteen hours",
+      "18 hrs",
+      "eighteen hrs"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q13",
+     "acceptedAnswers": [
+      "taste",
+      "strange taste",
+      "a taste",
+      "a strange taste"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q14",
+     "acceptedAnswers": [
+      "small size",
+      "the small size",
+      "small",
+      "size",
+      "the size"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q15",
+     "acceptedAnswers": [
+      "metal"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q16",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q17",
+     "acceptedAnswers": [
+      "outside activities",
+      "outdoor activities",
+      "outdoors",
+      "outside"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q18",
+     "acceptedAnswers": [
+      "underwater",
+      "under water",
+      "beneath water"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q19",
+     "acceptedAnswers": [
+      "weak light",
+      "a weak light"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q20",
+     "acceptedAnswers": [
+      "flashing light"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q21",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q22",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q23",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q24",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q25",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q26",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q27",
+     "acceptedAnswers": [
+      "Sight and Sound"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q28",
+     "acceptedAnswers": [
+      "Support Tutor"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q29",
+     "acceptedAnswers": [
+      "proof reading",
+      "proof read"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q30",
+     "acceptedAnswers": [
+      "10 July"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q31",
+     "acceptedAnswers": [
+      "7.30pm to 5.30am",
+      "7.30 pm to 5.30 am",
+      "7.30pm and 5.30am",
+      "7.30 pm to 5.30am",
+      "7.30pm to 5.30 am",
+      "7:30pm to 5:30am",
+      "7.30 pm and 5.30 am"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q32",
+     "acceptedAnswers": [
+      "housewives",
+      "housewifes"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q33",
+     "acceptedAnswers": [
+      "Sunday",
+      "Sundays"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q34",
+     "acceptedAnswers": [
+      "$25,000",
+      "$25000",
+      "twenty-five thousand dollars",
+      "about $25,000",
+      "about 25,000 dollars"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q35",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q36",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q37",
+     "acceptedAnswers": [
+      "W"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q38",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q39",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-listening-q40",
+     "acceptedAnswers": [
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-academic-test-4",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 8,
+    "printedPage": 156,
+    "sourcePage": 161
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c3-academic-t4-reading-q1",
+     "acceptedAnswers": [
+      "Los Angeles"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q2",
+     "acceptedAnswers": [
+      "London"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q3",
+     "acceptedAnswers": [
+      "Singapore"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q4",
+     "acceptedAnswers": [
+      "London"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q5",
+     "acceptedAnswers": [
+      "Los Angeles"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q6",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q7",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q8",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q9",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q10",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q11",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q12",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q13",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q14",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q15",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q16",
+     "acceptedAnswers": [
+      [
+       "D",
+       "E"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "multi",
+     "options": [
+      {
+       "value": "A",
+       "text": "A"
+      },
+      {
+       "value": "B",
+       "text": "B"
+      },
+      {
+       "value": "C",
+       "text": "C"
+      },
+      {
+       "value": "D",
+       "text": "D"
+      },
+      {
+       "value": "E",
+       "text": "E"
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c3-academic-t4-reading-q17",
+     "acceptedAnswers": [
+      "advertising",
+      "advertising space",
+      "selling advertising",
+      "selling advertising space"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q18",
+     "acceptedAnswers": [
+      "colour scheme",
+      "color scheme",
+      "three colours",
+      "three colors",
+      "purple, white, green",
+      "purple, white and green",
+      "purple, white, and green",
+      "purple white green"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q19",
+     "acceptedAnswers": [
+      "Woman’s Exhibition",
+      "the Woman’s Exhibition"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q20",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q21",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q22",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q23",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q24",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q25",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q26",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q27",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q28",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q29",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q30",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q31",
+     "acceptedAnswers": [
+      "supervision",
+      "leadership",
+      "management"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q32",
+     "acceptedAnswers": [
+      "productivity"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q33",
+     "acceptedAnswers": [
+      "reduced",
+      "cut",
+      "decreased"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q34",
+     "acceptedAnswers": [
+      "leadership",
+      "group methods of leadership"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q35",
+     "acceptedAnswers": [
+      "overstaffed"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q36",
+     "acceptedAnswers": [
+      "reduced",
+      "cut",
+      "decreased"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q37",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q38",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q39",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c3-academic-t4-reading-q40",
+     "acceptedAnswers": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-general-test-a",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 9,
+    "printedPage": 157,
+    "sourcePage": 162
+   },
+   "groups": [],
+   "questions": [
+    {
+     "id": "c3-general-tA-reading-q1",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q2",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q3",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q4",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q5",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q6",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q7",
+     "acceptedAnswers": [
+      [
+       "A",
+       "B"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "matching",
+     "options": [
+      {
+       "value": "A",
+       "text": "A"
+      },
+      {
+       "value": "B",
+       "text": "B"
+      },
+      {
+       "value": "C",
+       "text": "C"
+      },
+      {
+       "value": "D",
+       "text": "D"
+      },
+      {
+       "value": "E",
+       "text": "E"
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c3-general-tA-reading-q8",
+     "acceptedAnswers": [
+      [
+       "B",
+       "D"
+      ]
+     ],
+     "type": "multi",
+     "previousType": "matching",
+     "options": [
+      {
+       "value": "A",
+       "text": "A"
+      },
+      {
+       "value": "B",
+       "text": "B"
+      },
+      {
+       "value": "C",
+       "text": "C"
+      },
+      {
+       "value": "D",
+       "text": "D"
+      },
+      {
+       "value": "E",
+       "text": "E"
+      }
+     ],
+     "maxSelections": 2
+    },
+    {
+     "id": "c3-general-tA-reading-q9",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q10",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q11",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q12",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q13",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q14",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q15",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q16",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q17",
+     "acceptedAnswers": [
+      "TRUE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q18",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q19",
+     "acceptedAnswers": [
+      "FALSE"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q20",
+     "acceptedAnswers": [
+      "Halls of Residence",
+      "University Halls of Residence"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q21",
+     "acceptedAnswers": [
+      "4 weeks",
+      "four weeks",
+      "4 wks",
+      "four wks"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q22",
+     "acceptedAnswers": [
+      "10 to 15",
+      "ten to fifteen",
+      "10-15"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q23",
+     "acceptedAnswers": [
+      "Students’ Union",
+      "Waikato Students’ Union"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q24",
+     "acceptedAnswers": [
+      "river",
+      "Waikato river"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q25",
+     "acceptedAnswers": [
+      "picturesque"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q26",
+     "acceptedAnswers": [
+      "travel",
+      "travel arrangements",
+      "ongoing travel",
+      "ongoing travel arrangements"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q27",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q28",
+     "acceptedAnswers": [
+      "v"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Global warming"
+      },
+      {
+       "value": "ii",
+       "text": "The dangers of the coal industry"
+      },
+      {
+       "value": "iii",
+       "text": "Superclean coal"
+      },
+      {
+       "value": "iv",
+       "text": "Environment protection measures"
+      },
+      {
+       "value": "v",
+       "text": "Coal as an energy source"
+      },
+      {
+       "value": "vi",
+       "text": "Coal and the enhanced greenhouse effect"
+      },
+      {
+       "value": "vii",
+       "text": "Research and development"
+      },
+      {
+       "value": "viii",
+       "text": "Mining site drainage"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q29",
+     "acceptedAnswers": [
+      "vi"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Global warming"
+      },
+      {
+       "value": "ii",
+       "text": "The dangers of the coal industry"
+      },
+      {
+       "value": "iii",
+       "text": "Superclean coal"
+      },
+      {
+       "value": "iv",
+       "text": "Environment protection measures"
+      },
+      {
+       "value": "v",
+       "text": "Coal as an energy source"
+      },
+      {
+       "value": "vi",
+       "text": "Coal and the enhanced greenhouse effect"
+      },
+      {
+       "value": "vii",
+       "text": "Research and development"
+      },
+      {
+       "value": "viii",
+       "text": "Mining site drainage"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q30",
+     "acceptedAnswers": [
+      "vii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Global warming"
+      },
+      {
+       "value": "ii",
+       "text": "The dangers of the coal industry"
+      },
+      {
+       "value": "iii",
+       "text": "Superclean coal"
+      },
+      {
+       "value": "iv",
+       "text": "Environment protection measures"
+      },
+      {
+       "value": "v",
+       "text": "Coal as an energy source"
+      },
+      {
+       "value": "vi",
+       "text": "Coal and the enhanced greenhouse effect"
+      },
+      {
+       "value": "vii",
+       "text": "Research and development"
+      },
+      {
+       "value": "viii",
+       "text": "Mining site drainage"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q31",
+     "acceptedAnswers": [
+      "iv"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Global warming"
+      },
+      {
+       "value": "ii",
+       "text": "The dangers of the coal industry"
+      },
+      {
+       "value": "iii",
+       "text": "Superclean coal"
+      },
+      {
+       "value": "iv",
+       "text": "Environment protection measures"
+      },
+      {
+       "value": "v",
+       "text": "Coal as an energy source"
+      },
+      {
+       "value": "vi",
+       "text": "Coal and the enhanced greenhouse effect"
+      },
+      {
+       "value": "vii",
+       "text": "Research and development"
+      },
+      {
+       "value": "viii",
+       "text": "Mining site drainage"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q32",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q33",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q34",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q35",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q36",
+     "acceptedAnswers": [
+      "D"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q37",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q38",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q39",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tA-reading-q40",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    }
+   ]
+  },
+  {
+   "examId": "cambridge-3-general-test-b",
+   "skill": "reading",
+   "verifiedKey": {
+    "pdf": "cambridge-03-shared-private-keys.pdf",
+    "page": 10,
+    "printedPage": 158,
+    "sourcePage": 163
+   },
+   "groups": [
+    {
+     "groupId": "c3-general-tB-reading-context-18",
+     "questionId": "c3-general-tB-reading-q18",
+     "text": "Questions 18 and 19\n\nUsing NO MORE THAN THREE WORDS, answer the following questions.\nWrite your answers in boxes 18 and 19 on your answer sheet.\n\n18 How do you let the CAS President know you are interested in joining a club?\n19 How often is the CAS Ball held?",
+     "answerSlots": [
+      {
+       "number": 18,
+       "start": 146,
+       "end": 148
+      },
+      {
+       "number": 19,
+       "start": 225,
+       "end": 227
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "c3-general-tB-reading-q1",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q2",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q3",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q4",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q5",
+     "acceptedAnswers": [
+      "bottom",
+      "bottom of jar",
+      "on the bottom",
+      "on the bottom of jar"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q6",
+     "acceptedAnswers": [
+      "$5",
+      "five dollars"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q7",
+     "acceptedAnswers": [
+      "retailing manager",
+      "company’s retailing manager"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q8",
+     "acceptedAnswers": [
+      "place of purchase"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q9",
+     "acceptedAnswers": [
+      "$50,000"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q10",
+     "acceptedAnswers": [
+      "ii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Payment options"
+      },
+      {
+       "value": "ii",
+       "text": "Save money by not paying interest"
+      },
+      {
+       "value": "iii",
+       "text": "Choosing your style of furniture"
+      },
+      {
+       "value": "iv",
+       "text": "Free advice on furnishing your home"
+      },
+      {
+       "value": "v",
+       "text": "Location of stores"
+      },
+      {
+       "value": "vi",
+       "text": "Applying for a card"
+      },
+      {
+       "value": "vii",
+       "text": "Ordering furniture from home"
+      },
+      {
+       "value": "viii",
+       "text": "A wide range of furniture"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q11",
+     "acceptedAnswers": [
+      "iii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Payment options"
+      },
+      {
+       "value": "ii",
+       "text": "Save money by not paying interest"
+      },
+      {
+       "value": "iii",
+       "text": "Choosing your style of furniture"
+      },
+      {
+       "value": "iv",
+       "text": "Free advice on furnishing your home"
+      },
+      {
+       "value": "v",
+       "text": "Location of stores"
+      },
+      {
+       "value": "vi",
+       "text": "Applying for a card"
+      },
+      {
+       "value": "vii",
+       "text": "Ordering furniture from home"
+      },
+      {
+       "value": "viii",
+       "text": "A wide range of furniture"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q12",
+     "acceptedAnswers": [
+      "vi"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Payment options"
+      },
+      {
+       "value": "ii",
+       "text": "Save money by not paying interest"
+      },
+      {
+       "value": "iii",
+       "text": "Choosing your style of furniture"
+      },
+      {
+       "value": "iv",
+       "text": "Free advice on furnishing your home"
+      },
+      {
+       "value": "v",
+       "text": "Location of stores"
+      },
+      {
+       "value": "vi",
+       "text": "Applying for a card"
+      },
+      {
+       "value": "vii",
+       "text": "Ordering furniture from home"
+      },
+      {
+       "value": "viii",
+       "text": "A wide range of furniture"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q13",
+     "acceptedAnswers": [
+      "v"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "Payment options"
+      },
+      {
+       "value": "ii",
+       "text": "Save money by not paying interest"
+      },
+      {
+       "value": "iii",
+       "text": "Choosing your style of furniture"
+      },
+      {
+       "value": "iv",
+       "text": "Free advice on furnishing your home"
+      },
+      {
+       "value": "v",
+       "text": "Location of stores"
+      },
+      {
+       "value": "vi",
+       "text": "Applying for a card"
+      },
+      {
+       "value": "vii",
+       "text": "Ordering furniture from home"
+      },
+      {
+       "value": "viii",
+       "text": "A wide range of furniture"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q14",
+     "acceptedAnswers": [
+      "iii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "English Society"
+      },
+      {
+       "value": "ii",
+       "text": "Education Club"
+      },
+      {
+       "value": "iii",
+       "text": "Film Appreciation Society"
+      },
+      {
+       "value": "iv",
+       "text": "Drama Society"
+      },
+      {
+       "value": "v",
+       "text": "Music Club"
+      },
+      {
+       "value": "vi",
+       "text": "Games Society"
+      },
+      {
+       "value": "vii",
+       "text": "Women's Club"
+      },
+      {
+       "value": "viii",
+       "text": "Debating Club"
+      },
+      {
+       "value": "ix",
+       "text": "United Nations Student Club"
+      },
+      {
+       "value": "x",
+       "text": "Technical Students' Club"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q15",
+     "acceptedAnswers": [
+      "ix"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "English Society"
+      },
+      {
+       "value": "ii",
+       "text": "Education Club"
+      },
+      {
+       "value": "iii",
+       "text": "Film Appreciation Society"
+      },
+      {
+       "value": "iv",
+       "text": "Drama Society"
+      },
+      {
+       "value": "v",
+       "text": "Music Club"
+      },
+      {
+       "value": "vi",
+       "text": "Games Society"
+      },
+      {
+       "value": "vii",
+       "text": "Women's Club"
+      },
+      {
+       "value": "viii",
+       "text": "Debating Club"
+      },
+      {
+       "value": "ix",
+       "text": "United Nations Student Club"
+      },
+      {
+       "value": "x",
+       "text": "Technical Students' Club"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q16",
+     "acceptedAnswers": [
+      "viii"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "English Society"
+      },
+      {
+       "value": "ii",
+       "text": "Education Club"
+      },
+      {
+       "value": "iii",
+       "text": "Film Appreciation Society"
+      },
+      {
+       "value": "iv",
+       "text": "Drama Society"
+      },
+      {
+       "value": "v",
+       "text": "Music Club"
+      },
+      {
+       "value": "vi",
+       "text": "Games Society"
+      },
+      {
+       "value": "vii",
+       "text": "Women's Club"
+      },
+      {
+       "value": "viii",
+       "text": "Debating Club"
+      },
+      {
+       "value": "ix",
+       "text": "United Nations Student Club"
+      },
+      {
+       "value": "x",
+       "text": "Technical Students' Club"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q17",
+     "acceptedAnswers": [
+      "iv"
+     ],
+     "options": [
+      {
+       "value": "i",
+       "text": "English Society"
+      },
+      {
+       "value": "ii",
+       "text": "Education Club"
+      },
+      {
+       "value": "iii",
+       "text": "Film Appreciation Society"
+      },
+      {
+       "value": "iv",
+       "text": "Drama Society"
+      },
+      {
+       "value": "v",
+       "text": "Music Club"
+      },
+      {
+       "value": "vi",
+       "text": "Games Society"
+      },
+      {
+       "value": "vii",
+       "text": "Women's Club"
+      },
+      {
+       "value": "viii",
+       "text": "Debating Club"
+      },
+      {
+       "value": "ix",
+       "text": "United Nations Student Club"
+      },
+      {
+       "value": "x",
+       "text": "Technical Students' Club"
+      }
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q18",
+     "acceptedAnswers": [
+      "leave message",
+      "leave a message"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q19",
+     "acceptedAnswers": [
+      "annually",
+      "once a year",
+      "every year",
+      "each year"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q20",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q21",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q22",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q23",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q24",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q25",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q26",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q27",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q28",
+     "acceptedAnswers": [
+      "F"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q29",
+     "acceptedAnswers": [
+      "A"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q30",
+     "acceptedAnswers": [
+      "G"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q31",
+     "acceptedAnswers": [
+      "E"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q32",
+     "acceptedAnswers": [
+      "B"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q33",
+     "acceptedAnswers": [
+      "C"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q34",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q35",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q36",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q37",
+     "acceptedAnswers": [
+      "YES"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q38",
+     "acceptedAnswers": [
+      "NO"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q39",
+     "acceptedAnswers": [
+      "NOT GIVEN"
+     ]
+    },
+    {
+     "id": "c3-general-tB-reading-q40",
+     "acceptedAnswers": [
+      "NO"
+     ]
     }
    ]
   }
