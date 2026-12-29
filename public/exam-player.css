@@ -51,3 +51,5 @@
 .exam-builder-item.builder-boxed{border:1.5px solid var(--exam-accent,#347b49);border-radius:8px;padding:10px 13px}
 .exam-authored-gap input{display:inline-block;width:min(140px,45%);margin:0 .25em;text-align:center}
 @media(max-width:760px){.exam-builder-item.builder-half,.exam-builder-item.builder-half.builder-row-start{grid-column:span 2}}
+
+.exam-transcript-list{margin-top:14px;display:grid;gap:8px}.exam-transcript{border:1px solid #ccd5dd;border-radius:6px;padding:6px 10px;background:#fff}.exam-transcript summary{cursor:pointer;font-weight:600}.exam-transcript .exam-source-text{margin:8px 0 2px}

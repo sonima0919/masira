@@ -65,10 +65,16 @@ test('all assets referenced by the 99 supplied Cambridge papers are local, prese
  assert.doesNotMatch(readFileSync(new URL('../public/app.mjs',import.meta.url),'utf8'),/import.*content\/cambridge/);
 });
 
-test('source transcripts are released only after the full attempt has finished',()=>{
+test('source transcripts follow attempt mode: hidden during a timed main exam, visible in active practice and in completed review',()=>{
+ const now=1_000_000;
  for(const paper of EXAM_BANK){const section=paper.sections.find(s=>s.transcripts?.length);if(!section)continue;
-  const a={id:'fixture',sections:[section.id],current_section:0,drafts:{},results:{},reports:{},deadline_at:0,revision:1};
-  assert.equal(practicePublic(a,paper).review,undefined);
-  assert.equal(practicePublic({...a,current_section:1},paper).review[0].transcripts.length,section.transcripts.length);
+  const base={id:'fixture',sections:[section.id],current_section:0,drafts:{},results:{},reports:{},revision:1};
+  const practice=practicePublic({...base,deadline_at:0},paper,now),exam=practicePublic({...base,deadline_at:now+60000},paper,now);
+  assert.equal(practice.mode,'practice');assert.equal(practice.review,undefined);
+  assert.equal(practice.transcripts.length,section.transcripts.length);
+  assert.equal(practice.transcripts[0].text,section.transcripts[0].text);
+  assert.equal(exam.mode,'exam');assert.equal(exam.transcripts,undefined);assert.equal(exam.review,undefined);
+  assert.doesNotMatch(JSON.stringify(exam),/"transcripts"\s*:/);
+  assert.equal(practicePublic({...base,current_section:1},paper,now).review[0].transcripts.length,section.transcripts.length);
  }
 });
