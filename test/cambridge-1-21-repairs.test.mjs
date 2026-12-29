@@ -16,7 +16,7 @@ const groupsOf=s=>{const out=[];const questions=s.questions;for(let i=0;i<questi
 const groupById=id=>{for(const candidate of papers)for(const s of candidate.sections)if(['reading','listening'].includes(s.skill))for(const g of groupsOf(s))if(g.prompt?.id===id)return {...g,section:s,paper:candidate};throw new Error('Group not found '+id);};
 const mark=(id,skill,number,value)=>{const s=section(id,skill),q=question(id,skill,number);return markPractice(s,{answers:{[q.id]:value}}).details.find(item=>item.id===q.id).correct;};
 
-test('Cambridge 1–21 stays structurally valid and all 71 scored sections grade their stored keys',()=>{
+test('Cambridge 1–21 stays structurally valid and all 99 scored sections grade their stored keys',()=>{
  assert.equal(papers.length,99);
  let scored=0,questions=0;
  for(const p of papers){validateExam(p);for(const s of p.sections){if(!['reading','listening'].includes(s.skill)||s.keyStatus==='unavailable')continue;scored++;questions+=s.questions.length;
@@ -25,7 +25,7 @@ test('Cambridge 1–21 stays structurally valid and all 71 scored sections grade
   const result=markPractice(s,{answers});
   assert.equal(result.correct,s.questions.length,`Stored key self-score failed for ${p.id} ${s.skill}`);
  }}
- assert.equal(scored,71);assert.equal(questions,2845);
+ assert.equal(scored,99);assert.equal(questions,3965);
 });
 
 test('scored keys keep no OCR annotations, case duplicates or unreachable options',()=>{
@@ -309,4 +309,170 @@ test('Cambridge 1–3 printed keys are verified against the printed key pages an
  assert.equal(question('cambridge-3-general-test-b','reading',14).options.length,10);
  assert.equal(groupById('c1-academic-t2-listening-context-40').prompt.table.rows.length,3);
  assert.equal(groupById('c2-academic-t3-listening-context-24').prompt.table.rows[1][1],'(24) ........');
+});
+
+test('Cambridge 5–7 printed keys are verified against the printed key pages and activate scoring',()=>{
+ const verified={
+  'cambridge-5-academic-test-1|listening':[153,152],'cambridge-5-academic-test-1|reading':[154,153],
+  'cambridge-5-academic-test-2|listening':[155,154],'cambridge-5-academic-test-2|reading':[156,155],
+  'cambridge-5-academic-test-3|listening':[157,156],'cambridge-5-academic-test-3|reading':[158,157],
+  'cambridge-5-academic-test-4|listening':[159,158],'cambridge-5-academic-test-4|reading':[160,159],
+  'cambridge-5-general-test-a|reading':[161,160],'cambridge-5-general-test-b|reading':[162,161],
+  'cambridge-6-academic-test-1|listening':[1,151],'cambridge-6-academic-test-1|reading':[1,152],
+  'cambridge-6-academic-test-2|listening':[1,null],'cambridge-6-academic-test-2|reading':[1,null],
+  'cambridge-6-academic-test-3|listening':[1,null],'cambridge-6-academic-test-3|reading':[1,null],
+  'cambridge-6-academic-test-4|listening':[1,null],'cambridge-6-academic-test-4|reading':[1,null],
+  'cambridge-7-academic-test-1|listening':[152,152],'cambridge-7-academic-test-1|reading':[153,153],
+  'cambridge-7-academic-test-2|listening':[154,154],'cambridge-7-academic-test-2|reading':[155,155],
+  'cambridge-7-academic-test-3|listening':[156,156],'cambridge-7-academic-test-3|reading':[157,157],
+  'cambridge-7-academic-test-4|listening':[158,158],'cambridge-7-academic-test-4|reading':[159,159],
+  'cambridge-7-general-test-a|reading':[160,160],'cambridge-7-general-test-b|reading':[161,161]
+ };
+ for(const [key,[page,printedPage]] of Object.entries(verified)){
+  const [id,skill]=key.split('|'),s=section(id,skill);
+  assert.equal(s.keyStatus,undefined,key);
+  assert.equal(s.sourceKeyReview.page,page,key);
+  assert.equal(s.sourceKeyReview.printedPage,printedPage,key);
+  assert.ok(s.questions.every(q=>q.acceptedAnswers?.length),key);
+  assert.equal(s.questions.length,40,key);
+ }
+ assert.ok(!allowlist.groups.some(g=>/^cambridge-[567]-/.test(g.examId)),'C5–C7 allowlist must be empty');
+ // C5 Test 1 Listening: printed alternatives, either-order letter pairs, resolved slots
+ const c5t1l=section('cambridge-5-academic-test-1','listening');
+ assert.equal(mark('cambridge-5-academic-test-1','listening',3,'April the 18th'),true);
+ assert.equal(mark('cambridge-5-academic-test-1','listening',3,'April 18th'),true);
+ assert.equal(mark('cambridge-5-academic-test-1','listening',15,'put it together'),true);
+ assert.equal(mark('cambridge-5-academic-test-1','listening',19,'the best buy'),true);
+ assert.equal(mark('cambridge-5-academic-test-1','listening',19,'the best'),true);
+ assert.equal(mark('cambridge-5-academic-test-1','listening',40,'low-risk investments'),true);
+ assert.equal(markPractice(c5t1l,{answers:{'c5-academic-t1-listening-q5':'D','c5-academic-t1-listening-q6':'B'}}).correct,2);
+ assert.equal(markPractice(c5t1l,{answers:{'c5-academic-t1-listening-q5':'B','c5-academic-t1-listening-q6':'B'}}).correct,1);
+ assert.equal(markPractice(c5t1l,{answers:{'c5-academic-t1-listening-q24':'D','c5-academic-t1-listening-q25':'B'}}).correct,2);
+ assert.equal(groupById('c5-academic-t1-listening-context-7').prompt.answerSlots.length,4);
+ assert.equal(groupById('c5-academic-t1-listening-context-36').prompt.answerSlots.length,5);
+ // C5 Test 1 Reading: three-letter any-order group
+ assert.equal(markPractice(section('cambridge-5-academic-test-1','reading'),{answers:{'c5-academic-t1-reading-q1':'D','c5-academic-t1-reading-q2':'E','c5-academic-t1-reading-q3':'G'}}).correct,3);
+ assert.equal(markPractice(section('cambridge-5-academic-test-1','reading'),{answers:{'c5-academic-t1-reading-q1':'D','c5-academic-t1-reading-q2':'D','c5-academic-t1-reading-q3':'E'}}).correct,2);
+ // C5 Test 2: any-order three letters, either-order text pair
+ assert.equal(markPractice(section('cambridge-5-academic-test-2','listening'),{answers:{'c5-academic-t2-listening-q18':'F','c5-academic-t2-listening-q19':'E','c5-academic-t2-listening-q20':'C'}}).correct,3);
+ assert.equal(markPractice(section('cambridge-5-academic-test-2','reading'),{answers:{'c5-academic-t2-reading-q30':'grammatical resources','c5-academic-t2-reading-q31':'technical vocabulary'}}).correct,2);
+ assert.equal(markPractice(section('cambridge-5-academic-test-2','reading'),{answers:{'c5-academic-t2-reading-q30':'technical vocabulary','c5-academic-t2-reading-q31':'technical vocabulary'}}).correct,1);
+ assert.equal(mark('cambridge-5-academic-test-2','reading',39,"Newton's Principia"),true);
+ // C5 Test 3 Reading Q38–40 choice conversion
+ for(const n of [38,39,40])assert.equal(question('cambridge-5-academic-test-3','reading',n).type,'choice',n);
+ assert.equal(mark('cambridge-5-academic-test-3','reading',38,'B'),true);
+ assert.equal(mark('cambridge-5-academic-test-3','reading',39,'A'),true);
+ assert.equal(mark('cambridge-5-academic-test-3','reading',40,'D'),true);
+ assert.equal(question('cambridge-5-academic-test-3','reading',38).options.length,4);
+ // C5 Test 4 Listening: removed parentheses alternatives
+ assert.equal(mark('cambridge-5-academic-test-4','listening',7,'real garden'),true);
+ assert.equal(mark('cambridge-5-academic-test-4','listening',15,'Wednesday afternoons'),true);
+ assert.equal(mark('cambridge-5-academic-test-4','listening',18,'collect the fees'),true);
+ assert.equal(mark('cambridge-5-academic-test-4','listening',19,'send out newsletters'),true);
+ assert.equal(mark('cambridge-5-academic-test-4','listening',9,'100'),true);
+ // C5 General Training A Q28–35: section matching A–G (was TFNG)
+ for(const n of [28,35])assert.equal(question('cambridge-5-general-test-a','reading',n).type,'matching',n);
+ assert.equal(question('cambridge-5-general-test-a','reading',28).options.length,7);
+ assert.equal(mark('cambridge-5-general-test-a','reading',28,'A'),true);
+ assert.equal(mark('cambridge-5-general-test-a','reading',29,'C'),true);
+ assert.equal(mark('cambridge-5-general-test-a','reading',35,'D'),true);
+ // C5 General Training B: two-letter either-order questions Q10/Q13
+ assert.equal(question('cambridge-5-general-test-b','reading',10).answerFieldCount,2);
+ assert.equal(mark('cambridge-5-general-test-b','reading',10,['C','E']),true);
+ assert.equal(mark('cambridge-5-general-test-b','reading',10,['E','C']),true);
+ assert.equal(mark('cambridge-5-general-test-b','reading',10,['C','C']),false);
+ assert.equal(mark('cambridge-5-general-test-b','reading',13,['D','G']),true);
+ // C6 Test 1 Listening: linked blanks, either-order pair, choose THREE group
+ assert.equal(mark('cambridge-6-academic-test-1','listening',19,['Monday','Thursday']),true);
+ assert.equal(mark('cambridge-6-academic-test-1','listening',19,['Thursday','Monday']),true);
+ assert.equal(mark('cambridge-6-academic-test-1','listening',32,['metal','leather']),true);
+ assert.equal(mark('cambridge-6-academic-test-1','listening',32,['leather','metal']),true);
+ assert.equal(markPractice(section('cambridge-6-academic-test-1','listening'),{answers:{'c6-academic-t1-listening-q26':'printers','c6-academic-t1-listening-q27':'laptops'}}).correct,2);
+ assert.equal(markPractice(section('cambridge-6-academic-test-1','listening'),{answers:{'c6-academic-t1-listening-q38':'C','c6-academic-t1-listening-q39':'E','c6-academic-t1-listening-q40':'F'}}).correct,3);
+ assert.equal(mark('cambridge-6-academic-test-1','listening',37,'poverty'),true);
+ // C6 Test 1 Reading: printed key page 152
+ assert.equal(mark('cambridge-6-academic-test-1','reading',12,'a competition model'),true);
+ assert.equal(mark('cambridge-6-academic-test-1','reading',13,'2 per cent'),true);
+ assert.equal(markPractice(section('cambridge-6-academic-test-1','reading'),{answers:{'c6-academic-t1-reading-q34':'sea mammals','c6-academic-t1-reading-q35':'fish'}}).correct,2);
+ assert.equal(mark('cambridge-6-academic-test-1','reading',40,'imported'),true);
+ // C6 Test 2 Listening: key sheet numbering corrected (21 catalogues … 30 research)
+ assert.equal(mark('cambridge-6-academic-test-2','listening',21,'catalogues'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','listening',22,'computer centre'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','listening',28,'2000'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','listening',30,'research'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','listening',37,'A'),true);
+ // C6 Test 2 Reading headings use roman numerals
+ assert.equal(mark('cambridge-6-academic-test-2','reading',1,'ii'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','reading',23,'G'),true);
+ assert.equal(mark('cambridge-6-academic-test-2','reading',36,'NOT GIVEN'),true);
+ // C6 Test 3 Reading Q33–37: classification A/B/C (was text)
+ assert.equal(question('cambridge-6-academic-test-3','reading',33).type,'matching');
+ assert.equal(mark('cambridge-6-academic-test-3','reading',33,'A'),true);
+ assert.equal(mark('cambridge-6-academic-test-3','reading',34,'B'),true);
+ assert.equal(mark('cambridge-6-academic-test-3','reading',35,'C'),true);
+ // C6 Test 4 Listening / Reading
+ assert.equal(mark('cambridge-6-academic-test-4','listening',5,'10 minutes'),true);
+ assert.equal(mark('cambridge-6-academic-test-4','listening',34,'C'),true);
+ assert.equal(mark('cambridge-6-academic-test-4','listening',35,'1,450'),true);
+ assert.equal(markPractice(section('cambridge-6-academic-test-4','reading'),{answers:{'c6-academic-t4-reading-q25':'E','c6-academic-t4-reading-q26':'C'}}).correct,2);
+ assert.equal(mark('cambridge-6-academic-test-4','reading',36,'explicit guidelines'),true);
+ assert.equal(mark('cambridge-6-academic-test-4','reading',35,'policy'),true);
+ // C7 Test 1 Listening / Reading
+ assert.equal(mark('cambridge-7-academic-test-1','listening',5,'reserve a seat'),true);
+ assert.equal(mark('cambridge-7-academic-test-1','listening',6,'17th October'),true);
+ assert.equal(mark('cambridge-7-academic-test-1','listening',38,'fires'),true);
+ assert.equal(question('cambridge-7-academic-test-1','reading',28).type,'choice');
+ assert.equal(mark('cambridge-7-academic-test-1','reading',28,'A'),true);
+ assert.equal(mark('cambridge-7-academic-test-1','reading',30,'C'),true);
+ assert.equal(mark('cambridge-7-academic-test-1','reading',16,'v'),true);
+ assert.equal(question('cambridge-7-academic-test-1','reading',16).options.length,11);
+ // C7 Test 2 Listening / Reading
+ assert.equal(mark('cambridge-7-academic-test-2','listening',8,'travel to work'),true);
+ assert.equal(mark('cambridge-7-academic-test-2','listening',18,'7 screen'),true);
+ assert.equal(mark('cambridge-7-academic-test-2','listening',27,'1882-1883'),true);
+ assert.equal(markPractice(section('cambridge-7-academic-test-2','listening'),{answers:{'c7-academic-t2-listening-q29':'D','c7-academic-t2-listening-q30':'A'}}).correct,2);
+ assert.equal(question('cambridge-7-academic-test-2','reading',11).type,'choice');
+ assert.equal(mark('cambridge-7-academic-test-2','reading',11,'D'),true);
+ assert.equal(mark('cambridge-7-academic-test-2','reading',13,'C'),true);
+ assert.equal(question('cambridge-7-academic-test-2','reading',26).answerFieldCount,2);
+ assert.equal(mark('cambridge-7-academic-test-2','reading',26,['farmers','consumers']),true);
+ assert.equal(mark('cambridge-7-academic-test-2','reading',26,['consumers','farmers']),true);
+ assert.equal(mark('cambridge-7-academic-test-2','reading',28,'v'),true);
+ assert.equal(mark('cambridge-7-academic-test-2','reading',29,'x'),true);
+ assert.equal(question('cambridge-7-academic-test-2','reading',28).options.length,11);
+ // C7 Test 3 Listening / Reading
+ assert.equal(mark('cambridge-7-academic-test-3','listening',3,'Sports Centre'),true);
+ assert.equal(mark('cambridge-7-academic-test-3','listening',24,'50 km'),true);
+ assert.equal(mark('cambridge-7-academic-test-3','reading',7,'C'),true);
+ assert.equal(mark('cambridge-7-academic-test-3','reading',16,'x'),true);
+ assert.equal(mark('cambridge-7-academic-test-3','reading',26,'A'),true);
+ assert.equal(question('cambridge-7-academic-test-3','reading',16).options.length,10);
+ // C7 Test 4 Listening / Reading
+ assert.equal(mark('cambridge-7-academic-test-4','listening',37,'fifth taste'),true);
+ assert.equal(markPractice(section('cambridge-7-academic-test-4','listening'),{answers:{'c7-academic-t4-listening-q35':'cheese','c7-academic-t4-listening-q36':'meat'}}).correct,2);
+ assert.equal(question('cambridge-7-academic-test-4','reading',28).type,'choice');
+ assert.equal(mark('cambridge-7-academic-test-4','reading',28,'C'),true);
+ assert.equal(mark('cambridge-7-academic-test-4','reading',29,'A'),true);
+ assert.equal(mark('cambridge-7-academic-test-4','reading',8,'wooden pulleys'),true);
+ assert.equal(mark('cambridge-7-academic-test-4','reading',35,'A'),true);
+ // C7 General Training A / B
+ assert.equal(question('cambridge-7-general-test-a','reading',28).type,'choice');
+ assert.equal(mark('cambridge-7-general-test-a','reading',28,'B'),true);
+ assert.equal(mark('cambridge-7-general-test-a','reading',30,'B'),true);
+ assert.equal(mark('cambridge-7-general-test-a','reading',8,'v'),true);
+ assert.equal(question('cambridge-7-general-test-a','reading',8).options.length,10);
+ assert.equal(markPractice(section('cambridge-7-general-test-a','reading'),{answers:{'c7-general-tA-reading-q33':'D','c7-general-tA-reading-q34':'E','c7-general-tA-reading-q35':'F','c7-general-tA-reading-q36':'I'}}).correct,4);
+ assert.equal(question('cambridge-7-general-test-b','reading',1).type,'matching');
+ assert.equal(mark('cambridge-7-general-test-b','reading',1,'C'),true);
+ assert.equal(mark('cambridge-7-general-test-b','reading',5,'C'),true);
+ assert.equal(mark('cambridge-7-general-test-b','reading',7,'A'),true);
+ assert.equal(mark('cambridge-7-general-test-b','reading',40,'H'),true);
+ // repaired prompt groups carry the rebuilt tables / slots
+ assert.equal(groupById('c5-academic-t3-listening-context-21').prompt.answerSlots.length,10);
+ assert.equal(groupById('c6-academic-t1-listening-context-1').prompt.answerSlots.length,10);
+ assert.equal(groupById('c7-academic-t2-listening-context-11').prompt.table.rows.length,4);
+ assert.equal(groupById('c7-academic-t3-listening-context-23').prompt.table.rows.length,3);
+ assert.equal(groupById('c7-academic-t4-listening-context-15').prompt.table.rows.length,3);
+ assert.equal(groupById('c5-academic-t2-listening-context-21').prompt.table.rows.length,4);
+ assert.equal(groupById('c7-academic-t3-reading-context-7').prompt.answerSlots.length,7);
 });
