@@ -40,7 +40,7 @@ export function practiceTextSegments(id,value='',answerSlots=[]){
  if(!explicit.length){
   const direct=/((?:\(\d{1,2}\)|\b\d{1,2}(?![\d)])))[ \t]*([$£€][ \t]*)?(?:[.·…_]{2,}|…)/g;
   for(const m of text.matchAll(direct))matches.push({start:m.index,end:m.index+m[0].length,number:Number(m[1].replace(/[()]/g,'')),prefix:m[1]+' '+(m[2]||'')});
-  for(const m of text.matchAll(/(?:[.·…_]{2,}|…)[ \t]*\((\d{1,2})\)/g)){
+  for(const m of text.matchAll(/(?:[.·…_]{2,}|…)[ \t]*\n?[ \t]*\((\d{1,2})\)/g)){
    const end=m.index+m[0].length;
    if(!matches.some(slot=>slot.start<end&&slot.end>m.index))matches.push({start:m.index,end,number:Number(m[1]),prefix:m[1]+' '});
   }
