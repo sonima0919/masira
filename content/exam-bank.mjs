@@ -7,5 +7,6 @@ import {applyCambridgeReviewedListeningKeys} from './cambridge-reviewed-listenin
 import reviewRepairs from './cambridge-source-review-repairs.json' with {type:'json'};
 import {applyCambridge1to21Repairs} from './cambridge-1-21-repairs.mjs';
 import {applyCambridgeTranscripts} from './cambridge-1-21-transcripts.mjs';
+import {applyCambridgeReadingRepairs} from './cambridge-1-21-reading-repairs.mjs';
 const withPictures=applyCambridgePictureRepairs([...cambridge21,...suppliedCambridge]);
-export const EXAM_BANK=applyCambridgeTranscripts(applyCambridge1to21Repairs(applyCambridgeReviewedListeningKeys(applyCambridgePictureRepairs(withPictures,reviewRepairs))));
+export const EXAM_BANK=applyCambridgeReadingRepairs(applyCambridgeTranscripts(applyCambridge1to21Repairs(applyCambridgeReviewedListeningKeys(applyCambridgePictureRepairs(withPictures,reviewRepairs)))));
